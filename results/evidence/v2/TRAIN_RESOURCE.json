@@ -1,0 +1,26 @@
+{
+  "device": "NVIDIA GeForce RTX 3050 Laptop GPU",
+  "vram_bytes": 4294443008,
+  "torch": "2.2.2+cu121",
+  "batch": 32,
+  "components": {
+    "M0": {
+      "parameters": 641627,
+      "forward_seconds": 17.869335399998818,
+      "backward_seconds": 1.7442262999829836,
+      "peak_bytes": 161662464
+    },
+    "M1": {
+      "parameters": 641964,
+      "forward_seconds": 0.09133679996011779,
+      "backward_seconds": 0.08758340001804754,
+      "peak_bytes": 164518400
+    },
+    "classifier": {
+      "parameters": 14721,
+      "forward_seconds": 0.04626770003233105,
+      "backward_seconds": 0.04053259995998815,
+      "peak_bytes": 20450816
+    }
+  }
+}

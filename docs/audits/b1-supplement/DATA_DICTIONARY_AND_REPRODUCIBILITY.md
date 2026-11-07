@@ -1,0 +1,13 @@
+# 字段、状态与复现
+
+SOURCE_FILE_MANIFEST：path为实际原位原件或来源脚本，bytes为字节，sha256为实际文件哈希；不复制原始Excel/NetCDF。ERA5_RAW_MEMBER_METADATA另含压缩内NetCDF成员SHA、变量单位和UTC有效时刻。spatial_context保存历史省界/权重审计，历史PASS不等于本轮重绘几何。
+
+FIELD_QUALITY_UNITS的finite仅为数值有限，不能自动视为合法；missing是非有限或缺格点，suspected_extreme_code_ge_999000为额外异常计数；999999仍保留在原统计minimum/maximum中。daily_validity的temperature_complete为待审严格格点+有限+物理合理+无非格点规则；不是ECF标签。empty_or_absent按原字符串/缺格点统计，原始“-”与空字段精确区分以LIAOYANG_TARGET_RAW_MARKERS为准。
+
+MISSING_INTERVALS含时间行缺口与逐变量非有限区间；start/end含首尾，slots为采样位数，duration_minutes=slots×采样步长，不代表两端时间差。NEGATIVE_INTERVALS同理。MONTHLY/YEARLY_COVERAGE按格点分期，记录有限/非有限及原单位幅度。PV负值点表是质量明细，不是完整源荷真值，使用范围遵循原件说明。
+
+CHIFENG_effective_resolution包含小时内四点相同比例、变化落在哪个分钟、最大等值长度；constant_run_histogram为完整连续相同数值长度频数。长常值不自动当缺测。
+
+LIAOYANG_5_TO_15_*仅为候选端点三点完整块计数，包含首尾不完整块；没有输出聚合气象值。当前finite块仍可能含可疑大数，不能将其当已清洗合法块。
+
+复现命令（仅审计+纯合成测试）：Python3.11运行scripts/run_checks.py，或单独scripts/audit.py、scripts/test_ecf.py；路径配置在audit.py顶部。依赖numpy、pandas、openpyxl、h5py；版本见AUDIT_EXECUTION.json。NetCDF以h5py原位读取ZIP内成员到内存，不解压大原件到磁盘。scripts/preflight.py只复核审计和源哈希。脚本源路径/内容SHA见ARTIFACT_INDEX.csv、SHA256_MANIFEST.csv。所有生成物共享AUDIT_EXECUTION与源码/配置身份，此次输出不表示正式ECF计算获得授权。

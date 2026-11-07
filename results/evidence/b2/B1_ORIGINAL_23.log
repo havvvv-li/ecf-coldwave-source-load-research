@@ -1,0 +1,29 @@
+
+test_boundary_last_two (__main__.ECFTests.test_boundary_last_two) ... ok
+test_daily_extrema_not_arithmetic (__main__.ECFTests.test_daily_extrema_not_arithmetic) ... ok
+test_daily_nonmidnight_rejected (__main__.ECFTests.test_daily_nonmidnight_rejected) ... ok
+test_duplicate_rejected (__main__.ECFTests.test_duplicate_rejected) ... ok
+test_equal_threshold_non_cold (__main__.ECFTests.test_equal_threshold_non_cold) ... ok
+test_exact_formula (__main__.ECFTests.test_exact_formula) ... ok
+test_explicit_missing_day_required (__main__.ECFTests.test_explicit_missing_day_required) ... ok
+test_first_30 (__main__.ECFTests.test_first_30) ... ok
+test_later_partition_can_use_past (__main__.ECFTests.test_later_partition_can_use_past) ... ok
+test_missing_forward (__main__.ECFTests.test_missing_forward) ... ok
+test_missing_history (__main__.ECFTests.test_missing_history) ... ok
+test_missing_native_temperature (__main__.ECFTests.test_missing_native_temperature) ... ok
+test_no_test_refit (__main__.ECFTests.test_no_test_refit) ... ok
+test_offgrid_invalidates_whole_day (__main__.ECFTests.test_offgrid_invalidates_whole_day) ... ok
+test_partial_day_invalid (__main__.ECFTests.test_partial_day_invalid) ... ok
+test_past_30_includes_d_minus_30_excludes_d (__main__.ECFTests.test_past_30_includes_d_minus_30_excludes_d) ... ok
+test_suspected_missing_code_day_invalid (__main__.ECFTests.test_suspected_missing_code_day_invalid) ... ok
+test_target_day_not_seven_days_earlier (__main__.ECFTests.test_target_day_not_seven_days_earlier) ... ok
+test_test_last_two (__main__.ECFTests.test_test_last_two) ... ok
+test_three_day_not_single (__main__.ECFTests.test_three_day_not_single) ... ok
+test_threshold_references_and_linear (__main__.ECFTests.test_threshold_references_and_linear) ... ok
+test_timezone_conversion (__main__.ECFTests.test_timezone_conversion) ... ok
+test_unknown_partition_rejected (__main__.ECFTests.test_unknown_partition_rejected) ... ok
+
+----------------------------------------------------------------------
+Ran 23 tests in 0.837s
+
+OK

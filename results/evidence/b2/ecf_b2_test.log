@@ -1,0 +1,26 @@
+test_all_only_retrospective (__main__.DualTests) ... ok
+test_chifeng_incomplete_hour_invalid (__main__.DualTests) ... ok
+test_chifeng_repetition_deduplicated (__main__.DualTests) ... ok
+test_dev_not_training (__main__.DualTests) ... ok
+test_dev_threshold_excludes_test (__main__.DualTests) ... ok
+test_empty_reference_invalid (__main__.DualTests) ... ok
+test_equal_threshold_non_cold (__main__.DualTests) ... ok
+test_forward_partition_protection (__main__.DualTests) ... ok
+test_full_33_days_and_formula (__main__.DualTests) ... ok
+test_history_only_not_reference_or_target (__main__.DualTests) ... ok
+test_initial_day_label_without_30_days (__main__.DualTests) ... ok
+test_last_two_test_days_invalid (__main__.DualTests) ... ok
+test_lb_plus1_forbidden (__main__.DualTests) ... ok
+test_lb_unshifted_hash_identity (__main__.DualTests) ... ok
+test_liaoyang_288_and_code (__main__.DualTests) ... ok
+test_missing_future_label_invalid (__main__.DualTests) ... ok
+test_missing_history_does_not_delete_cold_label (__main__.DualTests) ... ok
+test_past_crosses_partition_legally (__main__.DualTests) ... ok
+test_sign_equivalence_all_finite_values (__main__.DualTests) ... ok
+test_timezone_aware_context_crop (__main__.DualTests) ... ok
+test_train_threshold_excludes_validation_test (__main__.DualTests) ... ok
+
+----------------------------------------------------------------------
+Ran 21 tests in 0.959s
+
+OK

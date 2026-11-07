@@ -1,0 +1,6 @@
+asset,origin,author,license,use,redistributed,status
+Lu paper and supplement,https://doi.org/10.1038/s41467-026-77014-0,Lu et al.,not asserted for package,citation and notes,no,EXCLUDED
+Lu official repository,https://github.com/hkuedl/Heat-Cold_Wave_Load_Forecasting,hkuedl,not relied on,commit and analytical references,no,EXCLUDED
+Wang paper,https://doi.org/10.1016/j.energy.2025.136991,Wang et al.,publisher material,citation and notes,no,EXCLUDED
+Zhang paper,https://doi.org/10.1016/j.energy.2025.138492,Zhang et al.,publisher material,citation and notes,no,EXCLUDED
+Project authored work,verified research input packages,research project,no public grant asserted,private research migration,yes,USER_AUTHORIZED

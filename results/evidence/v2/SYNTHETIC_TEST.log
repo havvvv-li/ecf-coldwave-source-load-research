@@ -1,0 +1,10 @@
+test_analytic_gradient (__main__.Tests) ... ok
+test_oracle_1000_reproducibility (__main__.Tests) ... ok
+test_ve_loss_and_unet (__main__.Tests) ... ok
+
+----------------------------------------------------------------------
+Ran 3 tests in 4.666s
+
+OK
+PASS Min-Max, periodic encoding, masks, raw/clipped, metrics, prefixes, causal windows
+PASS final generate.py --dry-run --count 1 and evaluate_synthetic.py --dry-run, exit code 0

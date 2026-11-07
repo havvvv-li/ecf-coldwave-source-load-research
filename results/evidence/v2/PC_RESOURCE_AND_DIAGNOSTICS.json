@@ -1,0 +1,83 @@
+{
+  "fixture": "analytic score and linear logit, with zero-weight U-Net/CNN execution for timing",
+  "batch": 9,
+  "steps": 1000,
+  "seed": 2,
+  "classifier_unchanged": true,
+  "runs": {
+    "0": {
+      "seconds": 37.9462240000139,
+      "peak_bytes": 24163328,
+      "probability": 0.5083649158477783,
+      "minima": [
+        -3.3302664756774902,
+        -3.533834457397461
+      ],
+      "maxima": [
+        3.4916670322418213,
+        3.319192886352539
+      ],
+      "seconds_9_18_36": [
+        37.9462240000139,
+        75.8924480000278,
+        151.7848960000556
+      ]
+    },
+    "5": {
+      "seconds": 44.09557639999548,
+      "peak_bytes": 24271360,
+      "probability": 0.5122607350349426,
+      "minima": [
+        -3.3214049339294434,
+        -3.5252699851989746
+      ],
+      "maxima": [
+        3.5007827281951904,
+        3.3280670642852783
+      ],
+      "seconds_9_18_36": [
+        44.09557639999548,
+        88.19115279999096,
+        176.38230559998192
+      ]
+    },
+    "10": {
+      "seconds": 42.91681199998129,
+      "peak_bytes": 24271360,
+      "probability": 0.5160935521125793,
+      "minima": [
+        -3.312682867050171,
+        -3.516841173171997
+      ],
+      "maxima": [
+        3.509753942489624,
+        3.336801052093506
+      ],
+      "seconds_9_18_36": [
+        42.91681199998129,
+        85.83362399996258,
+        171.66724799992517
+      ]
+    }
+  },
+  "trace_columns": [
+    "t",
+    "probability",
+    "score_weather",
+    "score_wind",
+    "score_pv",
+    "score_load",
+    "grad_weather",
+    "grad_wind",
+    "grad_pv",
+    "grad_load",
+    "ratio_weather",
+    "ratio_wind",
+    "ratio_pv",
+    "ratio_load",
+    "x_min",
+    "y_min",
+    "x_max",
+    "y_max"
+  ]
+}

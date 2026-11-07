@@ -1,0 +1,9 @@
+# B1定向补证包
+
+本包仅包含本轮新实证统计、来源核验、本研究ECF/T05源码、配置、纯合成测试与实际执行日志；不重复旧61文件包，不修改v0.2。请先读B2_ADMISSION_AND_MINIMAL_DECISIONS，再读三数据集报告及SPLIT_AND_ECF_IMPLEMENTATION_REVIEW，最后核对CSV、脚本和哈希。
+
+所有实证结论来自scripts/audit.py读取桌面原件、辽阳原位文本及ERA5原始归档。具体源身份见SOURCE_FILE_MANIFEST，字段解释与复现见DATA_DICTIONARY_AND_REPRODUCIBILITY。原始数据未写回；本轮没有真实ECF/T05拟合或寒潮数量，也没有训练、预测或合成样本。每日表只有有效性计数。
+
+准入结论均为待共同批准的准备状态。源码新发现的辽阳非格点、倒序、疑似999999编码与PV负值已完整量化，并保留不确定语义；未自动修复。所有旧报告原样保留在旧包，本包报告更新初步“缺证”状态。
+
+SHA256_MANIFEST覆盖包内所有其他文件；自身不递归散列。ZIP外verification记录ZIP大小、SHA及CRC/内容核验。

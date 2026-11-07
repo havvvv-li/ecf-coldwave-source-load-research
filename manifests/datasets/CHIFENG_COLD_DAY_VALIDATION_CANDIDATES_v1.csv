@@ -1,0 +1,4 @@
+candidate_day,A_cold_val,B_cold_val,status,source_sha256
+2022-12-13,true,true,CANDIDATE,6a6af5b78749ade411bb4068379498ac6c4bff23294f2d32a316f902bfcb4094
+2022-12-15,true,true,CANDIDATE,6a6af5b78749ade411bb4068379498ac6c4bff23294f2d32a316f902bfcb4094
+2022-12-16,false,true,CANDIDATE,6a6af5b78749ade411bb4068379498ac6c4bff23294f2d32a316f902bfcb4094

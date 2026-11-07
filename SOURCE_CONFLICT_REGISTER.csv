@@ -1,0 +1,7 @@
+older_source,older_position,current_source,current_position,disposition
+ESDF historical handoff,v3尚未实现,v3 reconciled ZIP,READY_FOR_REVIEW,历史状态已取代
+B1 and v0.2,最终来源待核对,B2 dual-track addendum,三日标签与33日强度分轨,冻结B2规则优先
+ESDF historical discussion,可能选择225或更长固定窗,v3 D11/D13,七候选、共同决定,不冻结
+early v3,生成后逐条复算,v3 D08/D16,辅助诊断，不设门槛,旧要求废弃
+input migration notes,原候选CSV须迁移,current user Test boundary,排除封存行及数值,迁移三候选日期投影，保留原件哈希
+ESDF historical handoff,同源或相近论文数据,v3 matrix,无法证明同源,标为未认证

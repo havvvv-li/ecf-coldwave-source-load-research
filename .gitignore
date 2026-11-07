@@ -1,0 +1,16 @@
+*.zip
+*.pdf
+*.xlsx
+*.xls
+*.nc
+*.npz
+*.pt
+*.pth
+*.ckpt
+.env
+.env.*
+*.local.json
+__pycache__/
+runs/
+raw/
+inputs/
