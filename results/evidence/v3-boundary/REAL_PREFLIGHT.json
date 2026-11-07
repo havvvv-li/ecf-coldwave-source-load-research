@@ -1,0 +1,643 @@
+{
+  "load_seconds": 4.665099000034388,
+  "manifest_sha256": "ad91a217f607ea4b00de63bd821c73e57485da8569f935f4fe5bf5149d3c7926",
+  "tz": "Asia/Shanghai",
+  "t05_train": -14.68887663816525,
+  "groups": {
+    "Train": {
+      "days": 263,
+      "known_cold": 9,
+      "known_normal": 252,
+      "unknown": 2,
+      "hourly_weather_finite": [
+        6312,
+        6312,
+        6312,
+        6312,
+        6312,
+        6312,
+        6312,
+        6312
+      ],
+      "quarter_power_finite": [
+        25248,
+        25248,
+        25248
+      ]
+    },
+    "Validation": {
+      "days": 68,
+      "known_cold": 0,
+      "known_normal": 66,
+      "unknown": 2,
+      "hourly_weather_finite": [
+        1632,
+        1632,
+        1632,
+        1632,
+        1632,
+        1632,
+        1632,
+        1632
+      ],
+      "quarter_power_finite": [
+        6528,
+        6528,
+        6528
+      ]
+    },
+    "Cold-Val": {
+      "days": 3,
+      "known_cold": 3,
+      "known_normal": 0,
+      "unknown": 0,
+      "hourly_weather_finite": [
+        72,
+        72,
+        72,
+        72,
+        72,
+        72,
+        72,
+        72
+      ],
+      "quarter_power_finite": [
+        288,
+        288,
+        288
+      ]
+    }
+  },
+  "lengths": {
+    "4": {
+      "Train": {
+        "target_positions": 25248,
+        "history_windows": 25244,
+        "target_valid": [
+          25244,
+          25244,
+          25244
+        ],
+        "full_diffusion_context": 262,
+        "joint_weather_valid_slots": 52592,
+        "joint_power_valid_slots": 78888
+      },
+      "Validation": {
+        "target_positions": 6528,
+        "history_windows": 6528,
+        "target_valid": [
+          6528,
+          6528,
+          6528
+        ],
+        "full_diffusion_context": 68,
+        "joint_weather_valid_slots": 13600,
+        "joint_power_valid_slots": 20400
+      },
+      "Cold-Val": {
+        "target_positions": 288,
+        "history_windows": 288,
+        "target_valid": [
+          288,
+          288,
+          288
+        ],
+        "full_diffusion_context": 3,
+        "joint_weather_valid_slots": 600,
+        "joint_power_valid_slots": 900,
+        "by_date": {
+          "2022-11-28": [
+            96,
+            96,
+            96
+          ],
+          "2022-11-29": [
+            96,
+            96,
+            96
+          ],
+          "2022-11-30": [
+            96,
+            96,
+            96
+          ]
+        }
+      }
+    },
+    "16": {
+      "Train": {
+        "target_positions": 25248,
+        "history_windows": 25232,
+        "target_valid": [
+          25232,
+          25232,
+          25232
+        ],
+        "full_diffusion_context": 262,
+        "joint_weather_valid_slots": 58880,
+        "joint_power_valid_slots": 88320
+      },
+      "Validation": {
+        "target_positions": 6528,
+        "history_windows": 6528,
+        "target_valid": [
+          6528,
+          6528,
+          6528
+        ],
+        "full_diffusion_context": 68,
+        "joint_weather_valid_slots": 15232,
+        "joint_power_valid_slots": 22848
+      },
+      "Cold-Val": {
+        "target_positions": 288,
+        "history_windows": 288,
+        "target_valid": [
+          288,
+          288,
+          288
+        ],
+        "full_diffusion_context": 3,
+        "joint_weather_valid_slots": 672,
+        "joint_power_valid_slots": 1008,
+        "by_date": {
+          "2022-11-28": [
+            96,
+            96,
+            96
+          ],
+          "2022-11-29": [
+            96,
+            96,
+            96
+          ],
+          "2022-11-30": [
+            96,
+            96,
+            96
+          ]
+        }
+      }
+    },
+    "48": {
+      "Train": {
+        "target_positions": 25248,
+        "history_windows": 25200,
+        "target_valid": [
+          25200,
+          25200,
+          25200
+        ],
+        "full_diffusion_context": 262,
+        "joint_weather_valid_slots": 75648,
+        "joint_power_valid_slots": 113472
+      },
+      "Validation": {
+        "target_positions": 6528,
+        "history_windows": 6528,
+        "target_valid": [
+          6528,
+          6528,
+          6528
+        ],
+        "full_diffusion_context": 68,
+        "joint_weather_valid_slots": 19584,
+        "joint_power_valid_slots": 29376
+      },
+      "Cold-Val": {
+        "target_positions": 288,
+        "history_windows": 288,
+        "target_valid": [
+          288,
+          288,
+          288
+        ],
+        "full_diffusion_context": 3,
+        "joint_weather_valid_slots": 864,
+        "joint_power_valid_slots": 1296,
+        "by_date": {
+          "2022-11-28": [
+            96,
+            96,
+            96
+          ],
+          "2022-11-29": [
+            96,
+            96,
+            96
+          ],
+          "2022-11-30": [
+            96,
+            96,
+            96
+          ]
+        }
+      }
+    },
+    "96": {
+      "Train": {
+        "target_positions": 25248,
+        "history_windows": 25152,
+        "target_valid": [
+          25152,
+          25152,
+          25152
+        ],
+        "full_diffusion_context": 262,
+        "joint_weather_valid_slots": 100800,
+        "joint_power_valid_slots": 151200
+      },
+      "Validation": {
+        "target_positions": 6528,
+        "history_windows": 6528,
+        "target_valid": [
+          6528,
+          6528,
+          6528
+        ],
+        "full_diffusion_context": 68,
+        "joint_weather_valid_slots": 26112,
+        "joint_power_valid_slots": 39168
+      },
+      "Cold-Val": {
+        "target_positions": 288,
+        "history_windows": 288,
+        "target_valid": [
+          288,
+          288,
+          288
+        ],
+        "full_diffusion_context": 3,
+        "joint_weather_valid_slots": 1152,
+        "joint_power_valid_slots": 1728,
+        "by_date": {
+          "2022-11-28": [
+            96,
+            96,
+            96
+          ],
+          "2022-11-29": [
+            96,
+            96,
+            96
+          ],
+          "2022-11-30": [
+            96,
+            96,
+            96
+          ]
+        }
+      }
+    },
+    "192": {
+      "Train": {
+        "target_positions": 25248,
+        "history_windows": 25056,
+        "target_valid": [
+          25056,
+          25056,
+          25056
+        ],
+        "full_diffusion_context": 261,
+        "joint_weather_valid_slots": 150912,
+        "joint_power_valid_slots": 226368
+      },
+      "Validation": {
+        "target_positions": 6528,
+        "history_windows": 6528,
+        "target_valid": [
+          6528,
+          6528,
+          6528
+        ],
+        "full_diffusion_context": 68,
+        "joint_weather_valid_slots": 39168,
+        "joint_power_valid_slots": 58752
+      },
+      "Cold-Val": {
+        "target_positions": 288,
+        "history_windows": 288,
+        "target_valid": [
+          288,
+          288,
+          288
+        ],
+        "full_diffusion_context": 3,
+        "joint_weather_valid_slots": 1728,
+        "joint_power_valid_slots": 2592,
+        "by_date": {
+          "2022-11-28": [
+            96,
+            96,
+            96
+          ],
+          "2022-11-29": [
+            96,
+            96,
+            96
+          ],
+          "2022-11-30": [
+            96,
+            96,
+            96
+          ]
+        }
+      }
+    },
+    "225": {
+      "Train": {
+        "target_positions": 25248,
+        "history_windows": 25023,
+        "target_valid": [
+          25023,
+          25023,
+          25023
+        ],
+        "full_diffusion_context": 260,
+        "joint_weather_valid_slots": 169632,
+        "joint_power_valid_slots": 252108
+      },
+      "Validation": {
+        "target_positions": 6528,
+        "history_windows": 6528,
+        "target_valid": [
+          6528,
+          6528,
+          6528
+        ],
+        "full_diffusion_context": 68,
+        "joint_weather_valid_slots": 44064,
+        "joint_power_valid_slots": 65484
+      },
+      "Cold-Val": {
+        "target_positions": 288,
+        "history_windows": 288,
+        "target_valid": [
+          288,
+          288,
+          288
+        ],
+        "full_diffusion_context": 3,
+        "joint_weather_valid_slots": 1944,
+        "joint_power_valid_slots": 2889,
+        "by_date": {
+          "2022-11-28": [
+            96,
+            96,
+            96
+          ],
+          "2022-11-29": [
+            96,
+            96,
+            96
+          ],
+          "2022-11-30": [
+            96,
+            96,
+            96
+          ]
+        }
+      }
+    },
+    "288": {
+      "Train": {
+        "target_positions": 25248,
+        "history_windows": 24960,
+        "target_valid": [
+          24960,
+          24960,
+          24960
+        ],
+        "full_diffusion_context": 260,
+        "joint_weather_valid_slots": 200832,
+        "joint_power_valid_slots": 301248
+      },
+      "Validation": {
+        "target_positions": 6528,
+        "history_windows": 6528,
+        "target_valid": [
+          6528,
+          6528,
+          6528
+        ],
+        "full_diffusion_context": 68,
+        "joint_weather_valid_slots": 52224,
+        "joint_power_valid_slots": 78336
+      },
+      "Cold-Val": {
+        "target_positions": 288,
+        "history_windows": 288,
+        "target_valid": [
+          288,
+          288,
+          288
+        ],
+        "full_diffusion_context": 3,
+        "joint_weather_valid_slots": 2304,
+        "joint_power_valid_slots": 3456,
+        "by_date": {
+          "2022-11-28": [
+            96,
+            96,
+            96
+          ],
+          "2022-11-29": [
+            96,
+            96,
+            96
+          ],
+          "2022-11-30": [
+            96,
+            96,
+            96
+          ]
+        }
+      }
+    }
+  },
+  "partition_policy_sha256": "274a4fbf7572234b297242236b2aa7942408f1035e7c1806ada93394f9aabfb9",
+  "cold_val_history_exposure": {
+    "4": {
+      "2022-11-28": {
+        "history_start": "2022-11-27T23:00",
+        "history_end": "2022-11-27T23:45",
+        "first_weather_hour": "2022-11-27T23:00",
+        "origin_weather_hour": "2022-11-27T23",
+        "sealed_prefix_positions": 0,
+        "sealed_dates": []
+      },
+      "2022-11-29": {
+        "history_start": "2022-11-28T23:00",
+        "history_end": "2022-11-28T23:45",
+        "first_weather_hour": "2022-11-28T23:00",
+        "origin_weather_hour": "2022-11-28T23",
+        "sealed_prefix_positions": 0,
+        "sealed_dates": []
+      },
+      "2022-11-30": {
+        "history_start": "2022-11-29T23:00",
+        "history_end": "2022-11-29T23:45",
+        "first_weather_hour": "2022-11-29T23:00",
+        "origin_weather_hour": "2022-11-29T23",
+        "sealed_prefix_positions": 0,
+        "sealed_dates": []
+      }
+    },
+    "16": {
+      "2022-11-28": {
+        "history_start": "2022-11-27T20:00",
+        "history_end": "2022-11-27T23:45",
+        "first_weather_hour": "2022-11-27T20:00",
+        "origin_weather_hour": "2022-11-27T23",
+        "sealed_prefix_positions": 0,
+        "sealed_dates": []
+      },
+      "2022-11-29": {
+        "history_start": "2022-11-28T20:00",
+        "history_end": "2022-11-28T23:45",
+        "first_weather_hour": "2022-11-28T20:00",
+        "origin_weather_hour": "2022-11-28T23",
+        "sealed_prefix_positions": 0,
+        "sealed_dates": []
+      },
+      "2022-11-30": {
+        "history_start": "2022-11-29T20:00",
+        "history_end": "2022-11-29T23:45",
+        "first_weather_hour": "2022-11-29T20:00",
+        "origin_weather_hour": "2022-11-29T23",
+        "sealed_prefix_positions": 0,
+        "sealed_dates": []
+      }
+    },
+    "48": {
+      "2022-11-28": {
+        "history_start": "2022-11-27T12:00",
+        "history_end": "2022-11-27T23:45",
+        "first_weather_hour": "2022-11-27T12:00",
+        "origin_weather_hour": "2022-11-27T23",
+        "sealed_prefix_positions": 0,
+        "sealed_dates": []
+      },
+      "2022-11-29": {
+        "history_start": "2022-11-28T12:00",
+        "history_end": "2022-11-28T23:45",
+        "first_weather_hour": "2022-11-28T12:00",
+        "origin_weather_hour": "2022-11-28T23",
+        "sealed_prefix_positions": 0,
+        "sealed_dates": []
+      },
+      "2022-11-30": {
+        "history_start": "2022-11-29T12:00",
+        "history_end": "2022-11-29T23:45",
+        "first_weather_hour": "2022-11-29T12:00",
+        "origin_weather_hour": "2022-11-29T23",
+        "sealed_prefix_positions": 0,
+        "sealed_dates": []
+      }
+    },
+    "96": {
+      "2022-11-28": {
+        "history_start": "2022-11-27T00:00",
+        "history_end": "2022-11-27T23:45",
+        "first_weather_hour": "2022-11-27T00:00",
+        "origin_weather_hour": "2022-11-27T23",
+        "sealed_prefix_positions": 0,
+        "sealed_dates": []
+      },
+      "2022-11-29": {
+        "history_start": "2022-11-28T00:00",
+        "history_end": "2022-11-28T23:45",
+        "first_weather_hour": "2022-11-28T00:00",
+        "origin_weather_hour": "2022-11-28T23",
+        "sealed_prefix_positions": 0,
+        "sealed_dates": []
+      },
+      "2022-11-30": {
+        "history_start": "2022-11-29T00:00",
+        "history_end": "2022-11-29T23:45",
+        "first_weather_hour": "2022-11-29T00:00",
+        "origin_weather_hour": "2022-11-29T23",
+        "sealed_prefix_positions": 0,
+        "sealed_dates": []
+      }
+    },
+    "192": {
+      "2022-11-28": {
+        "history_start": "2022-11-26T00:00",
+        "history_end": "2022-11-27T23:45",
+        "first_weather_hour": "2022-11-26T00:00",
+        "origin_weather_hour": "2022-11-27T23",
+        "sealed_prefix_positions": 0,
+        "sealed_dates": []
+      },
+      "2022-11-29": {
+        "history_start": "2022-11-27T00:00",
+        "history_end": "2022-11-28T23:45",
+        "first_weather_hour": "2022-11-27T00:00",
+        "origin_weather_hour": "2022-11-28T23",
+        "sealed_prefix_positions": 0,
+        "sealed_dates": []
+      },
+      "2022-11-30": {
+        "history_start": "2022-11-28T00:00",
+        "history_end": "2022-11-29T23:45",
+        "first_weather_hour": "2022-11-28T00:00",
+        "origin_weather_hour": "2022-11-29T23",
+        "sealed_prefix_positions": 0,
+        "sealed_dates": []
+      }
+    },
+    "225": {
+      "2022-11-28": {
+        "history_start": "2022-11-25T15:45",
+        "history_end": "2022-11-27T23:45",
+        "first_weather_hour": "2022-11-25T15:00",
+        "origin_weather_hour": "2022-11-27T23",
+        "sealed_prefix_positions": 0,
+        "sealed_dates": []
+      },
+      "2022-11-29": {
+        "history_start": "2022-11-26T15:45",
+        "history_end": "2022-11-28T23:45",
+        "first_weather_hour": "2022-11-26T15:00",
+        "origin_weather_hour": "2022-11-28T23",
+        "sealed_prefix_positions": 0,
+        "sealed_dates": []
+      },
+      "2022-11-30": {
+        "history_start": "2022-11-27T15:45",
+        "history_end": "2022-11-29T23:45",
+        "first_weather_hour": "2022-11-27T15:00",
+        "origin_weather_hour": "2022-11-29T23",
+        "sealed_prefix_positions": 0,
+        "sealed_dates": []
+      }
+    },
+    "288": {
+      "2022-11-28": {
+        "history_start": "2022-11-25T00:00",
+        "history_end": "2022-11-27T23:45",
+        "first_weather_hour": "2022-11-25T00:00",
+        "origin_weather_hour": "2022-11-27T23",
+        "sealed_prefix_positions": 0,
+        "sealed_dates": []
+      },
+      "2022-11-29": {
+        "history_start": "2022-11-26T00:00",
+        "history_end": "2022-11-28T23:45",
+        "first_weather_hour": "2022-11-26T00:00",
+        "origin_weather_hour": "2022-11-28T23",
+        "sealed_prefix_positions": 0,
+        "sealed_dates": []
+      },
+      "2022-11-30": {
+        "history_start": "2022-11-27T00:00",
+        "history_end": "2022-11-29T23:45",
+        "first_weather_hour": "2022-11-27T00:00",
+        "origin_weather_hour": "2022-11-29T23",
+        "sealed_prefix_positions": 0,
+        "sealed_dates": []
+      }
+    }
+  }
+}

@@ -1,13 +1,13 @@
 {
-  "status": "candidate_B_pending_joint_freeze",
+  "status": "CANDIDATE_PENDING_JOINT_REVIEW",
   "workbook": "ENV:ECF_CHIFENG_WORKBOOK",
   "workbook_sha256": "8a3e1fd5d07711e6943168f463175939e26613181ba2da7f6b62f18d56ddf265",
   "b2_sha256": "f0bce9b04a5f40c4d230630860ec835a6d8240719d49744c11edeaff7def1e1e",
   "candidate_sha256": "6a6af5b78749ade411bb4068379498ac6c4bff23294f2d32a316f902bfcb4094",
   "cold_val": [
-    "2022-12-13",
-    "2022-12-15",
-    "2022-12-16"
+    "2022-11-28",
+    "2022-11-29",
+    "2022-11-30"
   ],
   "steps": 1000,
   "process": "VE_score",
@@ -63,12 +63,12 @@
     "grad_clip": 1.0,
     "microbatch": 32
   },
-  "split_candidate": "B",
+  "split_candidate": "CHRONOLOGICAL",
   "final_test_history": "SEALED",
   "t05_label_version": "ECF-B2-FORMAL-20261106/CHIFENG/Train",
   "forecast_status": "CANDIDATE",
   "forecast_scaler_status": "CANDIDATE",
   "classifier_pos_weight_candidate": 28,
-  "partition_scope": "CANDIDATE_B_NO_FINAL_TEST_HISTORY",
+  "partition_scope": "CHRONOLOGICAL_COLD_VAL_CANDIDATE",
   "decision_source": "RESEARCH_DECISION_LEDGER.md"
 }

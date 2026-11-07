@@ -1,6 +1,6 @@
 # 正式执行命令和审批范围
 
-执行须符合 RESEARCH_DECISION_LEDGER.md。先确认方案B和统一预测候选配置；最终 L 从完整对照共同审阅后显式填写。当前禁止开放封存历史。
+执行须符合 RESEARCH_DECISION_LEDGER.md。先共同确认顺序候选边界和统一预测候选配置；最终 L 从完整对照共同审阅后显式填写。当前禁止开放封存历史。
 
 以下仅供共同审阅后执行。从本包目录运行，原始工作簿和 B2 资产需保持原位。
 
@@ -16,12 +16,12 @@ $python = '[本机路径已移除]
 
 | 阶段 | scope |
 |---|---|
-| FORECAST_SELECT | partition_scope=CANDIDATE_B_NO_FINAL_TEST_HISTORY |
+| FORECAST_SELECT | partition_scope=CHRONOLOGICAL_COLD_VAL_CANDIDATE |
 | FREEZE_L | selection_sha256、forecast_scaler_sha256、共同选定的整数 length |
 | DIFFUSION_TRAINING | selection_sha256、freeze_sha256、length |
 | GENERATION | artifacts、selection_sha256、freeze_sha256、length、seed、strength、variant、count=36。artifacts 是对应 M0.best.pt 或 M1.best.pt、classifier.best.pt、diffusion_scaler.json、diffusion_samples.json 的文件名→SHA |
 | QUALITY | generated_manifests 按 λ0、5、10 排列的 samples.json SHA |
-| FORECAST_AUGMENT | partition_scope=CANDIDATE_B_NO_FINAL_TEST_HISTORY、length、selection_sha256、freeze_sha256、generated_manifests 按种子3407、42排列的 samples.json SHA |
+| FORECAST_AUGMENT | partition_scope=CHRONOLOGICAL_COLD_VAL_CANDIDATE、length、selection_sha256、freeze_sha256、generated_manifests 按种子3407、42排列的 samples.json SHA |
 
 用 Get-FileHash -Algorithm SHA256 并转小写获取 SHA。每个种子、模型和 λ 另作批准范围，目录不复用；两扩散模型共用同一种子分类器。
 
@@ -44,4 +44,3 @@ $common = @('--freeze','freeze_l.json','--selection',$selection,'--seed',$seed,'
 ```
 
 训练中断恢复在原命令上追加 --resume，保留同一目录、代码、配置、批准、种子和数据。生成结果仅在审批范围、manifest 和样本 SHA 一致时复用，质量报告使用新文件名。正式入口无 Final Test 读取选项。
-

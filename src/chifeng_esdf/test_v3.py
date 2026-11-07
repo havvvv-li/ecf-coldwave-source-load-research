@@ -97,10 +97,15 @@ class Integration(unittest.TestCase):
     def test_sealed_dates_guard(self):
         cfg = config()
         plan = index_plan(cfg)
-        self.assertEqual(len(plan),295)
-        self.assertEqual(sum(r["split"]=="Train" and r["label"]==1 for r in plan),9)
+        self.assertEqual(len(plan),334)
+        self.assertEqual([r["date"] for r in plan if r["analysis_split"]=="Cold-Val"],
+                         ["2022-11-28","2022-11-29","2022-11-30"])
+        self.assertTrue(all(r["source_split"]=="Test" for r in plan if r["analysis_split"]=="Cold-Val"))
+        self.assertTrue(any(r["source_split"]=="Test" and r["analysis_split"]=="Validation" for r in plan))
+        self.assertEqual(plan[-1]["date"],"2022-11-30")
+        self.assertEqual(sum(r["analysis_split"]=="Train" and r["label"]==1 for r in plan),9)
         with self.assertRaisesRegex(ValueError,"pinned"):
-            read_authorized(cfg,[*plan,dict(date="2022-12-14",first_excel_row=1,split="Test")])
+            read_authorized(cfg,[*plan,dict(date="2022-12-01",first_excel_row=1,split="Test")])
 
     def test_dual_resolution_and_tcn_causality(self):
         self.assertEqual(tuple(config()["seeds"]),SEEDS)
@@ -263,4 +268,3 @@ class Integration(unittest.TestCase):
 if __name__=="__main__":
     torch.set_num_threads(2)
     unittest.main(verbosity=2)
-

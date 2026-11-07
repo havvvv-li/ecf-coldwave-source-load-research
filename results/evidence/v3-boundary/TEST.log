@@ -1,0 +1,18 @@
+test_approval_and_checkpoint_integrity (__main__.Integration) ... ok
+test_augmentation_checks_guidance_and_frozen_selection (__main__.Integration) ... ok
+test_diffusion_components_share_prepared_fixture (__main__.Integration) ... ok
+test_dual_resolution_and_tcn_causality (__main__.Integration) ... ok
+test_ecf_dual_support_and_quality (__main__.Integration) ... ok
+test_forecast_training_and_resume_on_fixture (__main__.Integration) ... ok
+test_generation_identity_quality_and_augmentation (__main__.Integration) ... ok
+test_joint_noisy_epoch_is_component_independent (__main__.Integration) ... ok
+test_l_comparison_does_not_freeze_and_accepts_reviewed_length (__main__.Integration) ... ok
+test_sealed_dates_guard (__main__.Integration) ... ok
+test_seven_l_timestamp_and_first_target (__main__.Integration) ... ok
+test_target_partition_history_and_missing_gap (__main__.Integration) ... ok
+test_train_scaler_and_immutable_synthetic_scaling (__main__.Integration) ... ok
+
+----------------------------------------------------------------------
+Ran 13 tests in 43.086s
+
+OK

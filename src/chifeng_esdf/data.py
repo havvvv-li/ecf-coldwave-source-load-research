@@ -18,7 +18,10 @@ COLUMNS = dict(zip("KLMNOPQRST", WEATHER + POWER))
 
 def digest(path):
     with open(path, "rb") as stream:
-        return hashlib.sha256(stream.read()).hexdigest()
+        h = hashlib.sha256()
+        for chunk in iter(lambda: stream.read(1024*1024), b""):
+            h.update(chunk)
+        return h.hexdigest()
 
 
 def config():
@@ -37,44 +40,70 @@ def index_plan(cfg):
     require_hash(candidate, cfg["candidate_sha256"])
     require_hash(labels, cfg["b2_sha256"])
     require_hash(root / "ecf_b2_formal_20261106.zip", cfg["b2_zip_sha256"])
-    cold = cfg["cold_val"]  # Fixed whitelist, candidate table checked by digest.
+    policy = json.loads((HERE/"PARTITION_POLICY.json").read_text(encoding="utf-8"))
+    cold = policy["cold_val"]
+    cutoff = policy["final_test"]["start"]
+    if (cold != ["2022-11-28","2022-11-29","2022-11-30"] or cold != cfg["cold_val"]
+            or date.fromisoformat(cutoff)!=date.fromisoformat(cold[-1])+timedelta(days=1)):
+        raise ValueError("Candidate partition policy mismatch")
     plan = {}
     for offset in range(365):
         day = (date(2022, 1, 1) + timedelta(days=offset)).isoformat()
-        split = "Train" if day <= "2022-09-20" else (
-            "Validation" if day <= "2022-10-19" else ("Cold-Val" if day in cold else None))
-        if split:
-            plan[day] = dict(date=day, split=split, first_excel_row=2+96*offset)
+        if day >= cutoff:
+            break
+        source = "Train" if day <= "2022-09-20" else ("Validation" if day <= "2022-10-19" else "Test")
+        analysis = "Train" if source=="Train" else ("Cold-Val" if day in cold else "Validation")
+        plan[day] = dict(date=day, source_split=source, analysis_split=analysis, first_excel_row=2+96*offset)
     authorized = {day.encode():day for day in plan}
     with labels.open("rb") as stream:
         header = stream.readline().decode("utf-8-sig")
         for line in stream:
             key = line.split(b",", 1)[0]
             if key not in authorized:
-                continue
+                raise ValueError("Unexpected B2 date in authorized prefix")
             day = authorized[key]
             label = next(csv.DictReader([header, line.decode("utf-8")]))
-            expected = "Test" if day in cold else plan[day]["split"]
+            expected = plan[day]["source_split"]
             if label["split"] != expected or label["T05_scheme"] != "Train":
                 raise ValueError(f"B2 partition mismatch {day}")
             plan[day].update(label={"COLD": 1, "NONCOLD": 0, "UNDETERMINED": -1}[label["cold_label"]],
-                             t05_train=label["T05_train"], ecf_aux=label["ECF_train"])
+                             t05_train=label["T05_train"])
+            if day==cold[-1]:
+                break
     if any("label" not in row for row in plan.values()):
         raise ValueError("Missing B2 date")
+    if [r["date"] for r in plan.values() if r["source_split"]=="Test" and r["label"]==1]!=cold:
+        raise ValueError("First three B2 cold target days differ")
     return list(plan.values())
 
 
 def read_authorized(cfg, plan):
     if plan != index_plan(cfg):
-        raise ValueError("Only the pinned Train/Validation/Candidate-B plan can be decoded")
+        raise ValueError("Only the pinned chronological candidate plan can be decoded")
     workbook = os.environ["ECF_CHIFENG_WORKBOOK"]
     require_hash(workbook, cfg["workbook_sha256"])
     allowed = {r["first_excel_row"]+i: (j, i) for j, r in enumerate(plan) for i in range(96)}
     values = np.full((len(plan), 96, 10), np.nan)
     seen = set()
     with ZipFile(workbook) as archive:
-        # The XLSX container is decompressed as bytes. Disallowed rows are never XML-decoded.
-        xml = archive.read("xl/worksheets/sheet1.xml")
+        # Read only the worksheet prefix through the last authorized row. The file hash
+        # above is a separate byte-level integrity check without cell decoding.
+        end_marker = f'<row r="{max(allowed)}"'.encode()
+        xml = bytearray()
+        start = -1
+        with archive.open("xl/worksheets/sheet1.xml") as sheet:
+            while chunk := sheet.read(65536):
+                previous = len(xml)
+                xml.extend(chunk)
+                if start<0:
+                    start = xml.find(end_marker,max(0,previous-len(end_marker)))
+                if start>=0:
+                    close = xml.find(b"</row>",start)
+                    if close>=0:
+                        del xml[close+len(b"</row>"):]
+                        break
+            else:
+                raise ValueError("Missing final authorized worksheet row")
         strings = archive.read("xl/sharedStrings.xml")
         shared = list(re.finditer(rb"<si(?: [^>]*)?>.*?</si>",strings,re.S))
         decoded = {}

@@ -39,7 +39,7 @@ def run_model(args, cfg, arrays, run, dev, scaler_path):
             raise ValueError("Candidate class weight differs")
         model.log_prior_shift.copy_(weight.log())
     train_ids = torch.as_tensor(np.flatnonzero(split=="Train"),device=device)
-    val_ids = torch.as_tensor(np.flatnonzero(np.isin(split,["Validation","Cold-Val"])),device=device)
+    val_ids = torch.as_tensor(np.flatnonzero(split=="Validation"),device=device)
     x, y, mx, my = [torch.as_tensor(arrays[k], device=device) for k in ("x", "y", "mx", "my")]
 
     def batch_loss(ids, state, eps, masks, t, fixed_step=None):
@@ -70,20 +70,17 @@ def run_model(args, cfg, arrays, run, dev, scaler_path):
                 loss = out
             losses.append(loss)
         avg = torch.stack(losses).mean(0)
-        positive,negative = labels[ids]==1,labels[ids]==0
-        balanced = .5*(avg[positive].mean()+avg[negative].mean())
+        if not len(avg) or not avg.isfinite().all():
+            raise ValueError("Ordinary-Val score unavailable")
         plan = dev.plan
         days = {plan[i]["date"]:{"loss":v,"label":plan[i]["label"]} for i,v in zip(ids.tolist(),avg.tolist())}
-        report = dict(days=days,undetermined_dates=[plan[i]["date"] for i in val_ids.tolist()
-                                                    if plan[i]["label"]<0],
-                      normal_loss=avg[negative].mean().item(),cold_loss=avg[positive].mean().item())
+        report = dict(selection_split="Ordinary Val",days=days)
         if probs:
             p = torch.stack(probs).mean(0)
-            report.update(sensitivity=(p[positive]>=.5).float().mean().item(),
-                          specificity=(p[negative]<.5).float().mean().item())
             for day,value in zip(days,p.tolist()):
                 days[day]["probability"] = value
-        return balanced.item(),report
+        return avg.mean().item(),report
+
 
     name = args.variant if args.component == "denoiser" else "classifier"
     latest = run/f"{name}.latest.pt"

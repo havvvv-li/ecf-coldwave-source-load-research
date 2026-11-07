@@ -93,7 +93,7 @@ def main(args):
     scaler = read_json(files[2])
     if scaler["fit_scope"]!="real_Train_only" or scaler["manifest_sha256"]!=digest(HERE/"DATA_MANIFEST.json"):
         raise ValueError("Scaler source mismatch")
-    days = [r["date"] for r in read_json(HERE/"DATA_MANIFEST.json") if r["split"]=="Train" and r["label"]==1]
+    days = [r["date"] for r in read_json(HERE/"DATA_MANIFEST.json") if r["analysis_split"]=="Train" and r["label"]==1]
     generate(denoiser,classifier,scaler,device,length,args.seed,args.strength,args.variant,days,scope,"formal",args.out)
 
 
@@ -105,4 +105,3 @@ if __name__=="__main__":
     parser.add_argument("--strength",type=int,choices=config()["guidance"],required=True)
     parser.add_argument("--seed",type=int,choices=config()["seeds"],required=True)
     main(parser.parse_args())
-

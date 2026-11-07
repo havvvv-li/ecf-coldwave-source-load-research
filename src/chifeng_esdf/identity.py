@@ -9,9 +9,8 @@ from data import HERE, digest, config
 
 
 def identity():
-    paths = sorted(HERE.glob("*.py")) + [HERE/name for name in (
-        "config.json","DATA_MANIFEST.json","INTEGRATED_RESEARCH_PROTOCOL.md","RESEARCH_DECISION_LEDGER.md",
-        "CHIFENG_ESDF_V3_UNIFIED_TASKBOOK.md","PARTITION_POLICY.json")]
+    paths = sorted(p for p in HERE.iterdir() if p.suffix in {".py",".md",".json"}
+                   and p.name not in {"APPROVAL_PENDING.json"})
     return dict(code={p.name:digest(p) for p in paths},
                 data={key:value for key,value in config().items() if key.endswith("_sha256")},
                 label_version=config()["t05_label_version"],

@@ -1,10 +1,29 @@
 {
-  "status": "CANDIDATE_B_PENDING_JOINT_REVIEW",
+  "status": "CHRONOLOGICAL_CANDIDATE_PENDING_JOINT_REVIEW",
   "timezone": "Asia/Shanghai",
-  "train": ["2022-01-01", "2022-09-20"],
-  "ordinary_val": ["2022-09-21", "2022-10-19"],
-  "cold_val": ["2022-12-13", "2022-12-15", "2022-12-16"],
-  "final_test": {"original_test": ["2022-10-20", "2022-12-31"], "exclude": "cold_val", "access": "SEALED_INCLUDING_HISTORY"},
+  "train": [
+    "2022-01-01",
+    "2022-09-20"
+  ],
+  "ordinary_val": [
+    "2022-09-21",
+    "2022-11-27"
+  ],
+  "cold_val": [
+    "2022-11-28",
+    "2022-11-29",
+    "2022-11-30"
+  ],
+  "final_test": {
+    "start": "2022-12-01",
+    "end": "2022-12-31",
+    "access": "SEALED_INCLUDING_HISTORY"
+  },
   "t05_labels": "ECF-B2-FORMAL-20261106/CHIFENG/Train",
-  "decision_source": "RESEARCH_DECISION_LEDGER.md"
+  "decision_source": "RESEARCH_DECISION_LEDGER.md",
+  "historical_random_b": [
+    "2022-12-13",
+    "2022-12-15",
+    "2022-12-16"
+  ]
 }

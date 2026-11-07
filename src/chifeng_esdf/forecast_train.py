@@ -14,20 +14,23 @@ from forecast_scaler import ForecastScaler
 from identity import authorize, freeze_selection, identity, load_checkpoint, read_json, save_checkpoint, write_json, verified_result
 from pipeline_data import Development
 from weather_alignment import L_VALUES
+from device_windows import DeviceWindows
 
 TARGETS = ("wind","pv","load")
 
 
 @torch.no_grad()
-def predict(model, windows, scaler, target, device):
+def predict(model, windows, scaler, target, device, prepared=None):
     valid = np.flatnonzero(windows.target_valid[:,target])
+    if prepared is None:
+        prepared = DeviceWindows([windows],[valid],scaler,target,device)
     predictions = []
     model.eval()
     for start in range(0,len(valid),128):
-        x,_ = windows.batch(valid[start:start+128],scaler,target)
-        predictions.extend(model(torch.from_numpy(x).to(device)).cpu().numpy())
+        x = prepared.validation_batch(start,start+128)
+        predictions.append(model(x))
     idx = windows.index[valid]
-    return windows.times[idx],windows.power[idx,target],scaler.inverse(np.asarray(predictions),target)
+    return windows.times[idx],windows.power[idx,target],scaler.inverse(torch.cat(predictions).cpu().numpy() if predictions else np.empty(0),target)
 
 
 def train_arm(path, binding, dataset, ordinary, cold, scaler, cfg, device, resume):
@@ -58,6 +61,8 @@ def train_arm(path, binding, dataset, ordinary, cold, scaler, cfg, device, resum
     if not len(dataset):
         raise ValueError("Empty training support")
     began = time.perf_counter()
+    training = DeviceWindows(dataset.windows,dataset.rows,scaler,target,device)
+    ordinary_prepared = DeviceWindows([ordinary],[np.flatnonzero(ordinary.target_valid[:,target])],scaler,target,device)
     if device.type=="cuda":
         torch.cuda.reset_peak_memory_stats()
     for epoch in range(start,cfg["epochs"]):
@@ -66,24 +71,26 @@ def train_arm(path, binding, dataset, ordinary, cold, scaler, cfg, device, resum
         torch.manual_seed(seed+epoch)
         permutation = np.random.default_rng(seed+epoch).permutation(len(dataset))
         model.train()
-        ratios, loss_sum = [], 0.
+        ratios, losses, weights = [], [], []
+        device_order = torch.from_numpy(permutation).to(device)
         for offset in range(0,len(permutation),cfg["batch_size"]):
             batch = permutation[offset:offset+cfg["batch_size"]]
             optimizer.zero_grad(set_to_none=True)
-            count = 0
-            for head in range(0,len(batch),cfg["microbatch"]):
-                x,y,n = dataset.batch(batch[head:head+cfg["microbatch"]],scaler)
-                count += n
-                output = model(torch.from_numpy(x).to(device))
-                loss = F.mse_loss(output,torch.from_numpy(y).to(device),reduction="sum")/len(batch)
-                if not loss.isfinite():
-                    raise FloatingPointError("Nonfinite TCN loss")
+            x,y = training.batch(device_order[offset:offset+len(batch)])
+            count = np.count_nonzero(batch>=training.real_count)
+            for inputs,targets in zip(x.split(cfg["microbatch"]),y.split(cfg["microbatch"])):
+                loss = F.mse_loss(model(inputs),targets,reduction="sum")/len(batch)
                 loss.backward()
-                loss_sum += loss.item()*len(batch)
+                losses.append(loss.detach())
+                weights.append(len(batch))
             torch.nn.utils.clip_grad_norm_(model.parameters(),cfg["grad_clip"],error_if_nonfinite=True)
             optimizer.step()
             ratios.append(count/len(batch))
-        _,actual,pred = predict(model,ordinary,scaler,target,device)
+        scalars = torch.stack(losses).cpu().tolist()
+        if not all(map(math.isfinite,scalars)):
+            raise FloatingPointError("Nonfinite TCN loss")
+        loss_sum = sum(loss*weight for loss,weight in zip(scalars,weights))
+        _,actual,pred = predict(model,ordinary,scaler,target,device,ordinary_prepared)
         score = float(np.mean(np.square((pred-actual)/scaler.scale[target])))
         if not math.isfinite(score):
             raise FloatingPointError("Invalid ordinary-Val MSE")
@@ -96,10 +103,10 @@ def train_arm(path, binding, dataset, ordinary, cold, scaler, cfg, device, resum
             save_checkpoint(best_path,state,binding)
         save_checkpoint(latest,state,binding)
         write_json(path/f"epoch_{epoch:03d}.json",dict(train_mse=loss_sum/len(dataset),ordinary_mse=score,
-                   batch_synthetic_fraction=ratios,lr=optimizer.param_groups[0]["lr"]))
+                   batch_synthetic_fraction=[float(x) for x in ratios],lr=optimizer.param_groups[0]["lr"]))
     winner = load_checkpoint(best_path,binding,device)
     model.load_state_dict(winner["model"])
-    t,a,p = predict(model,ordinary,scaler,target,device)
+    t,a,p = predict(model,ordinary,scaler,target,device,ordinary_prepared)
     ct,ca,cp = predict(model,cold,scaler,target,device)
     real = dataset.windows[0]
     use = real.index[real.target_valid[:,target]]
@@ -219,4 +226,3 @@ if __name__=="__main__":
         parser.add_argument("--"+name,type=Path)
     parser.add_argument("--resume",action="store_true")
     main(parser.parse_args())
-

@@ -3,7 +3,7 @@ import numpy as np
 from data import HERE, config, index_plan, read_authorized, timestamps, digest, fit_scaler, normalize
 from identity import read_json
 from weather_alignment import grids, lookup
-from window_builder import Windows
+from window_builder import Windows, Timeline
 
 
 class Development:
@@ -15,17 +15,18 @@ class Development:
         self.weather, self.power = read_authorized(cfg,self.plan)
         self.days = np.array([r["date"] for r in self.plan],dtype="datetime64[D]")
         self.labels = np.array([r["label"] for r in self.plan])
-        self.split = np.array([r["split"] for r in self.plan])
+        self.split = np.array([r["analysis_split"] for r in self.plan])
         self.threshold = float(self.plan[0]["t05_train"])
         self.manifest_sha256 = digest(HERE/"DATA_MANIFEST.json")
         self.pt = np.concatenate([timestamps(d,15,96) for d in self.days])
         self.wt = np.concatenate([timestamps(d,60,24) for d in self.days])
+        self.timeline = Timeline(self.pt,self.power.reshape(-1,3),self.wt,self.weather.reshape(-1,8))
 
     def windows(self, length, split):
         if split not in ("Train","Validation","Cold-Val"):
             raise ValueError("Sealed target partition")
         return Windows(self.pt,self.power.reshape(-1,3),self.wt,self.weather.reshape(-1,8),
-                       np.repeat(self.split==split,96),length,split)
+                       np.repeat(self.split==split,96),length,split,timeline=self.timeline)
 
     def diffusion_context(self, length):
         weather,power = [],[]
@@ -38,7 +39,7 @@ class Development:
     def diffusion_manifest(self, length):
         return dict(length=length,label_version=config()["t05_label_version"],
                     daily_manifest_sha256=self.manifest_sha256,
-                    rows=[dict(target_day=r["date"],split=r["split"],label=r["label"],
+                    rows=[dict(target_day=r["date"],source_split=r["source_split"],analysis_split=r["analysis_split"],label=r["label"],
                                label_source="B2 DAILY_ECF_RESULTS.csv/T05-Train",
                                history_start=str(grids(r["date"],length)[0][0])) for r in self.plan])
 

@@ -1,0 +1,729 @@
+{
+  "device": "NVIDIA GeForce RTX 3050 Laptop GPU",
+  "ram_note": "process peak sampled at end on Windows",
+  "free_disk_bytes": 1546686464,
+  "development": {
+    "development_read_including_first_features_s": 5.085941800032742,
+    "feature_rebuild_s": 0.013973399996757507,
+    "train_scaler_fit_s": 0.009697499976027757,
+    "scale_timeline_s": 0.004132299975026399,
+    "index_wall_s": {
+      "4": 0.00151269999332726,
+      "16": 0.0022753000375814736,
+      "48": 0.002500700007658452,
+      "96": 0.0016824000049382448,
+      "192": 0.001491700008045882,
+      "225": 0.0023686999920755625,
+      "288": 0.0014250999665819108
+    }
+  },
+  "lengths": {
+    "4": {
+      "baseline": {
+        "training_batch_wall_s": 0.1349358999868855,
+        "validation_512_wall_s": 0.053590099967550486,
+        "setup_wall_s": 3.0099996365606785e-05,
+        "validation_setup_wall_s": 8.129997877404094e-05,
+        "checkpoint_hash_write_wall_s": 0.07759349996922538,
+        "checkpoint_bytes": 641022,
+        "cpu_process_s": 0.234375,
+        "peak_allocated_bytes": 24178688,
+        "peak_reserved_bytes": 46137344,
+        "cpu_stage_wall_s": {
+          "numpy_batch": 0.0013481000205501914,
+          "h2d": 0.002827899996191263,
+          "forward": 0.03647900000214577,
+          "backward": 0.04312170000048354,
+          "clip": 0.0036642999621108174,
+          "optimizer": 0.007303999969735742
+        },
+        "cuda_event_stage_s": {
+          "h2d": 0.0016875520050525666,
+          "forward": 0.04799692726135254,
+          "backward": 0.06626508903503418,
+          "clip": 0.003449824094772339,
+          "optimizer": 0.007256063938140869
+        },
+        "val_mae": 0.7839668393135071
+      },
+      "optimized": {
+        "training_batch_wall_s": 0.13009389996295795,
+        "validation_512_wall_s": 0.06065379997016862,
+        "setup_wall_s": 0.0018059000140056014,
+        "validation_setup_wall_s": 0.0011142999865114689,
+        "checkpoint_hash_write_wall_s": 0.08495970000512898,
+        "checkpoint_bytes": 641022,
+        "cpu_process_s": 0.234375,
+        "peak_allocated_bytes": 24276480,
+        "peak_reserved_bytes": 46137344,
+        "cpu_stage_wall_s": {
+          "h2d": 0.00024970003869384527,
+          "gather": 0.0005940000410191715,
+          "forward": 0.05250560003332794,
+          "backward": 0.05778969993116334,
+          "clip": 0.010517099988646805,
+          "optimizer": 0.005091300001367927
+        },
+        "cuda_event_stage_s": {
+          "h2d": 0.00015360000729560853,
+          "gather": 0.0005130239725112915,
+          "forward": 0.049965055465698245,
+          "backward": 0.06876467227935791,
+          "clip": 0.0018083839416503907,
+          "optimizer": 0.006102015972137451
+        },
+        "val_mae": 0.7839668393135071
+      },
+      "max_absolute_error": {
+        "forward": 0.0,
+        "loss": 0.0,
+        "gradient": 1.1175870895385742e-08,
+        "updated_parameters": 1.4901161193847656e-08,
+        "validation_prediction": 0.0
+      }
+    },
+    "16": {
+      "baseline": {
+        "training_batch_wall_s": 0.14531200000783429,
+        "validation_512_wall_s": 0.06262610002886504,
+        "setup_wall_s": 2.5999965146183968e-05,
+        "validation_setup_wall_s": 0.00011029996676370502,
+        "checkpoint_hash_write_wall_s": 0.07158980000531301,
+        "checkpoint_bytes": 641022,
+        "cpu_process_s": 0.265625,
+        "peak_allocated_bytes": 27374080,
+        "peak_reserved_bytes": 48234496,
+        "cpu_stage_wall_s": {
+          "numpy_batch": 0.0017932000337168574,
+          "h2d": 0.006530999962706119,
+          "forward": 0.04285429994342849,
+          "backward": 0.04643500008387491,
+          "clip": 0.0026472999597899616,
+          "optimizer": 0.005486499983817339
+        },
+        "cuda_event_stage_s": {
+          "h2d": 0.005382688030600548,
+          "forward": 0.04967526435852051,
+          "backward": 0.07184383964538574,
+          "clip": 0.002500191926956177,
+          "optimizer": 0.006311935901641846
+        },
+        "val_mae": 0.7742434144020081
+      },
+      "optimized": {
+        "training_batch_wall_s": 0.11839639995014295,
+        "validation_512_wall_s": 0.048970499949064106,
+        "setup_wall_s": 0.0015773000195622444,
+        "validation_setup_wall_s": 0.0011086000013165176,
+        "checkpoint_hash_write_wall_s": 0.07846590003464371,
+        "checkpoint_bytes": 641022,
+        "cpu_process_s": 0.21875,
+        "peak_allocated_bytes": 27540992,
+        "peak_reserved_bytes": 48234496,
+        "cpu_stage_wall_s": {
+          "h2d": 0.00022810004884377122,
+          "gather": 0.0005701000336557627,
+          "forward": 0.03745389997493476,
+          "backward": 0.0377411000081338,
+          "clip": 0.032717599999159575,
+          "optimizer": 0.007297799980733544
+        },
+        "cuda_event_stage_s": {
+          "h2d": 0.00011161600053310394,
+          "gather": 0.0005222399830818176,
+          "forward": 0.04378214359283447,
+          "backward": 0.06332108688354492,
+          "clip": 0.0015155199766159057,
+          "optimizer": 0.007227392196655274
+        },
+        "val_mae": 0.7742434144020081
+      },
+      "max_absolute_error": {
+        "forward": 0.0,
+        "loss": 0.0,
+        "gradient": 6.51925802230835e-09,
+        "updated_parameters": 7.450580596923828e-09,
+        "validation_prediction": 0.0
+      }
+    },
+    "48": {
+      "baseline": {
+        "training_batch_wall_s": 0.10168069996871054,
+        "validation_512_wall_s": 0.04434259998379275,
+        "setup_wall_s": 3.290001768618822e-05,
+        "validation_setup_wall_s": 4.770001396536827e-05,
+        "checkpoint_hash_write_wall_s": 0.06482120003784075,
+        "checkpoint_bytes": 641022,
+        "cpu_process_s": 0.15625,
+        "peak_allocated_bytes": 152145920,
+        "peak_reserved_bytes": 192937984,
+        "cpu_stage_wall_s": {
+          "numpy_batch": 0.002473600034136325,
+          "h2d": 0.002701799909118563,
+          "forward": 0.039115100051276386,
+          "backward": 0.046274300024379045,
+          "clip": 0.0019868999952450395,
+          "optimizer": 0.0056035000015981495
+        },
+        "cuda_event_stage_s": {
+          "h2d": 0.0017112640142440795,
+          "forward": 0.038983680725097655,
+          "backward": 0.045826047897338865,
+          "clip": 0.0018660800457000733,
+          "optimizer": 0.005588992118835449
+        },
+        "val_mae": 0.7807032465934753
+      },
+      "optimized": {
+        "training_batch_wall_s": 0.09917850000783801,
+        "validation_512_wall_s": 0.030541500018443912,
+        "setup_wall_s": 0.002619299979414791,
+        "validation_setup_wall_s": 0.0008558999979868531,
+        "checkpoint_hash_write_wall_s": 0.07059279998065904,
+        "checkpoint_bytes": 641022,
+        "cpu_process_s": 0.1875,
+        "peak_allocated_bytes": 152497152,
+        "peak_reserved_bytes": 192937984,
+        "cpu_stage_wall_s": {
+          "h2d": 0.0001965999836102128,
+          "gather": 0.00046629999997094274,
+          "forward": 0.03869629994733259,
+          "backward": 0.05048149992944673,
+          "clip": 0.002325999957975,
+          "optimizer": 0.005182900000363588
+        },
+        "cuda_event_stage_s": {
+          "h2d": 0.0001290239989757538,
+          "gather": 0.00044441598653793336,
+          "forward": 0.03846553611755371,
+          "backward": 0.050135040283203126,
+          "clip": 0.002238464117050171,
+          "optimizer": 0.005131264209747314
+        },
+        "val_mae": 0.7807032465934753
+      },
+      "max_absolute_error": {
+        "forward": 0.0,
+        "loss": 0.0,
+        "gradient": 0.0,
+        "updated_parameters": 0.0,
+        "validation_prediction": 0.0
+      }
+    },
+    "96": {
+      "baseline": {
+        "training_batch_wall_s": 0.1168341999873519,
+        "validation_512_wall_s": 0.08304800000041723,
+        "setup_wall_s": 3.99000127799809e-05,
+        "validation_setup_wall_s": 4.2899977415800095e-05,
+        "checkpoint_hash_write_wall_s": 0.07015799998771399,
+        "checkpoint_bytes": 641022,
+        "cpu_process_s": 0.234375,
+        "peak_allocated_bytes": 43731456,
+        "peak_reserved_bytes": 201326592,
+        "cpu_stage_wall_s": {
+          "numpy_batch": 0.004188099934253842,
+          "h2d": 0.003523999999742955,
+          "forward": 0.043484600028023124,
+          "backward": 0.0519143000128679,
+          "clip": 0.001945100026205182,
+          "optimizer": 0.006863299990072846
+        },
+        "cuda_event_stage_s": {
+          "h2d": 0.002183903992176056,
+          "forward": 0.04333055877685547,
+          "backward": 0.05233766365051269,
+          "clip": 0.0018642879724502565,
+          "optimizer": 0.00683622407913208
+        },
+        "val_mae": 0.7871158719062805
+      },
+      "optimized": {
+        "training_batch_wall_s": 0.10768590000225231,
+        "validation_512_wall_s": 0.06440710002789274,
+        "setup_wall_s": 0.0013205999857746065,
+        "validation_setup_wall_s": 0.0012232999433763325,
+        "checkpoint_hash_write_wall_s": 0.07198970002355054,
+        "checkpoint_bytes": 641022,
+        "cpu_process_s": 0.203125,
+        "peak_allocated_bytes": 44359168,
+        "peak_reserved_bytes": 201326592,
+        "cpu_stage_wall_s": {
+          "h2d": 0.00024969998048618436,
+          "gather": 0.0014081000117585063,
+          "forward": 0.03980230004526675,
+          "backward": 0.05401009990600869,
+          "clip": 0.0018053000094369054,
+          "optimizer": 0.008436000032816082
+        },
+        "cuda_event_stage_s": {
+          "h2d": 0.000159743994474411,
+          "gather": 0.001385472059249878,
+          "forward": 0.03952025604248047,
+          "backward": 0.053617663383483886,
+          "clip": 0.001768447995185852,
+          "optimizer": 0.00841113567352295
+        },
+        "val_mae": 0.7871158719062805
+      },
+      "max_absolute_error": {
+        "forward": 0.0,
+        "loss": 0.0,
+        "gradient": 0.0,
+        "updated_parameters": 0.0,
+        "validation_prediction": 0.0
+      }
+    },
+    "192": {
+      "baseline": {
+        "training_batch_wall_s": 0.11049089999869466,
+        "validation_512_wall_s": 0.05922910000663251,
+        "setup_wall_s": 2.859998494386673e-05,
+        "validation_setup_wall_s": 5.289999535307288e-05,
+        "checkpoint_hash_write_wall_s": 0.053320599952712655,
+        "checkpoint_bytes": 641022,
+        "cpu_process_s": 0.140625,
+        "peak_allocated_bytes": 159638016,
+        "peak_reserved_bytes": 220200960,
+        "cpu_stage_wall_s": {
+          "numpy_batch": 0.005383000010624528,
+          "h2d": 0.0019739000126719475,
+          "forward": 0.038873600016813725,
+          "backward": 0.052767899993341416,
+          "clip": 0.0013722999719902873,
+          "optimizer": 0.006981000013183802
+        },
+        "cuda_event_stage_s": {
+          "h2d": 0.001130400002002716,
+          "forward": 0.03861519908905029,
+          "backward": 0.05243606472015381,
+          "clip": 0.0013236160278320313,
+          "optimizer": 0.006931647777557373
+        },
+        "val_mae": 0.7947429418563843
+      },
+      "optimized": {
+        "training_batch_wall_s": 0.09071409999160096,
+        "validation_512_wall_s": 0.025992899958509952,
+        "setup_wall_s": 0.001208400004543364,
+        "validation_setup_wall_s": 0.0014398000203073025,
+        "checkpoint_hash_write_wall_s": 0.047770800010766834,
+        "checkpoint_bytes": 641022,
+        "cpu_process_s": 0.15625,
+        "peak_allocated_bytes": 161184256,
+        "peak_reserved_bytes": 220200960,
+        "cpu_stage_wall_s": {
+          "h2d": 0.00026050000451505184,
+          "gather": 0.0005633999826386571,
+          "forward": 0.038854199985507876,
+          "backward": 0.04243289999430999,
+          "clip": 0.001577800023369491,
+          "optimizer": 0.005387199984397739
+        },
+        "cuda_event_stage_s": {
+          "h2d": 0.00016896000504493713,
+          "gather": 0.0004986880123615265,
+          "forward": 0.038586527824401855,
+          "backward": 0.04214076805114746,
+          "clip": 0.0015278079509735108,
+          "optimizer": 0.005313536167144775
+        },
+        "val_mae": 0.7947429418563843
+      },
+      "max_absolute_error": {
+        "forward": 0.0,
+        "loss": 0.0,
+        "gradient": 0.0,
+        "updated_parameters": 0.0,
+        "validation_prediction": 0.0
+      }
+    },
+    "225": {
+      "baseline": {
+        "training_batch_wall_s": 0.10269349999725819,
+        "validation_512_wall_s": 0.05646399996476248,
+        "setup_wall_s": 2.1599989850074053e-05,
+        "validation_setup_wall_s": 4.529999569058418e-05,
+        "checkpoint_hash_write_wall_s": 0.054680899949744344,
+        "checkpoint_bytes": 641022,
+        "cpu_process_s": 0.203125,
+        "peak_allocated_bytes": 160260608,
+        "peak_reserved_bytes": 220200960,
+        "cpu_stage_wall_s": {
+          "numpy_batch": 0.006359400111250579,
+          "h2d": 0.0020694000413641334,
+          "forward": 0.036728299979586154,
+          "backward": 0.046196999901439995,
+          "clip": 0.003218500001821667,
+          "optimizer": 0.004135399998631328
+        },
+        "cuda_event_stage_s": {
+          "h2d": 0.0011913600265979767,
+          "forward": 0.03648927974700928,
+          "backward": 0.04572665596008301,
+          "clip": 0.003117471933364868,
+          "optimizer": 0.0040878081321716305
+        },
+        "val_mae": 0.8293493390083313
+      },
+      "optimized": {
+        "training_batch_wall_s": 0.08616090001305565,
+        "validation_512_wall_s": 0.03572490002261475,
+        "setup_wall_s": 0.0010815999703481793,
+        "validation_setup_wall_s": 0.0009904000326059759,
+        "checkpoint_hash_write_wall_s": 0.06012810004176572,
+        "checkpoint_bytes": 641022,
+        "cpu_process_s": 0.171875,
+        "peak_allocated_bytes": 162048512,
+        "peak_reserved_bytes": 220200960,
+        "cpu_stage_wall_s": {
+          "h2d": 0.00024130003293976188,
+          "gather": 0.0005517000099644065,
+          "forward": 0.03507859993260354,
+          "backward": 0.04050519998418167,
+          "clip": 0.0015687000122852623,
+          "optimizer": 0.006442099984269589
+        },
+        "cuda_event_stage_s": {
+          "h2d": 0.00016179199516773223,
+          "gather": 0.0004904960095882415,
+          "forward": 0.03475558423995972,
+          "backward": 0.04016121673583985,
+          "clip": 0.0014866880178451539,
+          "optimizer": 0.006359039783477783
+        },
+        "val_mae": 0.8293493390083313
+      },
+      "max_absolute_error": {
+        "forward": 0.0,
+        "loss": 0.0,
+        "gradient": 0.0,
+        "updated_parameters": 0.0,
+        "validation_prediction": 0.0
+      }
+    },
+    "288": {
+      "baseline": {
+        "training_batch_wall_s": 0.09783230000175536,
+        "validation_512_wall_s": 0.07399220002116635,
+        "setup_wall_s": 2.1799991372972727e-05,
+        "validation_setup_wall_s": 8.229998638853431e-05,
+        "checkpoint_hash_write_wall_s": 0.061967200017534196,
+        "checkpoint_bytes": 641022,
+        "cpu_process_s": 0.203125,
+        "peak_allocated_bytes": 161935872,
+        "peak_reserved_bytes": 220200960,
+        "cpu_stage_wall_s": {
+          "numpy_batch": 0.0070979000884108245,
+          "h2d": 0.0019274000078439713,
+          "forward": 0.03313580004032701,
+          "backward": 0.04121629998553544,
+          "clip": 0.0017417999915778637,
+          "optimizer": 0.009386999998241663
+        },
+        "cuda_event_stage_s": {
+          "h2d": 0.0010927359908819198,
+          "forward": 0.03293798398971558,
+          "backward": 0.04084025573730469,
+          "clip": 0.0016498880386352538,
+          "optimizer": 0.009143296241760255
+        },
+        "val_mae": 0.8258070349693298
+      },
+      "optimized": {
+        "training_batch_wall_s": 0.09709470003144816,
+        "validation_512_wall_s": 0.03908179997233674,
+        "setup_wall_s": 0.0007304999744519591,
+        "validation_setup_wall_s": 0.0006802999996580184,
+        "checkpoint_hash_write_wall_s": 0.056057400011923164,
+        "checkpoint_bytes": 641022,
+        "cpu_process_s": 0.15625,
+        "peak_allocated_bytes": 164184064,
+        "peak_reserved_bytes": 220200960,
+        "cpu_stage_wall_s": {
+          "h2d": 0.00015550001990050077,
+          "gather": 0.0003738999948836863,
+          "forward": 0.03350020002108067,
+          "backward": 0.056088400015141815,
+          "clip": 0.0015570999821648002,
+          "optimizer": 0.003833700029645115
+        },
+        "cuda_event_stage_s": {
+          "h2d": 9.728000313043594e-05,
+          "gather": 0.0003440000116825104,
+          "forward": 0.033258496284484865,
+          "backward": 0.05574963188171387,
+          "clip": 0.0014899200201034545,
+          "optimizer": 0.0037918720245361326
+        },
+        "val_mae": 0.8258070349693298
+      },
+      "max_absolute_error": {
+        "forward": 0.0,
+        "loss": 0.0,
+        "gradient": 0.0,
+        "updated_parameters": 0.0,
+        "validation_prediction": 0.0
+      }
+    }
+  },
+  "tolerances": {
+    "rtol": 1e-05,
+    "atol": 1e-06
+  },
+  "gpu_device_samples_util_percent_and_used_mib": [
+    [
+      9,
+      1579
+    ],
+    [
+      2,
+      1631
+    ],
+    [
+      0,
+      1631
+    ],
+    [
+      0,
+      1631
+    ],
+    [
+      0,
+      1631
+    ],
+    [
+      0,
+      1631
+    ],
+    [
+      0,
+      1631
+    ],
+    [
+      0,
+      1631
+    ],
+    [
+      0,
+      1631
+    ],
+    [
+      0,
+      1631
+    ],
+    [
+      0,
+      1631
+    ],
+    [
+      0,
+      1631
+    ],
+    [
+      0,
+      1631
+    ],
+    [
+      0,
+      1631
+    ],
+    [
+      0,
+      1631
+    ],
+    [
+      0,
+      1631
+    ],
+    [
+      0,
+      1631
+    ],
+    [
+      0,
+      1631
+    ],
+    [
+      0,
+      1631
+    ],
+    [
+      0,
+      1631
+    ],
+    [
+      0,
+      1631
+    ],
+    [
+      0,
+      1631
+    ],
+    [
+      0,
+      1631
+    ],
+    [
+      0,
+      1631
+    ],
+    [
+      0,
+      1631
+    ],
+    [
+      0,
+      1631
+    ],
+    [
+      0,
+      1631
+    ],
+    [
+      0,
+      1631
+    ],
+    [
+      0,
+      1631
+    ],
+    [
+      0,
+      1631
+    ],
+    [
+      0,
+      1631
+    ],
+    [
+      0,
+      1631
+    ],
+    [
+      0,
+      1633
+    ],
+    [
+      3,
+      1651
+    ],
+    [
+      6,
+      1673
+    ],
+    [
+      10,
+      1683
+    ],
+    [
+      19,
+      1725
+    ],
+    [
+      33,
+      1725
+    ],
+    [
+      5,
+      1725
+    ],
+    [
+      31,
+      1725
+    ],
+    [
+      39,
+      1725
+    ],
+    [
+      45,
+      1725
+    ],
+    [
+      40,
+      1727
+    ],
+    [
+      30,
+      1727
+    ],
+    [
+      36,
+      1727
+    ],
+    [
+      28,
+      1733
+    ],
+    [
+      21,
+      1865
+    ],
+    [
+      29,
+      1865
+    ],
+    [
+      30,
+      1865
+    ],
+    [
+      26,
+      1873
+    ],
+    [
+      50,
+      1873
+    ],
+    [
+      30,
+      1873
+    ],
+    [
+      39,
+      1873
+    ],
+    [
+      3,
+      1891
+    ],
+    [
+      22,
+      1891
+    ],
+    [
+      21,
+      1891
+    ],
+    [
+      18,
+      1891
+    ],
+    [
+      28,
+      1891
+    ],
+    [
+      28,
+      1891
+    ],
+    [
+      13,
+      1891
+    ],
+    [
+      37,
+      1891
+    ],
+    [
+      34,
+      1891
+    ]
+  ],
+  "benchmark_wall_s": 21.938288100005593,
+  "benchmark_cpu_process_s": 24.46875,
+  "peak_process_working_set_bytes": 1116065792,
+  "process_io_read_bytes": 101224049,
+  "process_io_write_bytes": 13463160
+}
