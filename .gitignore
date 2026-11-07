@@ -11,6 +11,6 @@
 .env.*
 *.local.json
 __pycache__/
-runs/
+/runs/
 raw/
 inputs/
