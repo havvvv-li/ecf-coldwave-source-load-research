@@ -1,6 +1,6 @@
 path,bytes,sha256,asset,source_member,source_sha256,handling
 .gitattributes,8,705fd4d6451a31d36b3df7de96f83f30ac976c9b4a6d1e51671d8e2f33e2d0da,repository governance,,,CREATED
-.gitignore,111,2b1fefdab67e004ffc15067411fc1d615a0db6e3457184cfc538d299e3e403e7,repository governance,,,CREATED
+.gitignore,112,f06eff9ab872dd9c399c36ac89e1fc098c2dbb3be3c7745f85e2ac642e215009,repository governance,,,CREATED
 CODEX_WORK_STATUS.md,436,5e4dfd5fe7cac9e86ede24814546d36dcae9bfc5f7ea5251438107a4ca6bd5e0,repository governance,,,CREATED
 CONTRIBUTING_RESEARCH.md,719,682ac1d46b4df79fc8e81924ae68f240ba61e72ef1f0383b272a2ca512c54aec,repository governance,,,CREATED
 DECISION_CHANGELOG.md,393,d72e90a23779eb853d9657874fdc4a278be33a348c7bb252fc7c5d765c3e4963,repository governance,,,CREATED
