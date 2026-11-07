@@ -1,0 +1,63 @@
+{
+  "identity": {
+    "code": {
+      "acceptance.py": "c7517ad12c92bb4cb835449f70e30edd6991ff9eca8e4c784d78cd1cb39696db",
+      "approval_template.py": "a624b73c9b3efd65ee822d82fa9c8c3e6325a82dcd829b30d9f9bb254e65cbc6",
+      "augmentation_adapter.py": "45fb3b0176bcba9ae82a8d1006770955d23535d651052d2b756e261fd99a49f1",
+      "bench_shared_noise.py": "f846a37fbf6020fbb29de7b3e7a64d3b9343f39c85b8a187cfde4209f440587e",
+      "benchmark.py": "6dc5fef7334be6a62c273688e47b71afa96575a79da69ef4fe3753aafea93713",
+      "classifier.py": "12a49736b6ae448d409a7879a9c35f83eea6fe37b6b00cd8888d835ab0856312",
+      "data.py": "5df38e81cb3073acb7ea7e0b8ad26295c622372e513b4e17e9db7fd0ccf05c08",
+      "ecf_guidance.py": "f8679bfe17126425ac9efdcbfbc7899dbd21971829350aed0b37d4b6b3a289bb",
+      "evaluate_synthetic.py": "c493e641a89b34ada8b07bdcd1d9c676eb17691567a7fa9af7a4fd8e2594268c",
+      "forecast_evaluate.py": "3bc3c232b7e40eae824d828e937493ed1ef165aa0349951793067da65d53a2da",
+      "forecast_model.py": "6313645ae84e3e3c5be1385449304c269fed6c2c20fce25af531a5a1fcdb3be5",
+      "forecast_scaler.py": "b2cff9eb92dcb5c22fcaec85ed0b5d69b636a8d39bd5f4bd5a4ed5fc128c979a",
+      "forecast_train.py": "1befedd1e346cbf0fafbc084814bdd2dd49f8433607d19bcfb4498d0292d9b20",
+      "generate.py": "97aff0c4b5d3441ff4822906fd18626cf3a4b549bb4e3eba9a7f84d4a42f0a6f",
+      "identity.py": "4459ed89a2f57ddee00519affe7a73d60d0da0b6df04997d0c27aad1cbc3a7ea",
+      "model.py": "0ec0f9b8a8455c0fed15782782ab7eceb0d88ba24a5d5809c9b4e4786e6c1243",
+      "package.py": "eebcde8be4cb6b87243a53fd2791001577b19427329bad7a516e4825d6340caf",
+      "pipeline_data.py": "633ed9146499095a824f504883560b584323f4fc1a6035cbf7a07407f5e9c7ce",
+      "preflight.py": "ebb85c166d68051e598c810a57754209957ef3ef454dff76b0c081234b8106b5",
+      "sampler.py": "613203ead057225a55298df9329b839d40bea7cd12b6cf2728fc91b97b532834",
+      "sde.py": "91c938e5f0933cb0f0a71baaf039db955e4b0a3a6926781564a98a6363e6a528",
+      "test_v3.py": "87c5d3b2f7c2197935192498f3b9fed5c0f62ce0604c1390933954916b660e8b",
+      "train.py": "968f4ff6551860e39c655f1edb01814e800e690672ddb26a936df3d890656857",
+      "weather_alignment.py": "d79eb956149c9d8d71f7b4caa4f8879dc8b82d39133102477051db3461bd23fe",
+      "window_builder.py": "764dc7eca6ee7ee0ca5aab55708147b7f5d039138e74192d355bca79dab196ec",
+      "config.json": "0d2a43858c4974c59e3322dd5c27142e7b6c2c8d506a3a9129a985becda7d249",
+      "DATA_MANIFEST.json": "e56e0dd164626fe9a811c8431126e1aeaa2998428ebb09a41f8bf066e850dd8a",
+      "INTEGRATED_RESEARCH_PROTOCOL.md": "6d4020157cfc7a0eaab78164f02be3642815d02c6a2cefd910d1d4e310274ee5",
+      "RESEARCH_DECISION_LEDGER.md": "6855841769ca2183fee2a5b76ab0f9d6cb1f3cea01baf5d62f34ac33617a2685",
+      "CHIFENG_ESDF_V3_UNIFIED_TASKBOOK.md": "22a09ad6724ab31fdabdd8147087c66b68bb22869e9007c36c81c4fc743e7983",
+      "PARTITION_POLICY.json": "6343c33a3b1bfbedd93aa61964d9468a6d5c0741f9be0dc960022d41d5dcbb0d"
+    },
+    "data": {
+      "workbook_sha256": "8a3e1fd5d07711e6943168f463175939e26613181ba2da7f6b62f18d56ddf265",
+      "b2_sha256": "f0bce9b04a5f40c4d230630860ec835a6d8240719d49744c11edeaff7def1e1e",
+      "candidate_sha256": "6a6af5b78749ade411bb4068379498ac6c4bff23294f2d32a316f902bfcb4094",
+      "b2_zip_sha256": "48379ff997df5f5d245d314e3b0f661ad7f9a026e70ca38378feb33cfe5e7b0c"
+    },
+    "label_version": "ECF-B2-FORMAL-20261106/CHIFENG/Train",
+    "runtime": {
+      "python": "3.10.18",
+      "torch": "2.2.2+cu121",
+      "cuda": "12.1",
+      "numpy": "1.26.4",
+      "scipy": "1.15.2"
+    }
+  },
+  "state": "PENDING_JOINT_REVIEW",
+  "official_commit": "0036608424c12597a4dbebf564842593831d0b54",
+  "v2_zip_sha256": "50e0ec1ad0cbfdba7046605a43af6e6b4b08dc15585f8b2c42a9aa63959079b3",
+  "initial_v3_zip_sha256": "f8dd665c038f265da5e949b92d7d1bebd5b56979c80a3437b16669e081395dbe",
+  "forecast_parameters": 50209,
+  "forecast_receptive_field": 1021,
+  "diffusion_parameters": {
+    "M0": 641627,
+    "M1": 641964,
+    "classifier": 14721
+  },
+  "scaler_artifacts": "Written only by future authorized formal stages"
+}

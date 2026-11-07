@@ -1,0 +1,74 @@
+{
+  "status": "candidate_B_pending_joint_freeze",
+  "workbook": "ENV:ECF_CHIFENG_WORKBOOK",
+  "workbook_sha256": "8a3e1fd5d07711e6943168f463175939e26613181ba2da7f6b62f18d56ddf265",
+  "b2_sha256": "f0bce9b04a5f40c4d230630860ec835a6d8240719d49744c11edeaff7def1e1e",
+  "candidate_sha256": "6a6af5b78749ade411bb4068379498ac6c4bff23294f2d32a316f902bfcb4094",
+  "cold_val": [
+    "2022-12-13",
+    "2022-12-15",
+    "2022-12-16"
+  ],
+  "steps": 1000,
+  "process": "VE_score",
+  "sigma_min": 0.01,
+  "sigma_max": 50,
+  "validation_steps": [
+    0,
+    143,
+    285,
+    428,
+    571,
+    714,
+    856,
+    999
+  ],
+  "validation_repeats_per_step": 2,
+  "snr": 0.2,
+  "guidance": [
+    0,
+    5,
+    10
+  ],
+  "batch_size": 32,
+  "lr": 0.0001,
+  "epochs": 800,
+  "patience": 150,
+  "branch_loss_weights": [
+    0.5,
+    0.5
+  ],
+  "seeds": [
+    3407,
+    42
+  ],
+  "lookbacks": [
+    4,
+    16,
+    48,
+    96,
+    192,
+    225,
+    288
+  ],
+  "b2_zip_sha256": "48379ff997df5f5d245d314e3b0f661ad7f9a026e70ca38378feb33cfe5e7b0c",
+  "forecast": {
+    "lr": 0.001,
+    "weight_decay": 0.0001,
+    "batch_size": 128,
+    "epochs": 100,
+    "patience": 12,
+    "lr_factor": 0.5,
+    "scheduler_patience": 5,
+    "grad_clip": 1.0,
+    "microbatch": 32
+  },
+  "split_candidate": "B",
+  "final_test_history": "SEALED",
+  "t05_label_version": "ECF-B2-FORMAL-20261106/CHIFENG/Train",
+  "forecast_status": "CANDIDATE",
+  "forecast_scaler_status": "CANDIDATE",
+  "classifier_pos_weight_candidate": 28,
+  "partition_scope": "CANDIDATE_B_NO_FINAL_TEST_HISTORY",
+  "decision_source": "RESEARCH_DECISION_LEDGER.md"
+}

@@ -1,0 +1,84 @@
+{
+  "device": "NVIDIA GeForce RTX 3050 Laptop GPU",
+  "torch": "2.2.2+cu121",
+  "disk_free_bytes": 5064642560,
+  "components": {
+    "M0": {
+      "wall_seconds": 0.1033869999810122,
+      "cpu_seconds": 0.078125,
+      "cuda_event_seconds": 0.10285929870605469,
+      "peak_allocated_bytes": 187565568,
+      "peak_reserved_bytes": 218103808,
+      "parameters": 641627,
+      "checkpoint_bytes": 7819264
+    },
+    "classifier": {
+      "wall_seconds": 0.02335419994778931,
+      "cpu_seconds": 0.03125,
+      "cuda_event_seconds": 0.023165311813354492,
+      "peak_allocated_bytes": 31410688,
+      "peak_reserved_bytes": 48234496,
+      "parameters": 14721,
+      "checkpoint_bytes": 188955
+    },
+    "M1": {
+      "wall_seconds": 0.09362749999854714,
+      "cpu_seconds": 0.09375,
+      "cuda_event_seconds": 0.09344086456298828,
+      "peak_allocated_bytes": 447540736,
+      "peak_reserved_bytes": 641728512,
+      "parameters": 641964,
+      "checkpoint_bytes": 7833208
+    },
+    "TCN": {
+      "wall_seconds": 0.11992060003103688,
+      "cpu_seconds": 0.125,
+      "cuda_event_seconds": 0.11976860809326172,
+      "peak_allocated_bytes": 82318336,
+      "peak_reserved_bytes": 92274688,
+      "parameters": 50209,
+      "checkpoint_bytes": 645522
+    }
+  },
+  "cpu_build": {
+    "wall_seconds": 0.019176799978595227,
+    "cpu_seconds": 0.015625,
+    "windows": 3456
+  },
+  "scaling": {
+    "wall_seconds": 0.01076529995771125,
+    "cpu_seconds": 0.015625
+  },
+  "synthetic_load": {
+    "wall_seconds": 0.010376600024756044,
+    "cpu_seconds": 0.015625,
+    "bytes": 531596
+  },
+  "vram_bytes": 4294443008,
+  "pc": {
+    "0": {
+      "wall_seconds": 39.697767599951476,
+      "cpu_seconds": 38.0625,
+      "cuda_event_seconds": 39.69616796875,
+      "peak_allocated_bytes": 27036672,
+      "peak_reserved_bytes": 52428800,
+      "final_probability": 0.5027739405632019
+    },
+    "5": {
+      "wall_seconds": 45.23614789999556,
+      "cpu_seconds": 42.453125,
+      "cuda_event_seconds": 45.234765625,
+      "peak_allocated_bytes": 27247104,
+      "peak_reserved_bytes": 52428800,
+      "final_probability": 0.5180311799049377
+    },
+    "10": {
+      "wall_seconds": 46.24474039999768,
+      "cpu_seconds": 44.578125,
+      "cuda_event_seconds": 46.2433203125,
+      "peak_allocated_bytes": 27247104,
+      "peak_reserved_bytes": 52428800,
+      "final_probability": 0.5323516130447388
+    }
+  }
+}

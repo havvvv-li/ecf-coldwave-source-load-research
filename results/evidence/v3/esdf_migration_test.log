@@ -1,0 +1,8 @@
+test_l_comparison_does_not_freeze_and_accepts_reviewed_length (__main__.Integration) ... ok
+test_joint_noisy_epoch_is_component_independent (__main__.Integration) ... ok
+test_augmentation_checks_guidance_and_frozen_selection (__main__.Integration) ... ok
+
+----------------------------------------------------------------------
+Ran 3 tests in 0.397s
+
+OK

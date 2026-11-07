@@ -1,0 +1,21 @@
+{
+  "device": "NVIDIA GeForce RTX 3050 Laptop GPU",
+  "days": 263,
+  "shapes": [
+    [
+      263,
+      96,
+      8
+    ],
+    [
+      263,
+      384,
+      3
+    ]
+  ],
+  "wall_seconds": 0.0015786999720148742,
+  "cpu_seconds": 0.0,
+  "cuda_event_seconds": 0.0014561280012130738,
+  "peak_allocated_bytes": 10319872,
+  "peak_reserved_bytes": 27262976
+}
