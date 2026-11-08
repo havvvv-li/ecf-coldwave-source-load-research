@@ -6,7 +6,7 @@ import numpy as np
 from scipy.stats import wasserstein_distance
 from scipy.spatial.distance import cdist,pdist
 from data import digest
-from identity import identity, authorize, read_json, write_json
+from identity import identity, authorize, freeze_setup, read_json, write_json
 from augmentation_adapter import load_generated
 from pipeline_data import Development
 from ecf_guidance import diagnose
@@ -106,12 +106,17 @@ def quality(x,y,refs,threshold,forward=None):
                          full_strength_valid=sum(r["ecf_value_valid"] for r in diagnostics),rows=diagnostics))
 
 
-def paired(base, x0,y0, arm, x,y):
+def paired(base, x0,y0, arm, x,y, across_variants=False):
     ids = lambda meta: [r["paired_id"] for r in meta["records"]]
-    if (base["strength"]!=0 or ids(base)!=ids(arm) or
-            any(base[key]!=arm[key] for key in ("seed","variant","length","identity")) or
-            base["artifacts"]["artifacts"] != arm["artifacts"]["artifacts"]):
-        raise ValueError("Unmatched lambda comparison")
+    if across_variants:
+        good=(base["variant"]=="M0" and arm["variant"]=="M1" and base["strength"]==arm["strength"])
+        a,b=(m["artifacts"]["artifacts"] for m in (base,arm))
+        good=good and all(a[k]==b[k] for k in ("classifier.best.pt","diffusion_scaler.json","diffusion_samples.json"))
+    else:
+        good=(base["strength"]==0 and base["variant"]==arm["variant"] and
+              base["artifacts"]["artifacts"]==arm["artifacts"]["artifacts"])
+    if not good or base["initial_noise_sha256"]!=arm["initial_noise_sha256"] or ids(base)!=ids(arm) or any(base[k]!=arm[k] for k in ("seed","length","identity")):
+        raise ValueError("Unmatched paired generation comparison")
     x0,y0,x,y = x0[:,-24:],y0[:,-96:],x[:,-24:],y[:,-96:]
     a,b = relations(x0,y0),relations(x,y)
     return dict(paired_ids=ids(arm),probability_delta=[r["probability"]-s["probability"]
@@ -127,8 +132,12 @@ def paired(base, x0,y0, arm, x,y):
 
 
 def main(args):
-    paths = [args.lambda0,args.lambda5,args.lambda10]
-    authorize(args.approval,"QUALITY",generated_manifests=[digest(p/"samples.json") for p in paths])
+    length=freeze_setup(args.freeze)
+    keys=[(v,s,g) for v in ("M0","M1") for s in (3407,42) for g in (0,5,10)]
+    paths=[args.generated_root/f"{v}-{s}-g{g}" for v,s,g in keys]
+    freeze_hash=digest(args.freeze)
+    authorize(args.approval,"QUALITY",freeze_sha256=freeze_hash,
+              generated_manifests=[digest(p/"samples.json") for p in paths])
     dev = Development()
     refs = {}
     for name in ("Train","Cold-Val"):
@@ -136,12 +145,11 @@ def main(args):
         if use.sum() != (9 if name=="Train" else 3):
             raise ValueError("Reference count mismatch")
         refs[name] = dev.weather[use],dev.power[use]
-    base = None
-    result = {}
-    for strength,path in zip((0,5,10),paths):
-        metadata = read_json(path/"samples.json")
-        meta,x,y,trace = load_generated(path,metadata["length"])
-        if meta["mode"]!="formal" or meta["strength"]!=strength:
+    artifacts,result={},{}
+    for (variant,seed,strength),path in zip(keys,paths):
+        meta,x,y,trace = load_generated(path,length)
+        if ((meta["mode"],meta["variant"],meta["seed"],meta["strength"])!=("formal",variant,seed,strength)
+                or meta["artifacts"]["freeze_sha256"]!=freeze_hash):
             raise ValueError("Invalid generation arm")
         with np.load(path/"samples.npz",allow_pickle=False) as contents:
             report = {form:quality(contents[f"x_{form}"],contents[f"y_{form}"],refs,dev.threshold)
@@ -150,18 +158,27 @@ def main(args):
                       gradient_peak_norm=trace[:,:,6:10].max((0,1)).tolist(),
                       gradient_mean_norm=trace[:,:,6:10].mean((0,1)).tolist(),
                       mean_final_probability=float(np.mean([r["probability"] for r in meta["records"]])))
-        if base is None:
-            base = meta,x,y
-        else:
-            report["paired_to_lambda0"] = paired(*base,meta,x,y)
-        result[str(strength)] = report
+        if strength:
+            report["paired_to_lambda0"]=paired(*artifacts[variant,seed,0],meta,x,y)
+        if variant=="M1":
+            report["paired_to_M0"]=paired(*artifacts["M0",seed,strength],meta,x,y,across_variants=True)
+        artifacts[variant,seed,strength]=(meta,x,y)
+        result[f"{variant}-{seed}-g{strength}"]=report
+    stability={}
+    for variant in ("M0","M1"):
+        for strength in (0,5,10):
+            a,b=[result[f"{variant}-{seed}-g{strength}"] for seed in (3407,42)]
+            stability[f"{variant}-g{strength}"]=dict(
+                final_probability_delta=b["mean_final_probability"]-a["mean_final_probability"],
+                reference_power_mmd2_delta={key:b["raw"]["references"][key]["power"]["mmd2"]-
+                    a["raw"]["references"][key]["power"]["mmd2"] for key in refs})
     if args.out.exists():
         raise FileExistsError(args.out)
-    write_json(args.out,dict(identity=identity(),references=dev.manifest_sha256,arms=result))
+    write_json(args.out,dict(identity=identity(),references=dev.manifest_sha256,arms=result,seed_stability=stability))
 
 
 if __name__=="__main__":
     parser=argparse.ArgumentParser()
-    for name in ("lambda0","lambda5","lambda10","approval","out"):
+    for name in ("generated-root","freeze","approval","out"):
         parser.add_argument("--"+name,type=Path,required=True)
     main(parser.parse_args())

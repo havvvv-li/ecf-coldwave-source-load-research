@@ -2,6 +2,6 @@
 
 READY_FOR_REVIEW / FORMAL_TRAINING_NOT_STARTED / NO_FORMAL_TRAINING_AUTHORIZATION
 
-当前活动分支准备顺序 Cold-Val 候选。B2 T05-Train 证实原 Test 最早三日为 11 月 28–30 日。候选普通 Val 延至 11 月 27 日，候选 Final Test 自 12 月 1 日封存。历史随机方案 B 保留在既有交接 Tag，顺序候选须共同审阅。
+首轮固定 L=96，取消42臂 TCN 选 L 前置。活动分支的 [预训练科研协议](src/chifeng_esdf/PRETRAIN_FINAL_RESEARCH_PROTOCOL.md) 与 [正式执行计划](src/chifeng_esdf/FORMAL_EXECUTION_PLAN.md) 是当前入口。分类器仅在 Train 支持组内选轮，随后用9正252负全量重拟合。L=192 留作后续敏感性。
 
-本轮完成开发侧只读预检与预测流水线优化。查看 [分区报告](src/chifeng_esdf/PARTITION_REVISION_REPORT.md)、[预检](src/chifeng_esdf/FINAL_PREFLIGHT_REPORT.md) 和 [新资源预算](src/chifeng_esdf/RESOURCE_BUDGET_20261108.md)。扩散选轮使用普通 Val，Cold-Val 仅事后独立评价。最终 L、模型和 λ 均未选定。下一步是共同审阅候选边界和性能验收。
+顺序 Cold-Val 为 11 月28–30日，12月1日起封存。B2 原标签及来源分区保持。首轮启动须独立批准配置和训练。当前无真实拟合、生成或预测授权。

@@ -1,0 +1,75 @@
+{
+  "shape": [
+    [
+      48,
+      8
+    ],
+    [
+      192,
+      3
+    ]
+  ],
+  "device": "NVIDIA GeForce RTX 3050 Laptop GPU",
+  "steps": {
+    "M0": {
+      "seconds": 0.18021259998204187,
+      "cpu_seconds": 0.171875,
+      "peak_bytes": 178546688,
+      "loss": 1.0756762027740479,
+      "validation_forward": {
+        "seconds": 0.02834009996149689,
+        "cpu_seconds": 0.03125,
+        "peak_bytes": 165670400
+      }
+    },
+    "M1": {
+      "seconds": 0.19186570000601932,
+      "cpu_seconds": 0.1875,
+      "peak_bytes": 238224896,
+      "loss": 1.149989366531372,
+      "validation_forward": {
+        "seconds": 0.02721129998099059,
+        "cpu_seconds": 0.015625,
+        "peak_bytes": 165867008
+      }
+    },
+    "classifier": {
+      "seconds": 0.02040919999126345,
+      "cpu_seconds": 0.03125,
+      "peak_bytes": 36334080,
+      "loss": 0.7502078413963318
+    }
+  },
+  "fold_epoch_with_eval_and_checkpoint": {
+    "seconds": 0.4376102000242099,
+    "cpu_seconds": 0.53125,
+    "peak_bytes": 40040448,
+    "checkpoint_bytes": 188756
+  },
+  "resume_bitwise_equal": true,
+  "pc": {
+    "M0-g0": {
+      "seconds": 61.99611200002255,
+      "cpu_seconds": 56.0,
+      "peak_bytes": 34991616
+    },
+    "M0-g5": {
+      "seconds": 64.36381390003953,
+      "cpu_seconds": 61.28125,
+      "peak_bytes": 35133440
+    },
+    "M0-g10": {
+      "seconds": 63.24896799999988,
+      "cpu_seconds": 60.546875,
+      "peak_bytes": 35133440
+    },
+    "M1-g5": {
+      "seconds": 66.91896959999576,
+      "cpu_seconds": 64.3125,
+      "peak_bytes": 35154432
+    }
+  },
+  "trace_points": 1000,
+  "pc_fixture": "analytic score/linear logit; actual neural operators executed at zero coefficient",
+  "note": "PC checks passed before the original fold temp directory was denied by sandbox. Fold and neural step checks reran in workspace and passed."
+}

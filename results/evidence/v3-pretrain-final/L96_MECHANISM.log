@@ -1,0 +1,4 @@
+M0 0 {'seconds': 61.99611200002255, 'cpu_seconds': 56.0, 'peak_bytes': 34991616}
+M0 5 {'seconds': 64.36381390003953, 'cpu_seconds': 61.28125, 'peak_bytes': 35133440}
+M0 10 {'seconds': 63.24896799999988, 'cpu_seconds': 60.546875, 'peak_bytes': 35133440}
+M1 5 {'seconds': 66.91896959999576, 'cpu_seconds': 64.3125, 'peak_bytes': 35154432}

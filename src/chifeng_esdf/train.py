@@ -6,17 +6,22 @@ import numpy as np
 import torch
 from torch.nn import functional as F
 from data import config, digest
-from identity import authorize, identity, freeze_selection, load_checkpoint, save_checkpoint, read_json, write_json
+from identity import authorize, identity, freeze_setup, load_checkpoint, save_checkpoint, read_json, write_json
 from pipeline_data import Development
 from model import VE, JointDenoiser, Classifier, score_loss
 from sde import shared_noisy_epoch
+from classifier_validation import select_epochs
 import time
 
 
-def checkpoint_binding(cfg, name, scaler_path, selection_path):
-    return dict(identity=identity(),seed=cfg["seed"],length=cfg["length"],component=name,
-                scaler_sha256=digest(scaler_path),selection_sha256=digest(selection_path),
-                sample_manifest_sha256=digest(scaler_path.parent/"diffusion_samples.json"))
+def checkpoint_binding(cfg, name, scaler_path, freeze_path):
+    run=scaler_path.parent
+    binding=dict(identity=identity(),seed=cfg["seed"],length=cfg["length"],component=name,
+                 scaler_sha256=digest(scaler_path),freeze_sha256=digest(freeze_path),
+                 sample_manifest_sha256=digest(run/"diffusion_samples.json"))
+    if name=="classifier":
+        binding["internal_validation_sha256"]=digest(run/"classifier_internal_validation.json")
+    return binding
 
 
 def run_model(args, cfg, arrays, run, dev, scaler_path):
@@ -84,10 +89,8 @@ def run_model(args, cfg, arrays, run, dev, scaler_path):
 
     name = args.variant if args.component == "denoiser" else "classifier"
     latest = run/f"{name}.latest.pt"
-    binding = checkpoint_binding(cfg,name,scaler_path,args.selection)
+    binding = checkpoint_binding(cfg,name,scaler_path,args.freeze)
     start, best, stale = 0, math.inf, 0
-    if args.resume and not latest.is_file():
-        raise ValueError("Resume requested but component checkpoint is missing")
     if latest.exists():
         state = load_checkpoint(latest,binding,device)
         if state["epoch"]+1>=cfg["epochs"] or state["stale"]>=cfg["patience"]:
@@ -120,13 +123,18 @@ def run_model(args, cfg, arrays, run, dev, scaler_path):
                 raise FloatingPointError("Nonfinite gradient")
             optimizer.step()
             total += loss.item()*len(batch)
-        model.eval()
-        with torch.no_grad():
-            validation,details = validate()
-        if not math.isfinite(validation):
-            raise FloatingPointError("Nonfinite validation loss")
-        improved = validation < best
-        best, stale = (validation, 0) if improved else (best, stale+1)
+        if args.component=="classifier":
+            validation,details=None,dict(selection_split="Train grouped internal folds",refit_epochs=cfg["epochs"])
+            improved=epoch+1==cfg["epochs"]
+            best,stale=0.,0
+        else:
+            model.eval()
+            with torch.no_grad():
+                validation,details=validate()
+            if not math.isfinite(validation):
+                raise FloatingPointError("Nonfinite validation loss")
+            improved=validation<best
+            best,stale=(validation,0) if improved else (best,stale+1)
         state = dict(model=model.state_dict(), optimizer=optimizer.state_dict(), epoch=epoch,
                      best=best, stale=stale)
         if improved:
@@ -146,13 +154,13 @@ if __name__ == "__main__":
     parser.add_argument("--component", choices=["denoiser", "classifier"], required=True)
     parser.add_argument("--variant", choices=["M0", "M1"], default="M0")
     parser.add_argument("--resume", action="store_true")
-    for key in ("freeze","selection"):
+    for key in ("freeze",):
         parser.add_argument("--"+key,type=Path,required=True)
     parser.add_argument("--seed",type=int,choices=config()["seeds"],required=True)
     args = parser.parse_args()
-    length = freeze_selection(args.freeze,args.selection)
-    authorize(args.approval,"DIFFUSION_TRAINING",length=length,selection_sha256=digest(args.selection),
-              freeze_sha256=digest(args.freeze))
+    length = freeze_setup(args.freeze)
+    authorize(args.approval,"DIFFUSION_TRAINING",length=length,freeze_sha256=digest(args.freeze),
+              seeds=config()["seeds"],components=["M0","M1","classifier"])
     if not torch.cuda.is_available():
         raise RuntimeError("CUDA unavailable")
     args.run.mkdir(parents=True,exist_ok=True)
@@ -168,7 +176,7 @@ if __name__ == "__main__":
             if read_json(scaler_path.with_suffix(".sha256.json"))!=digest(scaler_path):
                 raise ValueError("Diffusion scaler digest mismatch")
             existing = read_json(scaler_path)
-        elif args.resume:
+        elif args.resume and any(args.run.glob("*.pt")):
             raise ValueError("Missing resume scaler")
         arrays,scaler = dev.diffusion(length,existing)
         if existing is None:
@@ -180,4 +188,18 @@ if __name__ == "__main__":
             raise ValueError("Diffusion sample manifest differs")
         if not sample_manifest.exists():
             write_json(sample_manifest,sample_record)
+        if args.component=="classifier":
+            cv_binding=checkpoint_binding(cfg,"classifier-validation",scaler_path,args.freeze)
+            cv_path=args.run/"classifier_internal_validation.json"
+            if cv_path.exists():
+                cv=read_json(cv_path)
+                if cv["binding"]!=cv_binding or read_json(cv_path.with_suffix(".sha256.json"))!=digest(cv_path):
+                    raise ValueError("Internal validation identity differs")
+                epochs=cv["selected_epochs"]
+            else:
+                epochs=select_epochs(dev,cfg,args.run,cv_binding,args.resume)
+                write_json(cv_path.with_suffix(".sha256.json"),digest(cv_path))
+            if epochs not in cfg["classifier_epoch_candidates"]:
+                raise ValueError("Invalid classifier refit horizon")
+            cfg=dict(cfg,epochs=epochs)
         run_model(args,cfg,arrays,args.run,dev,scaler_path)

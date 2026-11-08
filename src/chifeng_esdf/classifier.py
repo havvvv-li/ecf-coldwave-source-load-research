@@ -19,15 +19,15 @@ class Classifier(nn.Module):
         return self.head(torch.cat(features,-1)).squeeze(-1)
 
 
-def cold_logit(classifier,state):
-    return classifier(*state)-classifier.log_prior_shift
+def cold_logit(classifier,state,masks=None):
+    logits = classifier(*state) if masks is None else classifier(*state,masks=masks)
+    return logits-classifier.log_prior_shift
 
 
-def guidance(classifier,state):
+def guidance(classifier,state,masks=None):
     with torch.enable_grad():
         values = tuple(z.detach().requires_grad_() for z in state)
-        logits = cold_logit(classifier,values)
+        observed = values if masks is None else tuple(torch.where(m,z,0.) for m,z in zip(masks,values))
+        logits = cold_logit(classifier,observed,masks)
         grad = torch.autograd.grad(F.logsigmoid(logits).sum(),values)
     return grad,logits.detach().sigmoid()
-
-

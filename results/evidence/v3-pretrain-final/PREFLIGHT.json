@@ -1,0 +1,198 @@
+{
+  "groups": {
+    "Train": {
+      "days": 263,
+      "known_cold": 9,
+      "known_normal": 252,
+      "unknown": 2,
+      "hourly_weather_finite": [
+        6312,
+        6312,
+        6312,
+        6312,
+        6312,
+        6312,
+        6312,
+        6312
+      ],
+      "quarter_power_finite": [
+        25248,
+        25248,
+        25248
+      ]
+    },
+    "Validation": {
+      "days": 68,
+      "known_cold": 0,
+      "known_normal": 66,
+      "unknown": 2,
+      "hourly_weather_finite": [
+        1632,
+        1632,
+        1632,
+        1632,
+        1632,
+        1632,
+        1632,
+        1632
+      ],
+      "quarter_power_finite": [
+        6528,
+        6528,
+        6528
+      ]
+    },
+    "Cold-Val": {
+      "days": 3,
+      "known_cold": 3,
+      "known_normal": 0,
+      "unknown": 0,
+      "hourly_weather_finite": [
+        72,
+        72,
+        72,
+        72,
+        72,
+        72,
+        72,
+        72
+      ],
+      "quarter_power_finite": [
+        288,
+        288,
+        288
+      ]
+    }
+  },
+  "length96": {
+    "Train": {
+      "target_positions": 25248,
+      "history_windows": 25152,
+      "target_valid": [
+        25152,
+        25152,
+        25152
+      ],
+      "full_diffusion_context": 262,
+      "joint_weather_valid_slots": 100800,
+      "joint_power_valid_slots": 151200
+    },
+    "Validation": {
+      "target_positions": 6528,
+      "history_windows": 6528,
+      "target_valid": [
+        6528,
+        6528,
+        6528
+      ],
+      "full_diffusion_context": 68,
+      "joint_weather_valid_slots": 26112,
+      "joint_power_valid_slots": 39168
+    },
+    "Cold-Val": {
+      "target_positions": 288,
+      "history_windows": 288,
+      "target_valid": [
+        288,
+        288,
+        288
+      ],
+      "full_diffusion_context": 3,
+      "joint_weather_valid_slots": 1152,
+      "joint_power_valid_slots": 1728,
+      "by_date": {
+        "2022-11-28": [
+          96,
+          96,
+          96
+        ],
+        "2022-11-29": [
+          96,
+          96,
+          96
+        ],
+        "2022-11-30": [
+          96,
+          96,
+          96
+        ]
+      }
+    }
+  },
+  "manifest_sha256": "1dff5d69d48401f3895750dc3c425b1e293f153a005c9d6e091eec316d3c0201",
+  "load_seconds": 8.614886099996511,
+  "final_test_start": "2022-12-01",
+  "cold_history": {
+    "2022-11-28": {
+      "history_start": "2022-11-27T00:00",
+      "history_end": "2022-11-27T23:45",
+      "first_weather_hour": "2022-11-27T00:00",
+      "origin_weather_hour": "2022-11-27T23",
+      "sealed_prefix_positions": 0,
+      "sealed_dates": []
+    },
+    "2022-11-29": {
+      "history_start": "2022-11-28T00:00",
+      "history_end": "2022-11-28T23:45",
+      "first_weather_hour": "2022-11-28T00:00",
+      "origin_weather_hour": "2022-11-28T23",
+      "sealed_prefix_positions": 0,
+      "sealed_dates": []
+    },
+    "2022-11-30": {
+      "history_start": "2022-11-29T00:00",
+      "history_end": "2022-11-29T23:45",
+      "first_weather_hour": "2022-11-29T00:00",
+      "origin_weather_hour": "2022-11-29T23",
+      "sealed_prefix_positions": 0,
+      "sealed_dates": []
+    }
+  },
+  "folds": [
+    {
+      "positive_days": [
+        "2022-01-10"
+      ],
+      "fit": {
+        "0": 240,
+        "1": 8
+      },
+      "validation": {
+        "0": 6,
+        "1": 1
+      }
+    },
+    {
+      "positive_days": [
+        "2022-02-02"
+      ],
+      "fit": {
+        "0": 240,
+        "1": 8
+      },
+      "validation": {
+        "0": 6,
+        "1": 1
+      }
+    },
+    {
+      "positive_days": [
+        "2022-02-12",
+        "2022-02-13",
+        "2022-02-14",
+        "2022-02-15",
+        "2022-02-16",
+        "2022-02-17",
+        "2022-02-19"
+      ],
+      "fit": {
+        "0": 239,
+        "1": 2
+      },
+      "validation": {
+        "0": 7,
+        "1": 7
+      }
+    }
+  ]
+}

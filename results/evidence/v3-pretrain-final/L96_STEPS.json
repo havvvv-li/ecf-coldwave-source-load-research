@@ -1,0 +1,50 @@
+{
+  "shape": [
+    [
+      48,
+      8
+    ],
+    [
+      192,
+      3
+    ]
+  ],
+  "device": "NVIDIA GeForce RTX 3050 Laptop GPU",
+  "steps": {
+    "M0": {
+      "seconds": 0.18021259998204187,
+      "cpu_seconds": 0.171875,
+      "peak_bytes": 178546688,
+      "loss": 1.0756762027740479,
+      "validation_forward": {
+        "seconds": 0.02834009996149689,
+        "cpu_seconds": 0.03125,
+        "peak_bytes": 165670400
+      }
+    },
+    "M1": {
+      "seconds": 0.19186570000601932,
+      "cpu_seconds": 0.1875,
+      "peak_bytes": 238224896,
+      "loss": 1.149989366531372,
+      "validation_forward": {
+        "seconds": 0.02721129998099059,
+        "cpu_seconds": 0.015625,
+        "peak_bytes": 165867008
+      }
+    },
+    "classifier": {
+      "seconds": 0.02040919999126345,
+      "cpu_seconds": 0.03125,
+      "peak_bytes": 36334080,
+      "loss": 0.7502078413963318
+    }
+  },
+  "fold_epoch_with_eval_and_checkpoint": {
+    "seconds": 0.4376102000242099,
+    "cpu_seconds": 0.53125,
+    "peak_bytes": 40040448,
+    "checkpoint_bytes": 188756
+  },
+  "resume_bitwise_equal": true
+}

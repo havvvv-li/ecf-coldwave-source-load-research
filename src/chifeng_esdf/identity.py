@@ -9,8 +9,13 @@ from data import HERE, digest, config
 
 
 def identity():
-    paths = sorted(p for p in HERE.iterdir() if p.suffix in {".py",".md",".json"}
-                   and p.name not in {"APPROVAL_PENDING.json"})
+    normative = (
+        "config.json","DATA_MANIFEST.json","PARTITION_POLICY.json","PRETRAIN_FINAL_RESEARCH_PROTOCOL.md",
+        "CLASSIFIER_POSITIVE_VALIDATION_PROTOCOL.md","TRAINING_CONFIG.md","ECF_THREE_DAY_GUIDANCE_INTERFACE.md",
+        "L_PLUS_96_GENERATION_INTERFACE.md","SCALER_BOUNDARY_PROTOCOL.md","WEATHER_TIME_ALIGNMENT_AUDIT.md",
+        "GENERATION_QUALITY_EVALUATION_PROTOCOL.md","DOWNSTREAM_AUGMENTATION_PROTOCOL.md",
+        "FORECAST_H1_L_SELECTION_PROTOCOL.md","RESEARCH_DECISION_LEDGER.md","CHIFENG_ESDF_V3_UNIFIED_TASKBOOK.md")
+    paths = sorted(HERE.glob("*.py")) + [HERE/n for n in normative]
     return dict(code={p.name:digest(p) for p in paths},
                 data={key:value for key,value in config().items() if key.endswith("_sha256")},
                 label_version=config()["t05_label_version"],
@@ -52,20 +57,19 @@ def load_checkpoint(path, binding, device):
     return state
 
 
-def freeze_selection(path, selection_path):
-    selection = read_json(selection_path)
-    approval = read_json(path)
-    length = approval.get("scope", {}).get("length")
-    if (selection["identity"]!=identity() or type(length) is not int
-            or length not in config()["lookbacks"] or str(length) not in selection["comparisons"]
-            or selection["status"]!="AWAITING_JOINT_L_REVIEW"):
-        raise ValueError("Selection or approved L differs")
-    scaler = Path(selection_path).parent/"forecast_scaler.json"
-    if digest(scaler)!=selection["scaler_sha256"]:
-        raise ValueError("Forecast scaler differs")
-    authorize(path,"FREEZE_L",selection_sha256=digest(selection_path),length=length,
-              forecast_scaler_sha256=digest(scaler))
-    return length
+def setup_scope():
+    cfg=config()
+    length=cfg["formal_length"]
+    if length!=96:
+        raise ValueError("This approval interface is restricted to the L=96 first run")
+    return dict(length=length,partition_scope=cfg["partition_scope"],seeds=cfg["seeds"],
+                weather_shape=[48,8],power_shape=[192,3],target_windows=96)
+
+
+def freeze_setup(path):
+    scope=setup_scope()
+    authorize(path,"ESDF_SETUP_FREEZE",**scope)
+    return scope["length"]
 
 
 def verified_result(path, binding):

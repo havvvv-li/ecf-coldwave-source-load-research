@@ -23,13 +23,15 @@ def modality_norm(values):
 
 
 @torch.no_grad()
-def sample(model,classifier,schedule,batch,seed,strength,trace=False,shapes=((24,8),(96,3)),generator=None):
+def sample(model,classifier,schedule,batch,seed,strength,trace=False,shapes=((24,8),(96,3)),generator=None,initial_observer=None):
     if strength not in {0,5,10}:
         raise ValueError("Use a preregistered guidance strength")
     device = schedule.grid.device
     rng = generator if generator is not None else torch.Generator(device=device).manual_seed(seed)
     state = tuple(50*torch.randn((batch,n,c),device=device,generator=rng)
                   for n,c in shapes)
+    if initial_observer is not None:
+        initial_observer(state)
     diagnostics = []
     with frozen(model),frozen(classifier):
         for index in reversed(range(schedule.steps)):

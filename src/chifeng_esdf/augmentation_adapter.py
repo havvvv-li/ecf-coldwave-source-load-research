@@ -31,11 +31,10 @@ def load_generated(directory, length):
 
 
 
-def verify_augmentation_arm(meta, seed, selection_sha256, freeze_sha256):
+def verify_augmentation_arm(meta, seed, freeze_sha256):
     if (meta["seed"]!=seed or meta["mode"]!="formal" or meta["strength"] not in (5,10)
-            or meta["artifacts"]["selection_sha256"]!=selection_sha256
             or meta["artifacts"]["freeze_sha256"]!=freeze_sha256):
-        raise ValueError("Expected guided generation from the approved selection and seed")
+        raise ValueError("Expected guided generation from the approved setup and seed")
     return meta["variant"],meta["strength"]
 
 
@@ -64,4 +63,3 @@ class TrainingWindows:
             w = self.windows[group]
             x[select],y[select] = w.batch(self.rows[group][ids[select]-self.boundaries[group]],scaler,self.target)
         return x,y,int((source>0).sum())
-

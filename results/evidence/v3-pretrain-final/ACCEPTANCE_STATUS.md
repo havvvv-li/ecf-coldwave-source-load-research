@@ -1,0 +1,4 @@
+# 验收状态
+PRETRAIN_IMPLEMENTATION_COMPLETE / SYNTHETIC_MECHANISM_PASS / REAL_READONLY_PREFLIGHT_PASS / FORMAL_TRAINING_NOT_STARTED / READY_FOR_RESEARCHER_APPROVAL
+
+13项集成回归、折隔离测试和12组合质量夹具均通过。L96 CUDA 神经网络步骤、四条完整 PC 及配对初始噪声、96窗和嵌套支持均通过；首个长程脚本在后续折测试创建沙箱临时路径时被拒，改用工作区临时目录重测折与 CUDA 步骤通过。正式科学效果未评估。

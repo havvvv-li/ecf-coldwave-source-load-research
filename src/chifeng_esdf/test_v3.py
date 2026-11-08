@@ -17,7 +17,7 @@ from forecast_scaler import ForecastScaler
 from forecast_train import train_arm
 from generate import generate
 from train import run_model
-from identity import authorize, freeze_selection, identity, load_checkpoint, save_checkpoint, write_json
+from identity import authorize, setup_scope, freeze_setup, identity, load_checkpoint, save_checkpoint, write_json
 from sde import VE, shared_noisy_epoch
 from model import JointDenoiser
 from weather_alignment import grids, L_VALUES
@@ -136,19 +136,13 @@ class Integration(unittest.TestCase):
         self.assertNotIn("recommended_L",result)
         self.assertEqual(result["comparisons"]["4"]["paired_se"],.5)
         with tempfile.TemporaryDirectory(dir=Path.cwd()) as name:
-            root = Path(name)
-            scaler, selection, approval = [root/p for p in ("forecast_scaler.json","selection.json","approval.json")]
-            write_json(scaler,{"fixture":True})
-            write_json(selection,dict(result,identity=identity(),scaler_sha256=digest(scaler)))
-            scope = dict(length=48,forecast_scaler_sha256=digest(scaler),selection_sha256=digest(selection))
-            write_json(approval,dict(status="PENDING_JOINT_REVIEW",scope=scope,identity=identity()))
+            path=Path(name)/"approval.json"
+            scope=setup_scope()
+            write_json(path,dict(status="PENDING_JOINT_REVIEW",scope=scope,identity=identity()))
             with self.assertRaises(ValueError):
-                freeze_selection(approval,selection)
-            write_json(approval,dict(status="RESEARCHER_APPROVED_FREEZE_L",scope=scope,identity=identity()))
-            self.assertEqual(freeze_selection(approval,selection),48)
-            write_json(scaler,{"fixture":False})
-            with self.assertRaisesRegex(ValueError,"scaler"):
-                freeze_selection(approval,selection)
+                freeze_setup(path)
+            write_json(path,dict(status="RESEARCHER_APPROVED_ESDF_SETUP_FREEZE",scope=scope,identity=identity()))
+            self.assertEqual(freeze_setup(path),96)
 
     def test_joint_noisy_epoch_is_component_independent(self):
         x = torch.zeros(4,25,8)
@@ -176,11 +170,11 @@ class Integration(unittest.TestCase):
         cfg = dict(config(),seed=42,length=4,epochs=1,validation_steps=[550],validation_repeats_per_step=1)
         with tempfile.TemporaryDirectory(dir=Path.cwd()) as name:
             root = Path(name)
-            scaler,selection = root/"scaler.json",root/"selection.json"
-            for f in (scaler,selection,root/"diffusion_samples.json"):
+            scaler,selection = root/"scaler.json",root/"setup.json"
+            for f in (scaler,selection,root/"diffusion_samples.json",root/"classifier_internal_validation.json"):
                 write_json(f,{"fixture":True})
             for component, file in (("denoiser","M0"),("classifier","classifier")):
-                args = SimpleNamespace(component=component,variant="M0",selection=selection,resume=False)
+                args = SimpleNamespace(component=component,variant="M0",freeze=selection,resume=False)
                 run_model(args,cfg,arrays,root,dev,scaler)
                 ckpt = root/f"{file}.best.pt"
                 self.assertTrue(ckpt.is_file())
@@ -210,12 +204,12 @@ class Integration(unittest.TestCase):
     def test_augmentation_checks_guidance_and_frozen_selection(self):
         meta = dict(seed=3407,mode="formal",strength=5,variant="M0",
                     artifacts={"selection_sha256":"a","freeze_sha256":"b"})
-        self.assertEqual(verify_augmentation_arm(meta,3407,"a","b"),("M0",5))
+        self.assertEqual(verify_augmentation_arm(meta,3407,"b"),("M0",5))
         for modified in (dict(meta,strength=0),dict(meta,seed=42)):
             with self.assertRaises(ValueError):
-                verify_augmentation_arm(modified,3407,"a","b")
+                verify_augmentation_arm(modified,3407,"b")
         with self.assertRaises(ValueError):
-            verify_augmentation_arm(meta,3407,"a","changed")
+            verify_augmentation_arm(meta,3407,"changed")
 
     def test_generation_identity_quality_and_augmentation(self):
         scaler = dict(x_min=[0]*8,x_range=[1]*8,y_min=[0]*3,y_range=[1]*3)
