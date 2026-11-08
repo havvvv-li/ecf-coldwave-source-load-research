@@ -6,4 +6,4 @@
 
 阶段 A 为两种子×M0/M1 和两个共享分类器，分类器按 Train 支持组内部选轮后用全部合法 Train 标签重拟合。阶段 B 为两种子×两模型×λ0/5/10 共12组合，配对随机流，均36个合成日。阶段 C 为分 Train Cold 和 Cold-Val 的质量评价及配对差异。阶段 D 固定 TCN 和 Train-only ForecastScaler，以0/9/18/36嵌套增强×三目标×两种子评估。科学效果须待真实实验，Cold-Val 不用作检查点或反复调参。
 
-阶段授权独立。ESDF_SETUP_FREEZE 绑定协议、原件 SHA、分区、代码及配置、Scaler 边界、种子及输出形状。待审模板不能打开任一阶段。
+ESDF_ABC_PIPELINE 一次明确授权 A/B/C，内嵌 ESDF_SETUP_FREEZE 完整范围，绑定协议、原件 SHA、分区、代码、Scaler、种子、生成形状与输出根。实际产物用不可变收据动态核验。D 独立审批。待审模板不授权任何阶段。

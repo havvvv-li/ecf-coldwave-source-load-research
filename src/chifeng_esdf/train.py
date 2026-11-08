@@ -6,7 +6,7 @@ import numpy as np
 import torch
 from torch.nn import functional as F
 from data import config, digest
-from identity import authorize, identity, freeze_setup, load_checkpoint, save_checkpoint, read_json, write_json
+from identity import finite_gradients, authorize, identity, freeze_setup, load_checkpoint, save_checkpoint, read_json, write_json
 from pipeline_data import Development
 from model import VE, JointDenoiser, Classifier, score_loss
 from sde import shared_noisy_epoch
@@ -91,6 +91,14 @@ def run_model(args, cfg, arrays, run, dev, scaler_path):
     latest = run/f"{name}.latest.pt"
     binding = checkpoint_binding(cfg,name,scaler_path,args.freeze)
     start, best, stale = 0, math.inf, 0
+    best_path=run/f"{name}.best.pt"
+    for path in (latest,best_path):
+        if path.exists()!=path.with_suffix(".sha256.json").exists() or path.with_suffix(".tmp").exists():
+            raise ValueError("Incomplete model checkpoint")
+    if best_path.exists() and not latest.exists():
+        raise ValueError("Latest checkpoint missing")
+    if best_path.exists():
+        load_checkpoint(best_path,binding,"cpu")
     if latest.exists():
         state = load_checkpoint(latest,binding,device)
         if state["epoch"]+1>=cfg["epochs"] or state["stale"]>=cfg["patience"]:
@@ -119,7 +127,7 @@ def run_model(args, cfg, arrays, run, dev, scaler_path):
             if not loss.isfinite():
                 raise FloatingPointError("Nonfinite training loss")
             loss.backward()
-            if not all(p.grad is None or p.grad.isfinite().all() for p in model.parameters()):
+            if not finite_gradients(model):
                 raise FloatingPointError("Nonfinite gradient")
             optimizer.step()
             total += loss.item()*len(batch)
@@ -147,20 +155,7 @@ def run_model(args, cfg, arrays, run, dev, scaler_path):
             break
 
 
-if __name__ == "__main__":
-    parser = argparse.ArgumentParser()
-    parser.add_argument("--approval", required=True)
-    parser.add_argument("--run", type=Path, required=True)
-    parser.add_argument("--component", choices=["denoiser", "classifier"], required=True)
-    parser.add_argument("--variant", choices=["M0", "M1"], default="M0")
-    parser.add_argument("--resume", action="store_true")
-    for key in ("freeze",):
-        parser.add_argument("--"+key,type=Path,required=True)
-    parser.add_argument("--seed",type=int,choices=config()["seeds"],required=True)
-    args = parser.parse_args()
-    length = freeze_setup(args.freeze)
-    authorize(args.approval,"DIFFUSION_TRAINING",length=length,freeze_sha256=digest(args.freeze),
-              seeds=config()["seeds"],components=["M0","M1","classifier"])
+def execute(args,length,dev=None,prepared=None):
     if not torch.cuda.is_available():
         raise RuntimeError("CUDA unavailable")
     args.run.mkdir(parents=True,exist_ok=True)
@@ -169,7 +164,7 @@ if __name__ == "__main__":
     with (args.run/".execution.lock").open("a+b") as lock:
         lock.seek(0)
         msvcrt.locking(lock.fileno(),msvcrt.LK_NBLCK,1)
-        dev = Development()
+        dev = Development() if dev is None else dev
         scaler_path = args.run/"diffusion_scaler.json"
         existing = None
         if scaler_path.exists():
@@ -178,7 +173,14 @@ if __name__ == "__main__":
             existing = read_json(scaler_path)
         elif args.resume and any(args.run.glob("*.pt")):
             raise ValueError("Missing resume scaler")
-        arrays,scaler = dev.diffusion(length,existing)
+        if prepared is not None and length in prepared:
+            arrays,scaler=prepared[length]
+            if existing is not None and existing!=scaler:
+                raise ValueError("Seed scaler differs from cached Train scaler")
+        else:
+            arrays,scaler=dev.diffusion(length,existing)
+            if prepared is not None:
+                prepared[length]=(arrays,scaler)
         if existing is None:
             write_json(scaler_path,scaler)
             write_json(scaler_path.with_suffix(".sha256.json"),digest(scaler_path))
@@ -203,3 +205,20 @@ if __name__ == "__main__":
                 raise ValueError("Invalid classifier refit horizon")
             cfg=dict(cfg,epochs=epochs)
         run_model(args,cfg,arrays,args.run,dev,scaler_path)
+
+
+if __name__ == "__main__":
+    parser = argparse.ArgumentParser()
+    parser.add_argument("--approval", required=True)
+    parser.add_argument("--run", type=Path, required=True)
+    parser.add_argument("--component", choices=["denoiser", "classifier"], required=True)
+    parser.add_argument("--variant", choices=["M0", "M1"], default="M0")
+    parser.add_argument("--resume", action="store_true")
+    for key in ("freeze",):
+        parser.add_argument("--"+key,type=Path,required=True)
+    parser.add_argument("--seed",type=int,choices=config()["seeds"],required=True)
+    args = parser.parse_args()
+    length = freeze_setup(args.freeze)
+    authorize(args.approval,"DIFFUSION_TRAINING",length=length,freeze_sha256=digest(args.freeze),
+              seeds=config()["seeds"],components=["M0","M1","classifier"])
+    execute(args,length)

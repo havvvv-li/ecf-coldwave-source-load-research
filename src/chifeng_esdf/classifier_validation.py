@@ -5,7 +5,7 @@ import torch
 from torch.nn import functional as F
 from classifier import Classifier
 from data import fit_scaler, normalize
-from identity import load_checkpoint, save_checkpoint, write_json
+from identity import finite_gradients, load_checkpoint, save_checkpoint, write_json
 from sde import VE, shared_noisy_epoch
 
 
@@ -96,7 +96,7 @@ def fit_fold(arrays, labels, fit, val, cfg, candidates, device, path, binding, r
             if not loss.isfinite():
                 raise FloatingPointError("Nonfinite fold loss")
             loss.backward()
-            if not all(p.grad.isfinite().all() for p in model.parameters()):
+            if not finite_gradients(model):
                 raise FloatingPointError("Nonfinite fold gradient")
             opt.step()
         if epoch+1 in candidates:

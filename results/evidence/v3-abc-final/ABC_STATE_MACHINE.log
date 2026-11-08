@@ -1,0 +1,8 @@
+test_actual_generation_writer_retains_initial_and_target_arrays (__main__.ABC) ... ok
+test_approval_resume_chain_and_corruption (__main__.ABC) ... ok
+test_sealed_input_rejected_before_workbook (__main__.ABC) ... ok
+
+----------------------------------------------------------------------
+Ran 3 tests in 6.425s
+
+OK

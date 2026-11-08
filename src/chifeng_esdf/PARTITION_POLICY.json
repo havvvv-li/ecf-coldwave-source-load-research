@@ -1,5 +1,5 @@
 {
-  "status": "CHRONOLOGICAL_CANDIDATE_PENDING_JOINT_REVIEW",
+  "status": "CHRONOLOGICAL_FIRST_ROUND_APPROVAL_REQUIRED",
   "timezone": "Asia/Shanghai",
   "train": [
     "2022-01-01",

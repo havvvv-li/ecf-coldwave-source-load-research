@@ -1,5 +1,5 @@
 {
-  "status": "CANDIDATE_PENDING_JOINT_REVIEW",
+  "status": "CHRONOLOGICAL_FIRST_ROUND_APPROVAL_REQUIRED",
   "workbook": "ENV:ECF_CHIFENG_WORKBOOK",
   "workbook_sha256": "8a3e1fd5d07711e6943168f463175939e26613181ba2da7f6b62f18d56ddf265",
   "b2_sha256": "f0bce9b04a5f40c4d230630860ec835a6d8240719d49744c11edeaff7def1e1e",
@@ -63,7 +63,7 @@
     "grad_clip": 1.0,
     "microbatch": 32
   },
-  "split_candidate": "CHRONOLOGICAL",
+  "split_candidate": "CHRONOLOGICAL_FIRST_ROUND",
   "final_test_history": "SEALED",
   "t05_label_version": "ECF-B2-FORMAL-20261106/CHIFENG/Train",
   "forecast_status": "CANDIDATE",

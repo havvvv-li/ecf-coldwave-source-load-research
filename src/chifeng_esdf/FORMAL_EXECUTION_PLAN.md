@@ -1,5 +1,7 @@
 # L=96 正式执行计划
 
+首选使用 [ABC 最终启动报告](ABC_FINAL_GO_REPORT.md) 的一次批准、一条命令。以下 A、B、C 独立命令保留给明确单独审批的兼容场景，不是 ABC 的前置或中间审批。D 仍独立。
+
 在 src/chifeng_esdf 目录运行。使用原位 Python 3.10 + torch 2.2.2 CUDA，设置 ECF_LOCAL_INPUT_ROOT 为既有 B2 results 目录，ECF_CHIFENG_WORKBOOK 为获授权的原工作簿。任何正式命令之前，研究者分别批准对应阶段。APPROVAL_PENDING.json 的状态是待审。
 
 ## A 配置及核心训练
@@ -33,7 +35,7 @@ QUALITY scope 包含 freeze_sha256 与 generated_manifests。后者为按 varian
 
 ## D 固定 TCN 增强
 
-研究者审阅后批准同一模型/λ在两种子下的产物，FORECAST_AUGMENT scope 含 partition_scope（config.json）、length=96、freeze_sha256 和按种子顺序的两个 samples.json SHA256。以下 M0/λ5 为命令示例。
+研究者审阅后批准同一模型/λ在两种子下的产物，使用 ABC 批准文件作为 --freeze 时，仍须另外提供 D 批准。FORECAST_AUGMENT scope 含 partition_scope（config.json）、length=96、freeze_sha256 和按种子顺序的两个 samples.json SHA256。以下 M0/λ5 为命令示例。
 
 ```powershell
 & $py -B forecast_train.py augment --freeze setup.approved.json --approval augment.approved.json --run ../../runs/esdf_l96/forecast --generated-3407 ../../runs/esdf_l96/generated/M0-3407-g5 --generated-42 ../../runs/esdf_l96/generated/M0-42-g5

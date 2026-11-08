@@ -138,7 +138,11 @@ def main(args):
     freeze_hash=digest(args.freeze)
     authorize(args.approval,"QUALITY",freeze_sha256=freeze_hash,
               generated_manifests=[digest(p/"samples.json") for p in paths])
-    dev = Development()
+    evaluate_grid(args.out,keys,paths,length,freeze_hash)
+
+
+def evaluate_grid(out,keys,paths,length,freeze_hash,dev=None,chain=None):
+    dev=Development() if dev is None else dev
     refs = {}
     for name in ("Train","Cold-Val"):
         use = (dev.split==name)&(dev.labels==1)
@@ -172,9 +176,12 @@ def main(args):
                 final_probability_delta=b["mean_final_probability"]-a["mean_final_probability"],
                 reference_power_mmd2_delta={key:b["raw"]["references"][key]["power"]["mmd2"]-
                     a["raw"]["references"][key]["power"]["mmd2"] for key in refs})
-    if args.out.exists():
-        raise FileExistsError(args.out)
-    write_json(args.out,dict(identity=identity(),references=dev.manifest_sha256,arms=result,seed_stability=stability))
+    if out.exists():
+        raise FileExistsError(out)
+    report=dict(identity=identity(),references=dev.manifest_sha256,arms=result,seed_stability=stability)
+    if chain is not None:
+        report["abc_chain"]=chain
+    write_json(out,report)
 
 
 if __name__=="__main__":

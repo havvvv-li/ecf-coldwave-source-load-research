@@ -1,0 +1,20 @@
+test_approval_resume_chain_and_corruption (__main__.ABC) ... ok
+test_sealed_input_rejected_before_workbook (__main__.ABC) ... ok
+
+----------------------------------------------------------------------
+Ran 2 tests in 6.230s
+
+OK
+test_diffusion_components_share_prepared_fixture (__main__.Integration) ... ok
+test_approval_and_checkpoint_integrity (__main__.Integration) ... ok
+
+----------------------------------------------------------------------
+Ran 2 tests in 35.742s
+
+OK
+test_complete_grid_and_cross_variant_pairing (__main__.QualityGrid) ... ok
+
+----------------------------------------------------------------------
+Ran 1 test in 6.386s
+
+OK

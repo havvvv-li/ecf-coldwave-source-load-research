@@ -14,7 +14,8 @@ def identity():
         "CLASSIFIER_POSITIVE_VALIDATION_PROTOCOL.md","TRAINING_CONFIG.md","ECF_THREE_DAY_GUIDANCE_INTERFACE.md",
         "L_PLUS_96_GENERATION_INTERFACE.md","SCALER_BOUNDARY_PROTOCOL.md","WEATHER_TIME_ALIGNMENT_AUDIT.md",
         "GENERATION_QUALITY_EVALUATION_PROTOCOL.md","DOWNSTREAM_AUGMENTATION_PROTOCOL.md",
-        "FORECAST_H1_L_SELECTION_PROTOCOL.md","RESEARCH_DECISION_LEDGER.md","CHIFENG_ESDF_V3_UNIFIED_TASKBOOK.md")
+        "FORECAST_H1_L_SELECTION_PROTOCOL.md","RESEARCH_DECISION_LEDGER.md","CHIFENG_ESDF_V3_UNIFIED_TASKBOOK.md",
+        "ABC_APPROVAL_PROTOCOL.md")
     paths = sorted(HERE.glob("*.py")) + [HERE/n for n in normative]
     return dict(code={p.name:digest(p) for p in paths},
                 data={key:value for key,value in config().items() if key.endswith("_sha256")},
@@ -68,7 +69,12 @@ def setup_scope():
 
 def freeze_setup(path):
     scope=setup_scope()
-    authorize(path,"ESDF_SETUP_FREEZE",**scope)
+    record=read_json(path)
+    if record.get("status")=="RESEARCHER_APPROVED_ESDF_ABC_PIPELINE":
+        root=Path(record["scope"]["output_root"])
+        authorize(path,"ESDF_ABC_PIPELINE",**abc_scope(root))
+    else:
+        authorize(path,"ESDF_SETUP_FREEZE",**scope)
     return scope["length"]
 
 
@@ -81,3 +87,14 @@ def verified_result(path, binding):
     if result["binding"]!=binding:
         raise ValueError("Result identity mismatch")
     return result
+
+
+def abc_scope(root):
+    return dict(setup=setup_scope(),stages=["A","B","C"],variants=["M0","M1"],
+                guidance=config()["guidance"],sequences_per_combination=36,
+                output_root=Path(root).resolve().as_posix())
+
+
+def finite_gradients(model):
+    checks=[p.grad.isfinite().all() for p in model.parameters() if p.grad is not None]
+    return bool(checks) and bool(torch.stack(checks).all())

@@ -1,0 +1,53 @@
+{
+  "device": "NVIDIA GeForce RTX 3050 Laptop GPU",
+  "gradient": {
+    "classifier": {
+      "parameters_with_grad": 10,
+      "previous": {
+        "wall_seconds": 0.007506053999532014,
+        "cuda_event_seconds": 0.0074933441162109374
+      },
+      "reduced": {
+        "wall_seconds": 0.004593275999650359,
+        "cuda_event_seconds": 0.004588814086914063
+      }
+    },
+    "M0": {
+      "parameters_with_grad": 102,
+      "previous": {
+        "wall_seconds": 0.06608896599966102,
+        "cuda_event_seconds": 0.0660843798828125
+      },
+      "reduced": {
+        "wall_seconds": 0.025809438000433147,
+        "cuda_event_seconds": 0.0258049609375
+      }
+    },
+    "M1": {
+      "parameters_with_grad": 111,
+      "previous": {
+        "wall_seconds": 0.03041833599912934,
+        "cuda_event_seconds": 0.030414404296875
+      },
+      "reduced": {
+        "wall_seconds": 0.025233493999112396,
+        "cuda_event_seconds": 0.025230095214843748
+      }
+    }
+  },
+  "checkpoint_save_and_hash": {
+    "wall_seconds": 0.12573436665115878,
+    "cuda_event_seconds": 0.125682373046875
+  },
+  "epoch_json_write": {
+    "wall_seconds": 0.0037257699994370343,
+    "cuda_event_seconds": 0.003713024139404297
+  },
+  "checkpoint_verify_and_load": {
+    "wall_seconds": 0.24237940000602975,
+    "cuda_event_seconds": 0.24233784993489582
+  },
+  "checkpoint_bytes": 7813731,
+  "update_bitwise_equal": true,
+  "nonfinite_rejected": true
+}
