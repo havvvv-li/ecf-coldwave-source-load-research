@@ -4,6 +4,8 @@
 
 ## 当前审阅版本
 
+- [A3→B5 V3.1 只读兼容性审计任务书 V1.0](A3_B5_V31_READONLY_COMPATIBILITY_AUDIT_V1.0.md)：研究者已批准 C1–C4 一次性审计，尚未执行；不授权训练。源 P0 包以其原始提交 adf5456518e590b3fbbc644fa18f3efe03a65017 的 SHA 清单为准，后续交接更新不作为原包字节核验依据。
+
 - [P0 只读综合诊断](P0_READ_ONLY_DIAGNOSTICS_20261203/P0_COMPREHENSIVE_REPORT.md)：Persistence、动态/路径归因与 A3 权重覆盖已完成。
 - [P0 独立科研审阅](ECF_P0_INDEPENDENT_SCIENTIFIC_REVIEW_20261203.md)：接受 P0 只读证据，明确 A3 的目标差异、H3 门控边界及 A3→B5 下一步兼容性审计。
 
