@@ -1,0 +1,70 @@
+{
+  "status": "PASS",
+  "total_rows": 654336,
+  "groups": [
+    {
+      "experiment": "A3",
+      "domain": "Cold-Val",
+      "rows": 3456,
+      "source_asset_id": "S00016",
+      "source_sha256": "9e036bc92e46a8b9e32cecca736375c166e63e5a3433c948f675e1e0f3ae4434",
+      "numeric_and_time_equality": "EXACT"
+    },
+    {
+      "experiment": "A3",
+      "domain": "Ordinary Val",
+      "rows": 78336,
+      "source_asset_id": "S00017",
+      "source_sha256": "f4b8d55f2a4a5548e09d27787393aed9eefffe65dfa65681771a04adb7d60172",
+      "numeric_and_time_equality": "EXACT"
+    },
+    {
+      "experiment": "AUG",
+      "domain": "Cold-Val",
+      "rows": 10368,
+      "source_asset_id": "S00124",
+      "source_sha256": "02b425a5d8cdbb2d7eb934e1ad9420528d70efceb3607e64dc3017734125e6fd",
+      "numeric_and_time_equality": "EXACT"
+    },
+    {
+      "experiment": "AUG",
+      "domain": "Ordinary Val",
+      "rows": 235008,
+      "source_asset_id": "S00125",
+      "source_sha256": "d114efb20a7bbb51c1d84cb7c0e95a0ab19bce4e94c1d602795c162ee9510757",
+      "numeric_and_time_equality": "EXACT"
+    },
+    {
+      "experiment": "H2_H3",
+      "domain": "Cold-Val",
+      "rows": 10368,
+      "source_asset_id": "S00059",
+      "source_sha256": "858ffdd28e158ba7718e51a9342c594aaf8d3fd672249d29f8aaa89687536847",
+      "numeric_and_time_equality": "EXACT"
+    },
+    {
+      "experiment": "H2_H3",
+      "domain": "Ordinary Val",
+      "rows": 235008,
+      "source_asset_id": "S00060",
+      "source_sha256": "7ef554eb7942d7a81ced6830c972a0645254c1298b84cd0b552f1b6063d16b82",
+      "numeric_and_time_equality": "EXACT"
+    },
+    {
+      "experiment": "O4",
+      "domain": "Cold-Val",
+      "rows": 3456,
+      "source_asset_id": "S00031",
+      "source_sha256": "54dbc1ec8871d4b7c498f3587f707d03cfdeeddceee5c49d13abfc4ae48e664d",
+      "numeric_and_time_equality": "EXACT"
+    },
+    {
+      "experiment": "O4",
+      "domain": "Ordinary Val",
+      "rows": 78336,
+      "source_asset_id": "S00032",
+      "source_sha256": "9726eb8cdb3856911449403f68e9c32992e01b55a82602ed6d137c903a38b208",
+      "numeric_and_time_equality": "EXACT"
+    }
+  ]
+}

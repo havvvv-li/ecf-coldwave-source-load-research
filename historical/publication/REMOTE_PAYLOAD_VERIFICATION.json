@@ -1,0 +1,20 @@
+{
+  "status": "REMOTE_ARCHIVE_VERIFIED",
+  "repository": "havvvv-li/ecf-coldwave-source-load-research",
+  "branch": "research/chifeng-esdf-active",
+  "input_remote_head": "b184eee86c7b21fe08b56f0a1fa6dd48a95f42d5",
+  "input_local_head": "042587a521a8b9f1b6ee1a337b982bba27dcf339",
+  "payload_commit": "3fd2ea611b8fe0168c04ec3455b4df546a4d29d6",
+  "local_historical_files": 526,
+  "remote_historical_files": 526,
+  "payload_manifest_rows": 525,
+  "remote_historical_bytes": 445541960,
+  "sha256_verified_files": 526,
+  "git_lfs_used": false,
+  "git_lfs_pointer_files": 0,
+  "manifest_sha256": "303389caa3e440dd443a71eb2d6713177bf392818f539b05066d846c4ceb4276",
+  "fit_calls": 0,
+  "forward_calls": 0,
+  "generation_calls": 0,
+  "final_test_accesses": 0
+}

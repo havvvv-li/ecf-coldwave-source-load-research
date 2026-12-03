@@ -1,0 +1,47 @@
+[
+  {
+    "path": "historical/review_bundle/ECF_HISTORICAL_REVIEW_BUNDLE_V1/JOINT_METRICS.csv",
+    "blob_sha1": "50d977085aae6364f691afce1a3486f7528d40ba",
+    "readable": true
+  },
+  {
+    "path": "historical/review_bundle/ECF_HISTORICAL_REVIEW_BUNDLE_V1/BUILD_VERIFICATION.json",
+    "blob_sha1": "2aea8fc093c3bdbfca8d805eb5d3a7fb4eb5eeea",
+    "readable": true
+  },
+  {
+    "path": "historical/review_bundle/ECF_HISTORICAL_REVIEW_BUNDLE_V1/README.md",
+    "blob_sha1": "cff0b4bca573ead7f7a2668c94de2ea6e462802c",
+    "readable": true
+  },
+  {
+    "path": "historical/review_bundle/ECF_HISTORICAL_REVIEW_BUNDLE_V1/pointwise/A3_Cold-Val_S42.csv",
+    "blob_sha1": "677744141c5f4b055f9afefc98e0a75677aba630",
+    "readable": true
+  },
+  {
+    "path": "historical/review_bundle/ECF_HISTORICAL_REVIEW_BUNDLE_V1/pointwise/AUG_Ordinary_Val_S42.csv",
+    "blob_sha1": "43e60091f033ae5b13cf72babf854989e6d4474a",
+    "readable": true
+  },
+  {
+    "path": "historical/review_bundle/ECF_HISTORICAL_REVIEW_BUNDLE_V1/TARGET_METRICS.csv",
+    "blob_sha1": "7bbf050e930677759d599f86f190aa25a96dd730",
+    "readable": true
+  },
+  {
+    "path": "historical/review_bundle/ECF_HISTORICAL_REVIEW_BUNDLE_V1/WCSL_GENERATED_TRAJECTORIES.csv",
+    "blob_sha1": "e6b37aef98a4c7721637bfb559bbcf94ddb4d0b1",
+    "readable": true
+  },
+  {
+    "path": "historical/review_bundle/ECF_HISTORICAL_REVIEW_BUNDLE_V1/SOURCE_ASSET_MANIFEST.csv",
+    "blob_sha1": "e7390f518dcdcee6c236e309fc3d600116273741",
+    "readable": true
+  },
+  {
+    "path": "historical/review_bundle/ECF_HISTORICAL_REVIEW_BUNDLE_V1/CHECKPOINT_AND_CONFIG_INDEX.csv",
+    "blob_sha1": "0fdce8dd96d9e46a11029941b8d6da9f8fc1143b",
+    "readable": true
+  }
+]
