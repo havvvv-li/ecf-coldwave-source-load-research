@@ -1,0 +1,226 @@
+{
+  "POpt": {
+    "O0-S42": "4b159e3fb92c6e94914c8319983c078e80b4f940294227eaa7a94cc0d57b9716",
+    "O0-S3407": "68e6e8beca4c4e6b0e5ae50b97df38c04e1d485e77ab439021ea4b837154fdff",
+    "O1-S42": "ee1211fdf3a97e3b8011805d3cf1131166670e3b8bac324c9e22838b91867f64",
+    "O1-S3407": "fcafc1e6a76013b6c8fb8330c4cb453f119db483fdc809faad49b149719aa1a1",
+    "O2-S42": "530594367dbb8716eeb4adf0773344e0572db098814e96fa4f1443fea0f64bcf",
+    "O2-S3407": "78847475a97d339df464bf4585874d42ef1ae67d2eeaaac72b3c47b919d56deb",
+    "O3-S42": "c13960f2aeb8098696618fa9e69d70fa817f488d4b89c5a67291ecd43ca1808d",
+    "O3-S3407": "93a955ac883fdb4ae034d4c51e5dde20d44e139bfeea64c5b4146b131690cf5e",
+    "O4-S42": "0ff203ee95923406f9e598dacdca37cefe44ae31139c72ddef87baa0fa47966a",
+    "O4-S3407": "e7492ae5dbcb981f73fa8fe71f1677e0c9233eff6c0449c0377b96d945ae62fe",
+    "O5-S42": "c4b479ae7dbfa9c8db3da6f5d5fe40446512dbb276dd81b6d27eb739e37a39d5",
+    "O5-S3407": "5df4d07b4a9995477113e0be34fae7bf4f980367b6acbf5285d14a150c93deea",
+    "O6-S42": "7afd57d301fe1c6e59fc452c643e3c38d3faa36b3aa826a7b7043b103e703529",
+    "O6-S3407": "6b98338a42616ef2ac79642972cfb74497790e248c93a179b23e46700187c7b7"
+  },
+  "original_P": {
+    "plan_sha256": "2feca05b85ec08a833a308b36c57e152df81f32119a081ab9599e75a5d915504",
+    "completion_sha256": "49e677d71be7926cfd40faf84e337b4006e9ca9edb9b2755255c3fe65846ce7c",
+    "fits": {
+      "P0-S42": {
+        "binding": {
+          "plan": "2feca05b85ec08a833a308b36c57e152df81f32119a081ab9599e75a5d915504",
+          "arm": "P0",
+          "seed": 42,
+          "steps": 2000,
+          "config": {
+            "steps": 2000,
+            "batch": 40,
+            "width": 16,
+            "lr": 0.001,
+            "threads": 2,
+            "checkpoint_every": 50,
+            "gradient_diagnostic_every": 50,
+            "initialization": "formal A3 model, inherited Adam and RNG; appended natural sequence 2001:4000",
+            "device": "cpu"
+          },
+          "sampler": "ac04345d564d6f37c2ecdbd7b120137a9545b7ea444101e79bbf523cf92aa671",
+          "full_sampler": "d6df9d58442271d1fcfca7009a599c7779a70c1c60c4a4d71e0d255533697f11",
+          "weights": "742132b48a88744e865c149932cb92f43ac2021f0af115bffeae126ca2273027",
+          "anchor_sha256": "ce5a89713f60ad20b036e3978e9a664e855c9a07868f40d0d5d124fe79e7f187",
+          "inputs": "b031e86cf3a53d08c9398e73a7c6308aef416680090583fca902c3859af5d93e"
+        },
+        "step": 2000,
+        "cumulative_step": 4000,
+        "checkpoint_sha256": "a32551ad839258615b0cbe4f88d520bf42fc9d02cb93577e1dfe5e97550d30b6",
+        "initial": "e7998ba4ec5c47946a2c355201fd9cc9d62800d2d194e11545cc47430fda28c7",
+        "parameters": 5267,
+        "seconds": 43.20520259998739,
+        "sampler": "ac04345d564d6f37c2ecdbd7b120137a9545b7ea444101e79bbf523cf92aa671",
+        "model_sha256": "8ed7f13d02295893fdab71e5ed9edddf4858d82295d2b753b32b8329b5266ad4",
+        "optimizer_sha256": "9e6af867c2c732bb1e20e2d7f804d9421c6f0ff350e7a27065607b15ae9d66d9"
+      },
+      "P0-S3407": {
+        "binding": {
+          "plan": "2feca05b85ec08a833a308b36c57e152df81f32119a081ab9599e75a5d915504",
+          "arm": "P0",
+          "seed": 3407,
+          "steps": 2000,
+          "config": {
+            "steps": 2000,
+            "batch": 40,
+            "width": 16,
+            "lr": 0.001,
+            "threads": 2,
+            "checkpoint_every": 50,
+            "gradient_diagnostic_every": 50,
+            "initialization": "formal A3 model, inherited Adam and RNG; appended natural sequence 2001:4000",
+            "device": "cpu"
+          },
+          "sampler": "2b8e8c7993a509b440a5a14c1d940035a1f9b74fd33a89ef6221c38451c20d88",
+          "full_sampler": "f9d16dc3e69c0f50a2ef22e3d12196b9500ad6a6d10cc1b8559acac9c0c68a84",
+          "weights": "742132b48a88744e865c149932cb92f43ac2021f0af115bffeae126ca2273027",
+          "anchor_sha256": "e6f80601b27ee0e285cf5de1f77d675265b9aecff0f7b4b0ea53c81b10fa7ef8",
+          "inputs": "b031e86cf3a53d08c9398e73a7c6308aef416680090583fca902c3859af5d93e"
+        },
+        "step": 2000,
+        "cumulative_step": 4000,
+        "checkpoint_sha256": "70d4c41a0831be76055046b222c6c24ad047eea73be72632df5b2cd9ae1cb9ea",
+        "initial": "1637558edfcf0fd57edcfdd32125ad13c5589e95992d0d6da8f2cc51856089b6",
+        "parameters": 5267,
+        "seconds": 43.388496199971996,
+        "sampler": "2b8e8c7993a509b440a5a14c1d940035a1f9b74fd33a89ef6221c38451c20d88",
+        "model_sha256": "e19c41525ebcb6992dc9914978d6f12b168717dc6eb7d45abc92e4d141031271",
+        "optimizer_sha256": "25d9085ada11a8500ffdc6f43ba5245562e48833a913cb225eaf33a011e32e38"
+      },
+      "P3-S42": {
+        "binding": {
+          "plan": "2feca05b85ec08a833a308b36c57e152df81f32119a081ab9599e75a5d915504",
+          "arm": "P3",
+          "seed": 42,
+          "steps": 2000,
+          "config": {
+            "steps": 2000,
+            "batch": 40,
+            "width": 16,
+            "lr": 0.001,
+            "threads": 2,
+            "checkpoint_every": 50,
+            "gradient_diagnostic_every": 50,
+            "initialization": "formal A3 model, inherited Adam and RNG; appended natural sequence 2001:4000",
+            "device": "cpu"
+          },
+          "sampler": "ac04345d564d6f37c2ecdbd7b120137a9545b7ea444101e79bbf523cf92aa671",
+          "full_sampler": "d6df9d58442271d1fcfca7009a599c7779a70c1c60c4a4d71e0d255533697f11",
+          "weights": "742132b48a88744e865c149932cb92f43ac2021f0af115bffeae126ca2273027",
+          "anchor_sha256": "ce5a89713f60ad20b036e3978e9a664e855c9a07868f40d0d5d124fe79e7f187",
+          "inputs": "b031e86cf3a53d08c9398e73a7c6308aef416680090583fca902c3859af5d93e"
+        },
+        "step": 2000,
+        "cumulative_step": 4000,
+        "checkpoint_sha256": "3c220a0c5dfd91061b57d6a11a3f6d312c2dd30c1dd985c4aa6f18af5946ecb5",
+        "initial": "7b38c59353e6fc4e99d313305e1a5d6f86925374f38b4274fd8575fd7847fde4",
+        "parameters": 7195,
+        "seconds": 113.49741670000367,
+        "sampler": "ac04345d564d6f37c2ecdbd7b120137a9545b7ea444101e79bbf523cf92aa671",
+        "model_sha256": "7c16c316a5bec00b6fa53e749a0b5dc87a9cc2b69885061069b5537ee9c55e97",
+        "optimizer_sha256": "9f0081d80886c3679202c2a72c159edf8d3b82d4615de87f4c05939d87fcb892"
+      },
+      "P3-S3407": {
+        "binding": {
+          "plan": "2feca05b85ec08a833a308b36c57e152df81f32119a081ab9599e75a5d915504",
+          "arm": "P3",
+          "seed": 3407,
+          "steps": 2000,
+          "config": {
+            "steps": 2000,
+            "batch": 40,
+            "width": 16,
+            "lr": 0.001,
+            "threads": 2,
+            "checkpoint_every": 50,
+            "gradient_diagnostic_every": 50,
+            "initialization": "formal A3 model, inherited Adam and RNG; appended natural sequence 2001:4000",
+            "device": "cpu"
+          },
+          "sampler": "2b8e8c7993a509b440a5a14c1d940035a1f9b74fd33a89ef6221c38451c20d88",
+          "full_sampler": "f9d16dc3e69c0f50a2ef22e3d12196b9500ad6a6d10cc1b8559acac9c0c68a84",
+          "weights": "742132b48a88744e865c149932cb92f43ac2021f0af115bffeae126ca2273027",
+          "anchor_sha256": "e6f80601b27ee0e285cf5de1f77d675265b9aecff0f7b4b0ea53c81b10fa7ef8",
+          "inputs": "b031e86cf3a53d08c9398e73a7c6308aef416680090583fca902c3859af5d93e"
+        },
+        "step": 2000,
+        "cumulative_step": 4000,
+        "checkpoint_sha256": "bea6fc6f35ef8e25cf048f9a3a88dfb1ee31c2c44f28c8d727497f9c7f01d122",
+        "initial": "29ea5a63359e1b8e5d71b234cf8a7da26e2a57fa3d5afe0ac030c8496f12d6cf",
+        "parameters": 7195,
+        "seconds": 117.54007810004987,
+        "sampler": "2b8e8c7993a509b440a5a14c1d940035a1f9b74fd33a89ef6221c38451c20d88",
+        "model_sha256": "6ed845c06107d2497d4848aec95534fef45e2f59c38f6d29ffb9f2f4354a3462",
+        "optimizer_sha256": "78a36389935806787c36b55624c48b2d3d45494b2e9c53c947d1edf65106f731"
+      },
+      "P4-S42": {
+        "binding": {
+          "plan": "2feca05b85ec08a833a308b36c57e152df81f32119a081ab9599e75a5d915504",
+          "arm": "P4",
+          "seed": 42,
+          "steps": 2000,
+          "config": {
+            "steps": 2000,
+            "batch": 40,
+            "width": 16,
+            "lr": 0.001,
+            "threads": 2,
+            "checkpoint_every": 50,
+            "gradient_diagnostic_every": 50,
+            "initialization": "formal A3 model, inherited Adam and RNG; appended natural sequence 2001:4000",
+            "device": "cpu"
+          },
+          "sampler": "ac04345d564d6f37c2ecdbd7b120137a9545b7ea444101e79bbf523cf92aa671",
+          "full_sampler": "d6df9d58442271d1fcfca7009a599c7779a70c1c60c4a4d71e0d255533697f11",
+          "weights": "742132b48a88744e865c149932cb92f43ac2021f0af115bffeae126ca2273027",
+          "anchor_sha256": "ce5a89713f60ad20b036e3978e9a664e855c9a07868f40d0d5d124fe79e7f187",
+          "inputs": "b031e86cf3a53d08c9398e73a7c6308aef416680090583fca902c3859af5d93e"
+        },
+        "step": 2000,
+        "cumulative_step": 4000,
+        "checkpoint_sha256": "aebedd3242a426d5eb87f024a4cc2166fd54ce7a2cd6711fbe7ae236cde80366",
+        "initial": "8eba586f095587c781ae55072a08cb35fc64a975aca19fdf8aaf71800a16d495",
+        "parameters": 6427,
+        "seconds": 105.45277829992119,
+        "sampler": "ac04345d564d6f37c2ecdbd7b120137a9545b7ea444101e79bbf523cf92aa671",
+        "model_sha256": "4f64ebdc8f13fff64706f73b910d3d48db3252b4339ca39820e3d9031e516d2a",
+        "optimizer_sha256": "ce684cff3c04b00d9d29790b5502dca455ccca3250b2f5ff383735781fdc661a"
+      },
+      "P4-S3407": {
+        "binding": {
+          "plan": "2feca05b85ec08a833a308b36c57e152df81f32119a081ab9599e75a5d915504",
+          "arm": "P4",
+          "seed": 3407,
+          "steps": 2000,
+          "config": {
+            "steps": 2000,
+            "batch": 40,
+            "width": 16,
+            "lr": 0.001,
+            "threads": 2,
+            "checkpoint_every": 50,
+            "gradient_diagnostic_every": 50,
+            "initialization": "formal A3 model, inherited Adam and RNG; appended natural sequence 2001:4000",
+            "device": "cpu"
+          },
+          "sampler": "2b8e8c7993a509b440a5a14c1d940035a1f9b74fd33a89ef6221c38451c20d88",
+          "full_sampler": "f9d16dc3e69c0f50a2ef22e3d12196b9500ad6a6d10cc1b8559acac9c0c68a84",
+          "weights": "742132b48a88744e865c149932cb92f43ac2021f0af115bffeae126ca2273027",
+          "anchor_sha256": "e6f80601b27ee0e285cf5de1f77d675265b9aecff0f7b4b0ea53c81b10fa7ef8",
+          "inputs": "b031e86cf3a53d08c9398e73a7c6308aef416680090583fca902c3859af5d93e"
+        },
+        "step": 2000,
+        "cumulative_step": 4000,
+        "checkpoint_sha256": "774e7d3f0c52e2b2856dc803d69e1e3711577f187c051b153d08ead0ff89ea37",
+        "initial": "edd42e895f34aa61c193d673c039ff8b75c269830d80dfd3ac613f5ca30345bc",
+        "parameters": 6427,
+        "seconds": 106.65349619998597,
+        "sampler": "2b8e8c7993a509b440a5a14c1d940035a1f9b74fd33a89ef6221c38451c20d88",
+        "model_sha256": "a5fd3ca0a963fbbfc2c77f1d151d39f10e61c3ec6f9dac5c9e80381722cafab9",
+        "optimizer_sha256": "9d8c07a7f8ee9cf175bc807ddb6683c31e77d2ff3925bc96000fc56ad61e7afa"
+      }
+    }
+  },
+  "frozen_A3": {
+    "A3-S42": "ce5a89713f60ad20b036e3978e9a664e855c9a07868f40d0d5d124fe79e7f187",
+    "A3-S3407": "e6f80601b27ee0e285cf5de1f77d675265b9aecff0f7b4b0ea53c81b10fa7ef8"
+  }
+}

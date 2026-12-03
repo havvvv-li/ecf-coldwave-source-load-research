@@ -1,0 +1,34 @@
+{
+  "arms": [
+    "T1",
+    "W8"
+  ],
+  "seeds": [
+    3407,
+    42
+  ],
+  "epochs": 800,
+  "patience": 150,
+  "batch": 32,
+  "lr": 0.0001,
+  "pc_steps": 1000,
+  "snr": 0.2,
+  "prior": 50,
+  "draws": 4,
+  "generation_days_per_batch": 4,
+  "selection": "strict minimum of equal-weight 8-node by 3-channel Ordinary Val DSM; ties retain earlier epoch",
+  "label": "frozen B2 T05-Train target day",
+  "gate": "WCSL_M0_RESEARCHER_APPROVED",
+  "generation_group": "Ordinary Val and Train Cold separately",
+  "val_nodes": [
+    0,
+    143,
+    285,
+    428,
+    571,
+    714,
+    856,
+    999
+  ],
+  "validation_seed_offset": 70000
+}

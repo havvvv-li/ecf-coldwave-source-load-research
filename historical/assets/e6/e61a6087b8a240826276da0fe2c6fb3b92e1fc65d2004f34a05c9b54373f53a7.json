@@ -1,0 +1,29 @@
+{
+  "binding": {
+    "run_sha256": "0386c590a543f35020b025b7d4f76cfdf2e074731dc72ae5a23997eecc6d2e74",
+    "arm": "W8",
+    "seed": 3407
+  },
+  "best_epoch": 750,
+  "epochs": 800,
+  "validation_sha256": "76a10c6b15c3936a6fddb45f6dd0547a930be3aa15cea2b3cf699e239ccd59fb",
+  "nodes": [
+    0,
+    143,
+    285,
+    428,
+    571,
+    714,
+    856,
+    999
+  ],
+  "channels": [
+    "wind",
+    "pv",
+    "load"
+  ],
+  "files": {
+    "best.pt": "dd09ea9266796b13ea24bf5971267d19799e99cb276c9facf5da68b2c696084c",
+    "history.json": "c9f7c39d484dab22360e296d0e3b152163b687d4c80877b598dbc74c11cb8b0b"
+  }
+}

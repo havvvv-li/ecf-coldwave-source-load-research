@@ -1,0 +1,36 @@
+{
+  "asset_counts": {
+    "A3": 21,
+    "AUG": 30,
+    "DIAG": 8,
+    "ESDF": 4,
+    "H2": 38,
+    "H3": 37,
+    "O4": 28,
+    "WCSL": 10
+  },
+  "gen_checks": {
+    "wind_above_empirical_jump": 24,
+    "pv_night_nonzero": 1776,
+    "pv_outside_night_negative": 103,
+    "load_means": [
+      557.6208568870728,
+      585.8844621099537
+    ],
+    "load_sds": [
+      165.37707150475774,
+      188.52550315649566
+    ],
+    "load_ramp_p95": [
+      38.46513108506335,
+      43.3951172
+    ]
+  },
+  "span": [
+    2657.570875,
+    766.711477,
+    1125.597961
+  ],
+  "pointwise_targets": 156,
+  "daily_targets": 234
+}

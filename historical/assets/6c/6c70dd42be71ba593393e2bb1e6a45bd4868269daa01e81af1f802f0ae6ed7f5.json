@@ -1,0 +1,198 @@
+{
+  "status": "PASS",
+  "tasks": [
+    {
+      "arm": "O0",
+      "seed": 42,
+      "status": "PASS",
+      "anchor_sha256": "ce5a89713f60ad20b036e3978e9a664e855c9a07868f40d0d5d124fe79e7f187",
+      "initial_A3_bitwise": true,
+      "original_P_initialization_bitwise": true,
+      "base_frozen": false,
+      "optimizer_lrs": [
+        0.0001
+      ],
+      "updates": 0
+    },
+    {
+      "arm": "O1",
+      "seed": 42,
+      "status": "PASS",
+      "anchor_sha256": "ce5a89713f60ad20b036e3978e9a664e855c9a07868f40d0d5d124fe79e7f187",
+      "initial_A3_bitwise": true,
+      "original_P_initialization_bitwise": true,
+      "base_frozen": true,
+      "optimizer_lrs": [
+        0.001
+      ],
+      "updates": 0
+    },
+    {
+      "arm": "O2",
+      "seed": 42,
+      "status": "PASS",
+      "anchor_sha256": "ce5a89713f60ad20b036e3978e9a664e855c9a07868f40d0d5d124fe79e7f187",
+      "initial_A3_bitwise": true,
+      "original_P_initialization_bitwise": true,
+      "base_frozen": false,
+      "optimizer_lrs": [
+        0.0001,
+        0.001
+      ],
+      "updates": 0
+    },
+    {
+      "arm": "O3",
+      "seed": 42,
+      "status": "PASS",
+      "anchor_sha256": "ce5a89713f60ad20b036e3978e9a664e855c9a07868f40d0d5d124fe79e7f187",
+      "initial_A3_bitwise": true,
+      "original_P_initialization_bitwise": true,
+      "base_frozen": false,
+      "optimizer_lrs": [
+        0.0001,
+        0.001
+      ],
+      "updates": 0
+    },
+    {
+      "arm": "O4",
+      "seed": 42,
+      "status": "PASS",
+      "anchor_sha256": "ce5a89713f60ad20b036e3978e9a664e855c9a07868f40d0d5d124fe79e7f187",
+      "initial_A3_bitwise": true,
+      "original_P_initialization_bitwise": true,
+      "base_frozen": true,
+      "optimizer_lrs": [
+        0.001
+      ],
+      "updates": 0
+    },
+    {
+      "arm": "O5",
+      "seed": 42,
+      "status": "PASS",
+      "anchor_sha256": "ce5a89713f60ad20b036e3978e9a664e855c9a07868f40d0d5d124fe79e7f187",
+      "initial_A3_bitwise": true,
+      "original_P_initialization_bitwise": true,
+      "base_frozen": false,
+      "optimizer_lrs": [
+        0.0001,
+        0.001
+      ],
+      "updates": 0
+    },
+    {
+      "arm": "O6",
+      "seed": 42,
+      "status": "PASS",
+      "anchor_sha256": "ce5a89713f60ad20b036e3978e9a664e855c9a07868f40d0d5d124fe79e7f187",
+      "initial_A3_bitwise": true,
+      "original_P_initialization_bitwise": true,
+      "base_frozen": false,
+      "optimizer_lrs": [
+        0.0001,
+        0.001
+      ],
+      "updates": 0
+    },
+    {
+      "arm": "O0",
+      "seed": 3407,
+      "status": "PASS",
+      "anchor_sha256": "e6f80601b27ee0e285cf5de1f77d675265b9aecff0f7b4b0ea53c81b10fa7ef8",
+      "initial_A3_bitwise": true,
+      "original_P_initialization_bitwise": true,
+      "base_frozen": false,
+      "optimizer_lrs": [
+        0.0001
+      ],
+      "updates": 0
+    },
+    {
+      "arm": "O1",
+      "seed": 3407,
+      "status": "PASS",
+      "anchor_sha256": "e6f80601b27ee0e285cf5de1f77d675265b9aecff0f7b4b0ea53c81b10fa7ef8",
+      "initial_A3_bitwise": true,
+      "original_P_initialization_bitwise": true,
+      "base_frozen": true,
+      "optimizer_lrs": [
+        0.001
+      ],
+      "updates": 0
+    },
+    {
+      "arm": "O2",
+      "seed": 3407,
+      "status": "PASS",
+      "anchor_sha256": "e6f80601b27ee0e285cf5de1f77d675265b9aecff0f7b4b0ea53c81b10fa7ef8",
+      "initial_A3_bitwise": true,
+      "original_P_initialization_bitwise": true,
+      "base_frozen": false,
+      "optimizer_lrs": [
+        0.0001,
+        0.001
+      ],
+      "updates": 0
+    },
+    {
+      "arm": "O3",
+      "seed": 3407,
+      "status": "PASS",
+      "anchor_sha256": "e6f80601b27ee0e285cf5de1f77d675265b9aecff0f7b4b0ea53c81b10fa7ef8",
+      "initial_A3_bitwise": true,
+      "original_P_initialization_bitwise": true,
+      "base_frozen": false,
+      "optimizer_lrs": [
+        0.0001,
+        0.001
+      ],
+      "updates": 0
+    },
+    {
+      "arm": "O4",
+      "seed": 3407,
+      "status": "PASS",
+      "anchor_sha256": "e6f80601b27ee0e285cf5de1f77d675265b9aecff0f7b4b0ea53c81b10fa7ef8",
+      "initial_A3_bitwise": true,
+      "original_P_initialization_bitwise": true,
+      "base_frozen": true,
+      "optimizer_lrs": [
+        0.001
+      ],
+      "updates": 0
+    },
+    {
+      "arm": "O5",
+      "seed": 3407,
+      "status": "PASS",
+      "anchor_sha256": "e6f80601b27ee0e285cf5de1f77d675265b9aecff0f7b4b0ea53c81b10fa7ef8",
+      "initial_A3_bitwise": true,
+      "original_P_initialization_bitwise": true,
+      "base_frozen": false,
+      "optimizer_lrs": [
+        0.0001,
+        0.001
+      ],
+      "updates": 0
+    },
+    {
+      "arm": "O6",
+      "seed": 3407,
+      "status": "PASS",
+      "anchor_sha256": "e6f80601b27ee0e285cf5de1f77d675265b9aecff0f7b4b0ea53c81b10fa7ef8",
+      "initial_A3_bitwise": true,
+      "original_P_initialization_bitwise": true,
+      "base_frozen": false,
+      "optimizer_lrs": [
+        0.0001,
+        0.001
+      ],
+      "updates": 0
+    }
+  ],
+  "formal_updates": 0,
+  "scope": "262 legal Train inputs; first40 prediction parity; no validation labels",
+  "final_test": "SEALED"
+}

@@ -1,0 +1,6 @@
+contrast,question,controlled,changed,limitation
+A1-A0,Cold oversampling net effect,model inputs init optimizer budget,natural34 plus Cold6,9 old weather dates repeated no new independent weather
+A2-A0,label weighting net effect,same full40 natural plan,fixed weights,gradient magnitude and noise differ
+A2-A1,expected-objective matched estimators,expected per-day supervision coefficients,sampling versus weighting,not equal realized gradients or trajectories
+A3-A2,continuous versus binary emphasis,model data budget ESS target,supervision allocation,Cold mass differs and no component-specific attribution
+A3-A0,continuous weighting net benefit,same40 natural stream,weights,positive vs A2 alone insufficient

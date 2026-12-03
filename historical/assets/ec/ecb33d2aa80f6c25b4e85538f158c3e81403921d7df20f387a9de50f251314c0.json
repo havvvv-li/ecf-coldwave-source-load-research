@@ -1,0 +1,41 @@
+{
+  "status": "PASS",
+  "synthetic_steps": 52,
+  "diagnostic_steps": [
+    1,
+    50,
+    52
+  ],
+  "expected_formal_training_rows": 12000,
+  "expected_formal_gradient_rows": 2214,
+  "new_fits": 6,
+  "fixture_anchor_fits": 2,
+  "exact_resume": "model, Adam, RNG, sampler and loss trace bitwise equal",
+  "weighted_objective_checked": true,
+  "train_only_weather_mutation_test": true,
+  "paired_sampling_checked": true,
+  "parameter_count": 5267,
+  "initialization_checked": true,
+  "completed_repeat_verified": true,
+  "damaged_completion_rejected": true,
+  "approval_tamper_rejected": true,
+  "domains_and_pointwise_and_archive": "PASS",
+  "gradient_rows": 162,
+  "seconds_per_update": {
+    "A1-S42": 0.02937016730832581,
+    "A1-S3407": 0.02971084423076648,
+    "A2-S42": 0.031085794229651444,
+    "A2-S3407": 0.028998255769972905,
+    "A3-S42": 0.029297234613645393,
+    "A3-S3407": 0.03004117884511988
+  },
+  "projected_2000_seconds": {
+    "A1-S42": 58.740334616651616,
+    "A1-S3407": 59.42168846153296,
+    "A2-S42": 62.17158845930289,
+    "A2-S3407": 57.996511539945814,
+    "A3-S42": 58.59446922729079,
+    "A3-S3407": 60.08235769023976
+  },
+  "projected_total_fit_seconds": 357.00694999496386
+}

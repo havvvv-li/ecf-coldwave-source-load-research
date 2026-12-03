@@ -1,0 +1,65 @@
+{
+  "status": "PASS",
+  "float_rtol": 1.7763568394002505e-15,
+  "float_atol": 1.7763568394002505e-15,
+  "accepted": [
+    "LF",
+    "CRLF",
+    "scientific float spelling and one ULP"
+  ],
+  "rejected": [
+    "date",
+    "label",
+    "bool",
+    "numeric difference",
+    "NaN",
+    "Infinity",
+    "row ordering",
+    "duplicate row",
+    "header",
+    "missing row",
+    "extra column",
+    "sample SHA256",
+    "calibration"
+  ],
+  "R1_R2_training": [
+    {
+      "arm": "A1",
+      "seed": 42,
+      "steps": 52,
+      "status": "BITWISE PASS"
+    },
+    {
+      "arm": "A1",
+      "seed": 3407,
+      "steps": 52,
+      "status": "BITWISE PASS"
+    },
+    {
+      "arm": "A2",
+      "seed": 42,
+      "steps": 52,
+      "status": "BITWISE PASS"
+    },
+    {
+      "arm": "A2",
+      "seed": 3407,
+      "steps": 52,
+      "status": "BITWISE PASS"
+    },
+    {
+      "arm": "A3",
+      "seed": 42,
+      "steps": 52,
+      "status": "BITWISE PASS"
+    },
+    {
+      "arm": "A3",
+      "seed": 3407,
+      "steps": 52,
+      "status": "BITWISE PASS"
+    }
+  ],
+  "training_math": "UNCHANGED",
+  "old_R1_source_sha256": "8aa4815a33a52523b7828881b4129de4a42a6e9c7183609dc73df0d194f8f577"
+}

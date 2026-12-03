@@ -1,0 +1,71 @@
+{
+  "status": "PASS",
+  "root": "D:\\codex code\\ECF_GITHUB_REPOSITORY\\repository\\runs\\CHIFENG_H96_COLD_AWARE_TRAINING_PRODUCTION_READY_R2",
+  "python_executable": "D:\\ProgramData\\anaconda\\envs\\pytorch\\python.exe",
+  "shared_run_preflight": {
+    "status": "PASS",
+    "root": "D:\\codex code\\ECF_GITHUB_REPOSITORY\\repository\\runs\\CHIFENG_H96_COLD_AWARE_TRAINING_PRODUCTION_READY_R2",
+    "python_executable": "D:\\ProgramData\\anaconda\\envs\\pytorch\\python.exe",
+    "frozen_supervision_allocation": {
+      "status": "PASS",
+      "csv": [
+        {
+          "file": "C_R_TRAIN_SEVERITY.csv",
+          "rows": 262,
+          "columns": [
+            "date",
+            "cold",
+            "min_temperature",
+            "max_6h_cooling",
+            "mean_72h_degree_hours",
+            "severity_T",
+            "severity_C",
+            "severity_R",
+            "severity",
+            "A2_weight",
+            "A3_weight",
+            "minimum_rolling_support",
+            "high_non_cold"
+          ],
+          "float_values": 2358,
+          "max_absolute_error": 0.0,
+          "rtol": 1.7763568394002505e-15,
+          "atol": 1.7763568394002505e-15,
+          "discrete_fields": "exact spelling/value/order",
+          "status": "PASS"
+        },
+        {
+          "file": "SAMPLING_AND_WEIGHT_AUDIT.csv",
+          "rows": 2096,
+          "columns": [
+            "arm",
+            "seed",
+            "date",
+            "cold",
+            "exposures",
+            "forced_cold_exposures",
+            "weight",
+            "weighted_exposure",
+            "plan_sha256"
+          ],
+          "float_values": 4192,
+          "max_absolute_error": 0.0,
+          "rtol": 1.7763568394002505e-15,
+          "atol": 1.7763568394002505e-15,
+          "discrete_fields": "exact spelling/value/order",
+          "status": "PASS"
+        }
+      ],
+      "calibration": "PASS",
+      "policy": "IEEE float64 tolerance 8 eps relative + 8 eps absolute; all discrete fields exact"
+    },
+    "real_asset_checks": "PASS",
+    "frozen_plan_sha256": "fbb988eb2f9c30daa02f9d330ad65dbabc80daf88b398b19e9bdc1a7df119231",
+    "approval": "PASS",
+    "output": "ABSENT",
+    "conflicting_processes": [],
+    "final_test": "SEALED"
+  },
+  "execution": "intercepted before execute; no optimizer or fit invoked",
+  "formal_output_created": false
+}

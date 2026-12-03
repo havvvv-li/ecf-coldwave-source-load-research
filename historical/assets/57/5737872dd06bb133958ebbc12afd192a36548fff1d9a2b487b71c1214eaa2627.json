@@ -1,0 +1,260 @@
+[
+  {
+    "path": "D:\\codex code\\ECF_GITHUB_REPOSITORY\\repository\\runs\\CHIFENG_H96_H_DUALPATH_PRODUCTION_READY_R1\\src\\h96_data.py",
+    "role": "G1/P2 数据身份、时间映射及 Phys 定义",
+    "sha256": "bc12ad3009c4715f37650097c2811ecb3bc495ac74a116ca4e23b461b7923ec7",
+    "bytes": 7553
+  },
+  {
+    "path": "D:\\codex code\\ECF_GITHUB_REPOSITORY\\repository\\runs\\WEATHER_CONDITIONED_SOURCE_LOAD_DIFFUSION_RESUMABLE_20261110\\formal_output\\W8_3407\\train_cold_COMPLETE.json",
+    "role": "G1 生成完成收据",
+    "sha256": "7901cc532dd9520c488cc8f967813c31f40b5d9a6fc50203507250d74db6ca08",
+    "bytes": 592
+  },
+  {
+    "path": "D:\\codex code\\ECF_GITHUB_REPOSITORY\\repository\\runs\\WEATHER_CONDITIONED_SOURCE_LOAD_DIFFUSION_RESUMABLE_20261110\\formal_output\\W8_3407\\TRAIN_COMPLETE.json",
+    "role": "G1 模型训练完成收据",
+    "sha256": "e61a6087b8a240826276da0fe2c6fb3b92e1fc65d2004f34a05c9b54373f53a7",
+    "bytes": 630
+  },
+  {
+    "path": "D:\\codex code\\ECF_GITHUB_REPOSITORY\\repository\\runs\\WEATHER_CONDITIONED_SOURCE_LOAD_DIFFUSION_RESUMABLE_20261110\\formal_output\\W8_3407\\best.pt",
+    "role": "G1 正式权重，仅哈希",
+    "sha256": "dd09ea9266796b13ea24bf5971267d19799e99cb276c9facf5da68b2c696084c",
+    "bytes": 1747516
+  },
+  {
+    "path": "D:\\codex code\\ECF_GITHUB_REPOSITORY\\repository\\runs\\WEATHER_CONDITIONED_SOURCE_LOAD_DIFFUSION_RESUMABLE_20261110\\formal_output\\W8_3407\\train_cold.npz",
+    "role": "G1 生成池附属资产",
+    "sha256": "0735d9692bbc65b0799fcd432ed64eb75f27600875933708049f994245e960ad",
+    "bytes": 207183
+  },
+  {
+    "path": "D:\\codex code\\ECF_GITHUB_REPOSITORY\\repository\\runs\\WEATHER_CONDITIONED_SOURCE_LOAD_DIFFUSION_RESUMABLE_20261110\\formal_output\\W8_3407\\train_cold_quality.json",
+    "role": "G1 生成池附属资产",
+    "sha256": "e94e4401aca6b15b05c37789d24e7ab0b233505d14730aa9342031ec9c9ba45a",
+    "bytes": 102220
+  },
+  {
+    "path": "D:\\codex code\\ECF_GITHUB_REPOSITORY\\repository\\runs\\WEATHER_CONDITIONED_SOURCE_LOAD_DIFFUSION_RESUMABLE_20261110\\formal_output\\W8_3407\\train_cold_streams.json",
+    "role": "G1 生成池附属资产",
+    "sha256": "55fb0421a4f0da24b1817163a627aec13e7c948b6ca83f548ba150f1b58ec356",
+    "bytes": 629
+  },
+  {
+    "path": "D:\\codex code\\ECF_GITHUB_REPOSITORY\\repository\\runs\\WEATHER_CONDITIONED_SOURCE_LOAD_DIFFUSION_RESUMABLE_20261110\\run.py",
+    "role": "G1 生成实现与配置",
+    "sha256": "b8b4ccdf70a1d03c66a9078759f2cf7a34313c3abba2634fcbcf02f6fde91f96",
+    "bytes": 16471
+  },
+  {
+    "path": "D:\\codex code\\ECF_GITHUB_REPOSITORY\\repository\\runs\\CHIFENG_H96_H_DUALPATH_PRODUCTION_READY_R1\\wcsl\\RUN_IDENTITY.json",
+    "role": "G1 生成实现与配置",
+    "sha256": "0386c590a543f35020b025b7d4f76cfdf2e074731dc72ae5a23997eecc6d2e74",
+    "bytes": 1871
+  },
+  {
+    "path": "D:\\codex code\\ECF_GITHUB_REPOSITORY\\repository\\runs\\WEATHER_CONDITIONED_SOURCE_LOAD_DIFFUSION_RESUMABLE_20261110\\formal_output\\W8_3407\\train_cold.npz",
+    "role": "G1 固定原始生成池",
+    "sha256": "0735d9692bbc65b0799fcd432ed64eb75f27600875933708049f994245e960ad",
+    "bytes": 207183
+  },
+  {
+    "path": "D:\\codex code\\ECF_GITHUB_REPOSITORY\\repository\\runs\\WCSL_EIGHT_ARM_QUALITY_EVALUATION_20261111\\M0-W8_3407_train_cold_raw_historical_quality.json",
+    "role": "G1 历史正式 W1/Sliced-W1",
+    "sha256": "f1c816a95ad98a2656f3eb90119a95c26e70216b05a6a0e9afcc414fded7f258",
+    "bytes": 31433
+  },
+  {
+    "path": "D:\\codex code\\ECF_GITHUB_REPOSITORY\\repository\\runs\\WCSL_EIGHT_ARM_QUALITY_EVALUATION_20261111\\quality.py",
+    "role": "G1 历史正式距离算法",
+    "sha256": "59b690d31f7cca037673f030ab89f759c82adaa8a16cb78574571901b3669c71",
+    "bytes": 4393
+  },
+  {
+    "path": "D:\\codex code\\ECF_GITHUB_REPOSITORY\\repository\\runs\\CHIFENG_H96_H_DUALPATH_PRODUCTION_READY_R1\\data\\diffusion_scaler_seed3407.json",
+    "role": "G1/P2 冻结输入或尺度",
+    "sha256": "b90b5ef4bed3e46526a06cd08861eb4a8eba501e49fdca62c567c87ff9bb4759",
+    "bytes": 684
+  },
+  {
+    "path": "D:\\codex code\\ECF_GITHUB_REPOSITORY\\repository\\runs\\CHIFENG_H96_H_DUALPATH_PRODUCTION_READY_R1\\data\\CHIFENG_TRAIN_ORDINARY_VAL_NATIVE.npz",
+    "role": "G1/P2 冻结输入或尺度",
+    "sha256": "558b790a2bcd55ccc7151719022048b9a2f9c1f88ed1f4483d55f29b76b674fe",
+    "bytes": 1095855
+  },
+  {
+    "path": "D:\\codex code\\ECF_GITHUB_REPOSITORY\\repository\\runs\\CHIFENG_H96_H_DUALPATH_PRODUCTION_READY_R1\\data\\REAL_PV_PHYS_DEVELOPMENT.npz",
+    "role": "G1/P2 冻结输入或尺度",
+    "sha256": "7dce433e2634cfb5a9c3a27fd71970f78f4c17cda83bd7cc720005dd44d3668c",
+    "bytes": 1947074
+  },
+  {
+    "path": "D:\\codex code\\ECF_GITHUB_REPOSITORY\\repository\\runs\\CHIFENG_H96_COLD_AWARE_TRAINING_R2_FORMAL\\COMPLETE.json",
+    "role": "P1 运行完成",
+    "sha256": "ea7f600336be5a755e3699d770be08179df5eec82367ce0883a6d9149fd6d897",
+    "bytes": 32148
+  },
+  {
+    "path": "D:\\codex code\\ECF_GITHUB_REPOSITORY\\repository\\runs\\CHIFENG_H96_COLD_AWARE_TRAINING_R2_FORMAL\\RUN_IDENTITY.json",
+    "role": "P1 冻结配置和资产",
+    "sha256": "9ef944a75d8aab9def1a9a350847dde58b7d9e75fccf168e8c40cf84a800d865",
+    "bytes": 8508
+  },
+  {
+    "path": "D:\\codex code\\ECF_GITHUB_REPOSITORY\\repository\\runs\\CHIFENG_H96_COLD_AWARE_TRAINING_R2_FORMAL\\research_review\\COMPLETE.json",
+    "role": "P1 正式评价收据",
+    "sha256": "e28ea9cb431de2ad872ad6f54ee15f3e0107a72dc86f271dd97239edabbaf3f2",
+    "bytes": 33710
+  },
+  {
+    "path": "D:\\codex code\\ECF_GITHUB_REPOSITORY\\repository\\runs\\CHIFENG_H96_COLD_AWARE_TRAINING_R2_FORMAL\\research_review\\Cold-Val_POINTWISE.csv",
+    "role": "P1 末步 Phys 逐点数据",
+    "sha256": "9e036bc92e46a8b9e32cecca736375c166e63e5a3433c948f675e1e0f3ae4434",
+    "bytes": 821036
+  },
+  {
+    "path": "D:\\codex code\\ECF_GITHUB_REPOSITORY\\repository\\runs\\CHIFENG_H96_COLD_AWARE_TRAINING_R2_FORMAL\\research_review\\METRICS.csv",
+    "role": "P1 正式评价表",
+    "sha256": "ba1f9194df57efa4f72f4f6527d1291a24bdce27d82344d8a41b723eb801972b",
+    "bytes": 4191152
+  },
+  {
+    "path": "D:\\codex code\\ECF_GITHUB_REPOSITORY\\repository\\runs\\CHIFENG_H96_COLD_AWARE_TRAINING_R2_FORMAL\\research_review\\TWO_SEED_MEAN_METRICS.csv",
+    "role": "P1 正式两种子均值",
+    "sha256": "34881d7f790d6b8e78f128fdff49215581f7ea7fb836c731c5b3f4bc6ece3738",
+    "bytes": 2146900
+  },
+  {
+    "path": "D:\\codex code\\ECF_GITHUB_REPOSITORY\\repository\\runs\\CHIFENG_H96_H_DUALPATH_FORMAL_R1\\COMPLETE.json",
+    "role": "P2 运行完成",
+    "sha256": "397fb539858c85fc1fe86fc0a25dcc8f4855193e0e9c94716b881a32f26f4df1",
+    "bytes": 24493
+  },
+  {
+    "path": "D:\\codex code\\ECF_GITHUB_REPOSITORY\\repository\\runs\\CHIFENG_H96_H_DUALPATH_FORMAL_R1\\RUN_IDENTITY.json",
+    "role": "P2 冻结配置和资产",
+    "sha256": "ef1eed2e6cae850d42317ebf54d4b686f3f8632c952642f3a356863758d22f44",
+    "bytes": 14435
+  },
+  {
+    "path": "D:\\codex code\\ECF_GITHUB_REPOSITORY\\repository\\runs\\CHIFENG_H96_H_DUALPATH_FORMAL_R1\\research_review\\COMPLETE.json",
+    "role": "P2 正式评价收据",
+    "sha256": "df26c83a2e010702b28b23c4afa76811b156613e3ef1e6526960a0548338cb52",
+    "bytes": 33100
+  },
+  {
+    "path": "D:\\codex code\\ECF_GITHUB_REPOSITORY\\repository\\runs\\CHIFENG_H96_H_DUALPATH_FORMAL_R1\\research_review\\Cold-Val_POINTWISE.csv",
+    "role": "P2 末步 Phys 逐点数据",
+    "sha256": "858ffdd28e158ba7718e51a9342c594aaf8d3fd672249d29f8aaa89687536847",
+    "bytes": 2309994
+  },
+  {
+    "path": "D:\\codex code\\ECF_GITHUB_REPOSITORY\\repository\\runs\\CHIFENG_H96_H_DUALPATH_FORMAL_R1\\research_review\\METRICS.csv",
+    "role": "P2 正式评价表",
+    "sha256": "a3787abf05562f8e4ab69b907c182bb6491fd2051b2384398f008a2a309957db",
+    "bytes": 11791281
+  },
+  {
+    "path": "D:\\codex code\\ECF_GITHUB_REPOSITORY\\repository\\runs\\CHIFENG_H96_H_DUALPATH_FORMAL_R1\\research_review\\TWO_SEED_MEANS.csv",
+    "role": "P2 正式两种子均值",
+    "sha256": "b74ac1fe2f2c2bae32249334b6c2076e31b232d21edb5767dad98fe9dc541f77",
+    "bytes": 5802683
+  },
+  {
+    "path": "D:\\codex code\\ECF_GITHUB_REPOSITORY\\repository\\runs\\CHIFENG_H96_POPT_FORMAL\\COMPLETE.json",
+    "role": "POPT 运行完成",
+    "sha256": "9494e1db88c4bc5bb88d541ceb9ece6300704aac8db19f8432ec64f429473390",
+    "bytes": 113928
+  },
+  {
+    "path": "D:\\codex code\\ECF_GITHUB_REPOSITORY\\repository\\runs\\CHIFENG_H96_POPT_FORMAL\\RUN_IDENTITY.json",
+    "role": "POPT 冻结配置和资产",
+    "sha256": "02f42efcb01cc559df73831beeea5bc02fa036f9b43616ccf3235ce45333e525",
+    "bytes": 242312
+  },
+  {
+    "path": "D:\\codex code\\ECF_GITHUB_REPOSITORY\\repository\\runs\\CHIFENG_H96_POPT_FORMAL\\research_review\\COMPLETE.json",
+    "role": "POPT 正式评价收据",
+    "sha256": "55e748801a4ed163fc6290c505446a2af51ce9bab570df5ee2076defc2e74c32",
+    "bytes": 209414
+  },
+  {
+    "path": "D:\\codex code\\ECF_GITHUB_REPOSITORY\\repository\\runs\\CHIFENG_H96_POPT_FORMAL\\research_review\\Cold-Val_POINTWISE.csv",
+    "role": "POPT 末步 Phys 逐点数据",
+    "sha256": "54dbc1ec8871d4b7c498f3587f707d03cfdeeddceee5c49d13abfc4ae48e664d",
+    "bytes": 2258039
+  },
+  {
+    "path": "D:\\codex code\\ECF_GITHUB_REPOSITORY\\repository\\runs\\CHIFENG_H96_POPT_FORMAL\\research_review\\METRICS.csv",
+    "role": "POPT 正式评价表",
+    "sha256": "90390bba70d025ea0f3d8d126c20cf25ae3e17424b07afc1863b2e2d583775bb",
+    "bytes": 11534337
+  },
+  {
+    "path": "D:\\codex code\\ECF_GITHUB_REPOSITORY\\repository\\runs\\CHIFENG_H96_POPT_FORMAL\\research_review\\TWO_SEED_MEAN_METRICS.csv",
+    "role": "POPT 正式两种子均值",
+    "sha256": "67e154a998a72b61b062c9fd8737d6323e7387ff2a96276aa77a94b70b76bc1d",
+    "bytes": 5906815
+  },
+  {
+    "path": "D:\\codex code\\ECF_GITHUB_REPOSITORY\\repository\\runs\\CHIFENG_H96_WEATHER_HISTORY_SYNTHETIC_FORMAL_V2\\CHIFENG_H96_WEATHER_HISTORY_SYNTHETIC_RESEARCH_REVIEW\\METRICS.csv",
+    "role": "增强研究正式指标，独立体系",
+    "sha256": "f66baef2752eebaa2b5ce9e3753e5ffb50435c349fb7274d5f025a1a077758c5",
+    "bytes": 15790013
+  },
+  {
+    "path": "D:\\codex code\\ECF_GITHUB_REPOSITORY\\repository\\runs\\CHIFENG_H96_WEATHER_HISTORY_SYNTHETIC_FORMAL_V2\\COMPLETE.json",
+    "role": "增强研究正式运行收据",
+    "sha256": "89230e2fb41a1effd24279091601accc5656c504b978e93327148656d745db86",
+    "bytes": 16070
+  },
+  {
+    "path": "D:\\codex code\\ECF_GITHUB_REPOSITORY\\repository\\runs\\CHIFENG_H96_WEATHER_HISTORY_SYNTHETIC_FORMAL_V2\\RUN_IDENTITY.json",
+    "role": "增强研究计划与配置",
+    "sha256": "a0870663d56274167f84fdfc2c95dd70dc925446d922d0f456abc92e9e4d275a",
+    "bytes": 2993
+  },
+  {
+    "path": "D:\\codex code\\ECF_GITHUB_REPOSITORY\\repository\\runs\\CHIFENG_H96_COLD_AWARE_TRAINING_PRODUCTION_READY_R2\\RESEARCH_PROTOCOL.md",
+    "role": "模型规格或评价实现",
+    "sha256": "af8060752d6ad693582a06a5964dfc7ef94ec2f6014ef2f4ebfa7ba62979f39a",
+    "bytes": 4268
+  },
+  {
+    "path": "D:\\codex code\\ECF_GITHUB_REPOSITORY\\repository\\runs\\CHIFENG_H96_COLD_AWARE_TRAINING_PRODUCTION_READY_R2\\src\\ca.py",
+    "role": "模型规格或评价实现",
+    "sha256": "a49f08c2352affab574a0a83f57e38020fb550c4f3481e4a0e910c5963ca2e44",
+    "bytes": 21157
+  },
+  {
+    "path": "D:\\codex code\\ECF_GITHUB_REPOSITORY\\repository\\runs\\CHIFENG_H96_H_DUALPATH_PRODUCTION_READY_R1\\H_EVALUATION_SPEC.md",
+    "role": "模型规格或评价实现",
+    "sha256": "92032dd888522ac2fa6557618bace631139ea2a4507d00e525d165456caa1136",
+    "bytes": 1578
+  },
+  {
+    "path": "D:\\codex code\\ECF_GITHUB_REPOSITORY\\repository\\runs\\CHIFENG_H96_H_DUALPATH_PRODUCTION_READY_R1\\H_MODEL_SPEC.md",
+    "role": "模型规格或评价实现",
+    "sha256": "0b3771cf1e1e8eaf2e044b411c1e9811f9d4d08ae9f5b9728e684584d5d234d5",
+    "bytes": 1125
+  },
+  {
+    "path": "D:\\codex code\\ECF_GITHUB_REPOSITORY\\repository\\runs\\CHIFENG_H96_H_DUALPATH_PRODUCTION_READY_R1\\H_RESEARCH_PROTOCOL.md",
+    "role": "模型规格或评价实现",
+    "sha256": "cd5458b8330a09181fc65b2c39da4864e148dffff694317ff70d6fa335d6465d",
+    "bytes": 1474
+  },
+  {
+    "path": "D:\\codex code\\ECF_GITHUB_REPOSITORY\\repository\\runs\\CHIFENG_H96_POPT_PRODUCTION_READY\\POPT_RESEARCH_PROTOCOL.md",
+    "role": "模型规格或评价实现",
+    "sha256": "52e6a989c37db318455972370215dcb990ce8f2a5c5d06666804e05b545a2003",
+    "bytes": 7473
+  },
+  {
+    "path": "D:\\codex code\\ECF_GITHUB_REPOSITORY\\repository\\runs\\CHIFENG_H96_POPT_PRODUCTION_READY\\POPT_EXPERIMENT_MATRIX.csv",
+    "role": "模型规格或评价实现",
+    "sha256": "4f6815d30b4b50b2f84d4192682f6f03359095926b77256a5910319e7ed58be8",
+    "bytes": 3067
+  }
+]

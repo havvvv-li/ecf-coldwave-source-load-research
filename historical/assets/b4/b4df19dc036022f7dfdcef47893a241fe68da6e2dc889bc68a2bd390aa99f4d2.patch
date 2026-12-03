@@ -1,0 +1,127 @@
+diff --git a/../CHIFENG_H96_COLD_AWARE_TRAINING_PRODUCTION_READY_R1/src/ca.py b/src/ca.py
+index f6dc5af..f9cd0c0 100644
+--- a/../CHIFENG_H96_COLD_AWARE_TRAINING_PRODUCTION_READY_R1/src/ca.py
++++ b/src/ca.py
+@@ -11,6 +11,7 @@ import zipfile
+ import numpy as np
+ import pandas as pd
+ import torch
++import psutil
+ 
+ from assets import historical, predictions, verify_replay
+ from cold_weights import ARMS, SEEDS, calibrate, date_plan, sampling_audit
+@@ -18,9 +19,10 @@ from h96_data import load, sha, read, require, project
+ from h96_fit import DirectTCN, CONFIG, digest, atomic_checkpoint, rng_state, restore_rng, predict
+ from h96_review import point_rows, metrics, csv_file
+ from runtime import canonical,write_json,lock
++from frozen_allocation import validate as validate_allocation
+ 
+ ROOT=Path(__file__).resolve().parents[1]
+-FORMAL="CHIFENG_H96_COLD_AWARE_TRAINING_R1_FORMAL"
++FORMAL="CHIFENG_H96_COLD_AWARE_TRAINING_R2_FORMAL"
+ APPROVED="RESEARCHER_APPROVED_H96_COLD_AWARE_TRAINING"
+ PENDING="CA_APPROVAL_PENDING.json"
+ TRAIN={k:CONFIG[k] for k in ("steps","batch","width","lr","threads","checkpoint_every")}
+@@ -293,6 +295,61 @@ def execute(days,weights,score,calibration,home,plan_,a0root=None,resume=False,i
+             write_json(home/"COMPLETE.json",completed)
+         return completed
+ 
++def check_output(plan_,days,weights,resume):
++    home=ROOT.parent/FORMAL
++    if not home.exists():
++        require(not resume,"resume requested but no formal output exists")
++        return "ABSENT"
++    require(resume,"formal output exists; inspect and explicitly use --resume")
++    require(read(home/"RUN_IDENTITY.json")==plan_,"formal output identity")
++    binding_hash=canonical(plan_)
++    for arm in ARMS:
++        for seed in SEEDS:
++            place=home/f"{arm}-S{seed}"
++            dates=date_plan(days,arm,seed,plan_["config"]["steps"])
++            binding=dict(plan=binding_hash,arm=arm,seed=seed,steps=plan_["config"]["steps"],sampler=digest(dates),
++                         weights=hashlib.sha256(np.asarray(weights[arm],dtype="<f8").tobytes()).hexdigest())
++            marker,ckpt=place/"COMPLETE.json",place/"checkpoint.pt"
++            if marker.exists():
++                receipt=read(marker)
++                require(receipt["binding"]==binding and receipt["step"]==plan_["config"]["steps"] and
++                        sha(ckpt)==receipt["checkpoint_sha256"],"existing completion identity")
++            elif ckpt.exists():
++                state=torch.load(ckpt,map_location="cpu",weights_only=False)
++                require(state["binding"]==binding and 0<state["step"]<=plan_["config"]["steps"] and
++                        len(state["trace"])==state["step"],"existing checkpoint identity")
++            elif place.exists():
++                require(not any(place.iterdir()),"unrecognized incomplete fit output")
++    return "RESUME_IDENTITY_PASS"
++
++def training_preflight(days,assets,paths,a0root,a0,weights,table,audit,calibration,approval=None,resume=False):
++    # The same complete read-only validation is called by both preflight and run.
++    from acceptance import real_checks
++    allocation=validate_allocation(ROOT,table,audit,calibration)
++    evidence=real_checks(days,assets,paths,a0root,a0,weights,audit)
++    require(evidence==read(ROOT/"REAL_PREFLIGHT.json"),"preflight data identity drift")
++    plan_=compute_plan(assets,a0)
++    require(read(ROOT/PENDING)==pending(plan_),"frozen plan/source/config identity")
++    if approval is not None:
++        authorize(plan_,approval)
++    output=check_output(plan_,days,weights,resume)
++    conflicts=[]
++    for process in psutil.process_iter(["pid","name"]):
++        if process.pid==os.getpid() or "python" not in (process.info["name"] or "").lower():
++            continue
++        try:
++            command=process.cmdline()
++            if "run" in command and any("ca.py" in word.lower() for word in command) and (
++                    Path(process.cwd()).resolve()==ROOT.resolve() or any(str(ROOT).lower() in word.lower() for word in command)):
++                conflicts.append(process.pid)
++        except psutil.NoSuchProcess:
++            continue
++    require(not conflicts,f"conflicting production processes {conflicts}")
++    return plan_,dict(status="PASS",root=str(ROOT),python_executable=os.sys.executable,
++                      frozen_supervision_allocation=allocation,real_asset_checks="PASS",
++                      frozen_plan_sha256=canonical(plan_),approval="PASS" if approval is not None else "NOT_REQUESTED",
++                      output=output,conflicting_processes=conflicts,final_test="SEALED")
++
+ def main():
+     parser=argparse.ArgumentParser()
+     parser.add_argument("command",choices=["prepare","preflight","synthetic","run"])
+@@ -309,28 +366,21 @@ def main():
+     a0root,a0=a0_assets(days,assets)
+     weights,table,calibration,score=calibrate(days)
+     audit=sampling_audit(days,weights)
+-    if args.command in ("prepare","preflight"):
++    if args.command=="prepare":
+         from acceptance import real_checks
++        validate_allocation(ROOT,table,audit,calibration)
+         evidence=real_checks(days,assets,paths,a0root,a0,weights,audit)
+-        if args.command=="prepare":
+-            table.to_csv(ROOT/"C_R_TRAIN_SEVERITY.csv",index=False)
+-            audit.to_csv(ROOT/"SAMPLING_AND_WEIGHT_AUDIT.csv",index=False)
+-            write_json(ROOT/"TRAIN_ONLY_WEIGHT_CALIBRATION.json",calibration)
+-            write_json(ROOT/"REAL_PREFLIGHT.json",evidence)
+-            p=compute_plan(assets,a0)
+-            with (ROOT/PENDING).open("x",encoding="utf8") as f:
+-                json.dump(pending(p),f,indent=2)
+-        else:
+-            require(evidence==read(ROOT/"REAL_PREFLIGHT.json"),"preflight drift")
+-            print("REAL PREFLIGHT PASS")
++        write_json(ROOT/"REAL_PREFLIGHT.json",evidence)
++        p=compute_plan(assets,a0)
++        with (ROOT/PENDING).open("x",encoding="utf8") as f:
++            json.dump(pending(p),f,indent=2)
++        return
++    if args.command=="run":
++        require(args.approval is not None,"approval is required")
++    p,evidence=training_preflight(days,assets,paths,a0root,a0,weights,table,audit,calibration,args.approval,args.resume)
++    print(json.dumps(evidence,ensure_ascii=False,indent=2),flush=True)
++    if args.command=="preflight":
+         return
+-    # Recompute every Train-only weight and sampler binding before authorization.
+-    require(table.to_csv(index=False)==(ROOT/"C_R_TRAIN_SEVERITY.csv").read_text(encoding="utf8") and
+-            audit.to_csv(index=False)==(ROOT/"SAMPLING_AND_WEIGHT_AUDIT.csv").read_text(encoding="utf8") and
+-            calibration==read(ROOT/"TRAIN_ONLY_WEIGHT_CALIBRATION.json"),"frozen supervision allocation")
+-    p=compute_plan(assets,a0)
+-    require(args.approval is not None,"approval is required")
+-    authorize(p,args.approval)
+     execute(days,weights,score,calibration,ROOT.parent/FORMAL,p,a0root,args.resume)
+ 
+ if __name__=="__main__":

@@ -1,0 +1,6 @@
+arm,frozen,trainable,total,added_linear_MAC_per_day,router_parameters,router_linear_MAC_per_day
+H1,6427,2032,8459,184320,0,0
+H2,6427,2032,8459,184320,0,0
+H3-Static,6427,2566,8993,194688,534,10368
+H3-Dynamic,6427,2566,8993,194688,534,10368
+H4,6427,2032,8459,184320,0,0

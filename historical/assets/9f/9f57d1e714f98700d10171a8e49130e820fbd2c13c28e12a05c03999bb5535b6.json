@@ -1,0 +1,111 @@
+{
+  "scope": "Historical first full synthetic fixture; read-only receipts, not final source acceptance",
+  "fixture": "D:\\codex code\\ECF_GITHUB_REPOSITORY\\repository\\runs\\CHIFENG_H96_POPT_PRODUCTION_READY\\_POPT_SYNTHETIC_E2E_38g67vvj\\scheduler_run",
+  "fits": [
+    {
+      "task": "O0-S3407",
+      "actual_steps": 52,
+      "actual_fit_seconds": 2.3117441999493167,
+      "receipt_sha256": "a13abf1d4fae074d6a42a575e9c6c2f9e508a8905ce5858bc6f9661aaeaa9149",
+      "checkpoint_sha256": "f2a1d3a30c49bf6c1a6122f620438c769ae7505f338c1af8a62bb857cc0a3ccc"
+    },
+    {
+      "task": "O0-S42",
+      "actual_steps": 52,
+      "actual_fit_seconds": 2.3185045999707654,
+      "receipt_sha256": "1e608be2beb1c4b1595921af07b2975110f3b63005953aadbfc18ac1ff90d886",
+      "checkpoint_sha256": "c761724db4a1cdc23bc11f64caece66b2a566f5fbdbcfdc1bb957c7bca5b9d4d"
+    },
+    {
+      "task": "O1-S3407",
+      "actual_steps": 52,
+      "actual_fit_seconds": 2.648906800081022,
+      "receipt_sha256": "f0dc51eab51f4fc2479d4ca7d5f9a946b40c8f3237b71d8ca84ef854174ca4a4",
+      "checkpoint_sha256": "af8d69e1cce3ad988e0b29b848690d2b7b7fe5967776870b0eb0fc86549d0ab8"
+    },
+    {
+      "task": "O1-S42",
+      "actual_steps": 52,
+      "actual_fit_seconds": 3.050753799965605,
+      "receipt_sha256": "d8c7f8b87aa806a51c1f390ce23ce9403f5ed444b90dfe7973f252925d7cabcc",
+      "checkpoint_sha256": "864ef4f1748438d154539dcfe7667f62c5a33aa5ea5ff9142c10ae68aa738946"
+    },
+    {
+      "task": "O2-S3407",
+      "actual_steps": 52,
+      "actual_fit_seconds": 3.9259988999692723,
+      "receipt_sha256": "a541cfe00a8d991c98b4e19890655322b4d629b0d38e75c2c31096987eb6706d",
+      "checkpoint_sha256": "26795702300e26ebee2b3b66f519f6c3926ad15e90210fd872140da86e5d8c2c"
+    },
+    {
+      "task": "O2-S42",
+      "actual_steps": 52,
+      "actual_fit_seconds": 3.705633100005798,
+      "receipt_sha256": "af17b25544a897eb078c18feec3b8c641c2c4303f34bb5094337607fc32ad050",
+      "checkpoint_sha256": "1ee8d9ff8e004bbdf58b61978f712ec82aac17722da4a0ec3a476bc49d1ab29c"
+    },
+    {
+      "task": "O3-S3407",
+      "actual_steps": 52,
+      "actual_fit_seconds": 3.0400533999782056,
+      "receipt_sha256": "66c8c40a93a7d087caec9b82e8aa859c56e74b360cd05009e3e86df468d0ce6a",
+      "checkpoint_sha256": "a4eeeb6ad569bd2fdd2a0362bf576fc57dc43ea8f771d23fc1619ba4c62142ea"
+    },
+    {
+      "task": "O3-S42",
+      "actual_steps": 52,
+      "actual_fit_seconds": 3.3426022998755798,
+      "receipt_sha256": "91e66f3e1a780265fd9711103b7632996827da3674f59faffcf8a33d61580f1a",
+      "checkpoint_sha256": "82f0847dc7aa99736686d2908933301f06b8b3e16900a154811535b806502682"
+    },
+    {
+      "task": "O4-S3407",
+      "actual_steps": 52,
+      "actual_fit_seconds": 1.8883213000372052,
+      "receipt_sha256": "dca6d7dac24d67ec6c75444bf6d82c532bcefe325573ee4b79aa16b1597d7ba7",
+      "checkpoint_sha256": "7da2dae2b8c751a3e8e64d31e3c1c54d1b4b113f71b77a53f54770cd43ba5674"
+    },
+    {
+      "task": "O4-S42",
+      "actual_steps": 52,
+      "actual_fit_seconds": 1.7641302000265568,
+      "receipt_sha256": "6ce3c50715c142fb8141ca85a8db0ab07f8de430933055fb930a99632d8d6cc8",
+      "checkpoint_sha256": "d45a15fd177d45ed9749fb19e7bebdceb6f8221eabc1a3d624a14d9ec4310d85"
+    },
+    {
+      "task": "O5-S3407",
+      "actual_steps": 52,
+      "actual_fit_seconds": 2.335643299971707,
+      "receipt_sha256": "73343d553dede202d379cb595823040fa2904fb3d1bf9527111abaa0284f267d",
+      "checkpoint_sha256": "4759da32daa4793c58763e31481ae7e3ab4fe137ea8b2bb00dc40e8387e13e52"
+    },
+    {
+      "task": "O5-S42",
+      "actual_steps": 52,
+      "actual_fit_seconds": 2.346667699981481,
+      "receipt_sha256": "fb0c3a85dafe64e6b404450ae848d88de2c6cddd9608589421c8600504695328",
+      "checkpoint_sha256": "c24ca316a7342aa562a168647c7efccc7025d496b0966c5e698d0dc5caade1eb"
+    },
+    {
+      "task": "O6-S3407",
+      "actual_steps": 52,
+      "actual_fit_seconds": 2.389872799976729,
+      "receipt_sha256": "a5ec3b5c806fcd64da1336dddea52a711a5715d46ec4b4bf4c6651f467a7a39f",
+      "checkpoint_sha256": "a091845d9215f32a2bffefbd422845f1eaf02603b33168b0922ca16c76884551"
+    },
+    {
+      "task": "O6-S42",
+      "actual_steps": 52,
+      "actual_fit_seconds": 2.2974211000837386,
+      "receipt_sha256": "ea66c14efd466140e64a3bf0ed774a1ac7409baeae079b97488fe1d9e55958e8",
+      "checkpoint_sha256": "cfa45248fd947e3eedb43e98ea78e5092f001659f69fbb343aac58651736b9ff"
+    }
+  ],
+  "fit_seconds_sum": 37.36625349987298,
+  "evaluation_all84_snapshots_seconds": 322.9701377999736,
+  "archive_seconds": 23.06774770002812,
+  "review_complete_sha256": "6f508272a1d3c956f17516f67f2c599983b839a5c5bf465ed3af7d27f9688d5c",
+  "archive_sha256": "8d98bf4a21853e56f98afde3c77d160098ad7136f81f4e825d31b79b19a472e8",
+  "snapshot_count": 84,
+  "kernel_14_projection_seconds": 1574.005802865373
+}

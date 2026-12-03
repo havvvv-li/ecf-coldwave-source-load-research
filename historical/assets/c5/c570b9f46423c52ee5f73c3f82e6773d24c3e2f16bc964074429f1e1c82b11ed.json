@@ -1,0 +1,582 @@
+{
+  "H96-F0-S42": {
+    "binding": {
+      "plan": "4b119d8b3a0d4492ad9bba64cb1e3a28b13f83b540aeece5a9c4ecc610ed149a",
+      "arm": "F0",
+      "seed": 42,
+      "steps": 2000,
+      "sampler": "f92f9062beff5c9a4b2b5cb904bc7dd6752c7709e271b24334b053bcf35fbca9"
+    },
+    "step": 2000,
+    "checkpoint_sha256": "518f3395866074cb927272e1616990ea80c87d91b9bc1d8241c6cb3111802d65",
+    "initialization": "e6ee06873991d276b695aaea6f0c92d95647063f268c53328209dd3e6e44499b",
+    "train_seconds": 43.93686210003216,
+    "real_exposures": 68000,
+    "enhanced_exposures": 12000,
+    "effective_cold_draw_exposure": null,
+    "parameters": 7142,
+    "main_schedule": "e68a13b1082e845663124879cb567c8b6ae8f39b05306cd8be7c11aac0e10f50",
+    "cold_date_exposure": [
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0
+    ],
+    "shared_input_schedule": "5e4fc3f4941796921978bf152041f95fe1c16af7165a267a5354f90898a710c2"
+  },
+  "H96-F0-S3407": {
+    "binding": {
+      "plan": "4b119d8b3a0d4492ad9bba64cb1e3a28b13f83b540aeece5a9c4ecc610ed149a",
+      "arm": "F0",
+      "seed": 3407,
+      "steps": 2000,
+      "sampler": "3f53b4d79e0e4cf91a4a093d72771e2ad542a16dd22252affe903afbc8c3b98d"
+    },
+    "step": 2000,
+    "checkpoint_sha256": "e4698728d3b510c4d8ce5c9bf366bebbf24fc1deebe7b4979d4effeff7c06682",
+    "initialization": "fcd009c0f2bf3b28936a1c76b1bf89de758524a78a351af947d0653e6e2bbb11",
+    "train_seconds": 44.053600599989295,
+    "real_exposures": 68000,
+    "enhanced_exposures": 12000,
+    "effective_cold_draw_exposure": null,
+    "parameters": 7142,
+    "main_schedule": "0edbceb479e26db734babff3fa2580c61efd2c43291a455b23d26934966b286f",
+    "cold_date_exposure": [
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0
+    ],
+    "shared_input_schedule": "ef1a4a81abc543cf1d3e32ee4c9867d6198c09f5621651fc972d5c9ec06372b5"
+  },
+  "H96-F1-S42": {
+    "binding": {
+      "plan": "4b119d8b3a0d4492ad9bba64cb1e3a28b13f83b540aeece5a9c4ecc610ed149a",
+      "arm": "F1",
+      "seed": 42,
+      "steps": 2000,
+      "sampler": "32868c752e9d729d1d0f048f32a9e3cb9973233c77025f959fc435bd3ba72e8a"
+    },
+    "step": 2000,
+    "checkpoint_sha256": "d94162b60bf7cef2498538967a592b53eee3fc5c40f0d86a61388e1884348127",
+    "initialization": "e6ee06873991d276b695aaea6f0c92d95647063f268c53328209dd3e6e44499b",
+    "train_seconds": 59.97413939994294,
+    "real_exposures": 68000,
+    "enhanced_exposures": 12000,
+    "effective_cold_draw_exposure": null,
+    "parameters": 7142,
+    "main_schedule": "e68a13b1082e845663124879cb567c8b6ae8f39b05306cd8be7c11aac0e10f50",
+    "cold_date_exposure": [
+      1334,
+      1334,
+      1333,
+      1334,
+      1333,
+      1333,
+      1333,
+      1333,
+      1333
+    ],
+    "shared_input_schedule": "089f7358a8d5ac6b745eccecc787eb02577003edfb0d28cd894c3db3003b47d9"
+  },
+  "H96-F1-S3407": {
+    "binding": {
+      "plan": "4b119d8b3a0d4492ad9bba64cb1e3a28b13f83b540aeece5a9c4ecc610ed149a",
+      "arm": "F1",
+      "seed": 3407,
+      "steps": 2000,
+      "sampler": "5810b5074fb8c350909a094b9c0a57a3298b7db5a22c1e10ee11b26e2f06b356"
+    },
+    "step": 2000,
+    "checkpoint_sha256": "97d5a3d5362edced44ccd4b840ba4f4b317baedbd8d0ee0aac58da429a1fff79",
+    "initialization": "fcd009c0f2bf3b28936a1c76b1bf89de758524a78a351af947d0653e6e2bbb11",
+    "train_seconds": 64.53922839998268,
+    "real_exposures": 68000,
+    "enhanced_exposures": 12000,
+    "effective_cold_draw_exposure": null,
+    "parameters": 7142,
+    "main_schedule": "0edbceb479e26db734babff3fa2580c61efd2c43291a455b23d26934966b286f",
+    "cold_date_exposure": [
+      1333,
+      1333,
+      1334,
+      1334,
+      1333,
+      1333,
+      1333,
+      1334,
+      1333
+    ],
+    "shared_input_schedule": "97dd3c99407d3be777d86aa724224fa94fe6fc2992647235edd90b51b0357ed3"
+  },
+  "H96-F2-S42": {
+    "binding": {
+      "plan": "4b119d8b3a0d4492ad9bba64cb1e3a28b13f83b540aeece5a9c4ecc610ed149a",
+      "arm": "F2",
+      "seed": 42,
+      "steps": 2000,
+      "sampler": "32868c752e9d729d1d0f048f32a9e3cb9973233c77025f959fc435bd3ba72e8a"
+    },
+    "step": 2000,
+    "checkpoint_sha256": "03eeccec33558512a601013b05b4687f1a64ae797689f04461aebd8759cbd1a0",
+    "initialization": "e6ee06873991d276b695aaea6f0c92d95647063f268c53328209dd3e6e44499b",
+    "train_seconds": 65.50424769998062,
+    "real_exposures": 68000,
+    "enhanced_exposures": 12000,
+    "effective_cold_draw_exposure": [
+      [
+        333,
+        333,
+        334,
+        334
+      ],
+      [
+        333,
+        334,
+        333,
+        334
+      ],
+      [
+        333,
+        333,
+        333,
+        334
+      ],
+      [
+        334,
+        334,
+        333,
+        333
+      ],
+      [
+        334,
+        333,
+        333,
+        333
+      ],
+      [
+        333,
+        334,
+        333,
+        333
+      ],
+      [
+        333,
+        333,
+        334,
+        333
+      ],
+      [
+        333,
+        333,
+        333,
+        334
+      ],
+      [
+        333,
+        333,
+        333,
+        334
+      ]
+    ],
+    "parameters": 7142,
+    "main_schedule": "e68a13b1082e845663124879cb567c8b6ae8f39b05306cd8be7c11aac0e10f50",
+    "cold_date_exposure": [
+      1334,
+      1334,
+      1333,
+      1334,
+      1333,
+      1333,
+      1333,
+      1333,
+      1333
+    ],
+    "shared_input_schedule": "089f7358a8d5ac6b745eccecc787eb02577003edfb0d28cd894c3db3003b47d9"
+  },
+  "H96-F2-S3407": {
+    "binding": {
+      "plan": "4b119d8b3a0d4492ad9bba64cb1e3a28b13f83b540aeece5a9c4ecc610ed149a",
+      "arm": "F2",
+      "seed": 3407,
+      "steps": 2000,
+      "sampler": "5810b5074fb8c350909a094b9c0a57a3298b7db5a22c1e10ee11b26e2f06b356"
+    },
+    "step": 2000,
+    "checkpoint_sha256": "4cfa922109a6d48f4d7a856b6c71f0aa6f98ffa1408c01fc8bf785ad6f8148ba",
+    "initialization": "fcd009c0f2bf3b28936a1c76b1bf89de758524a78a351af947d0653e6e2bbb11",
+    "train_seconds": 64.37887240003329,
+    "real_exposures": 68000,
+    "enhanced_exposures": 12000,
+    "effective_cold_draw_exposure": [
+      [
+        333,
+        334,
+        333,
+        333
+      ],
+      [
+        333,
+        334,
+        333,
+        333
+      ],
+      [
+        333,
+        334,
+        334,
+        333
+      ],
+      [
+        333,
+        334,
+        334,
+        333
+      ],
+      [
+        333,
+        333,
+        333,
+        334
+      ],
+      [
+        333,
+        333,
+        334,
+        333
+      ],
+      [
+        333,
+        333,
+        334,
+        333
+      ],
+      [
+        334,
+        334,
+        333,
+        333
+      ],
+      [
+        334,
+        333,
+        333,
+        333
+      ]
+    ],
+    "parameters": 7142,
+    "main_schedule": "0edbceb479e26db734babff3fa2580c61efd2c43291a455b23d26934966b286f",
+    "cold_date_exposure": [
+      1333,
+      1333,
+      1334,
+      1334,
+      1333,
+      1333,
+      1333,
+      1334,
+      1333
+    ],
+    "shared_input_schedule": "97dd3c99407d3be777d86aa724224fa94fe6fc2992647235edd90b51b0357ed3"
+  },
+  "H96-W0-S42": {
+    "binding": {
+      "plan": "4b119d8b3a0d4492ad9bba64cb1e3a28b13f83b540aeece5a9c4ecc610ed149a",
+      "arm": "W0",
+      "seed": 42,
+      "steps": 2000,
+      "sampler": "f92f9062beff5c9a4b2b5cb904bc7dd6752c7709e271b24334b053bcf35fbca9"
+    },
+    "step": 2000,
+    "checkpoint_sha256": "593bc6ab32d9f22c26162c91b859c27b22cb5ffd7c90ecc830e9fcb388741ab8",
+    "initialization": "e6ee06873991d276b695aaea6f0c92d95647063f268c53328209dd3e6e44499b",
+    "train_seconds": 80.58271710004192,
+    "real_exposures": 68000,
+    "enhanced_exposures": 12000,
+    "effective_cold_draw_exposure": null,
+    "parameters": 7142,
+    "main_schedule": "e68a13b1082e845663124879cb567c8b6ae8f39b05306cd8be7c11aac0e10f50",
+    "cold_date_exposure": [
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0
+    ],
+    "shared_input_schedule": "5e4fc3f4941796921978bf152041f95fe1c16af7165a267a5354f90898a710c2"
+  },
+  "H96-W0-S3407": {
+    "binding": {
+      "plan": "4b119d8b3a0d4492ad9bba64cb1e3a28b13f83b540aeece5a9c4ecc610ed149a",
+      "arm": "W0",
+      "seed": 3407,
+      "steps": 2000,
+      "sampler": "3f53b4d79e0e4cf91a4a093d72771e2ad542a16dd22252affe903afbc8c3b98d"
+    },
+    "step": 2000,
+    "checkpoint_sha256": "c3aeae7d99dddaa61bf06e154a0a1531d733ea84492008b878d99681ac956a68",
+    "initialization": "fcd009c0f2bf3b28936a1c76b1bf89de758524a78a351af947d0653e6e2bbb11",
+    "train_seconds": 81.83100030000787,
+    "real_exposures": 68000,
+    "enhanced_exposures": 12000,
+    "effective_cold_draw_exposure": null,
+    "parameters": 7142,
+    "main_schedule": "0edbceb479e26db734babff3fa2580c61efd2c43291a455b23d26934966b286f",
+    "cold_date_exposure": [
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0
+    ],
+    "shared_input_schedule": "ef1a4a81abc543cf1d3e32ee4c9867d6198c09f5621651fc972d5c9ec06372b5"
+  },
+  "H96-W1-S42": {
+    "binding": {
+      "plan": "4b119d8b3a0d4492ad9bba64cb1e3a28b13f83b540aeece5a9c4ecc610ed149a",
+      "arm": "W1",
+      "seed": 42,
+      "steps": 2000,
+      "sampler": "32868c752e9d729d1d0f048f32a9e3cb9973233c77025f959fc435bd3ba72e8a"
+    },
+    "step": 2000,
+    "checkpoint_sha256": "680d37a2da8a3891e2fc47c16fe5aeec2bd9c113e2067d39797cb93d4f5343fb",
+    "initialization": "e6ee06873991d276b695aaea6f0c92d95647063f268c53328209dd3e6e44499b",
+    "train_seconds": 79.33932300005108,
+    "real_exposures": 68000,
+    "enhanced_exposures": 12000,
+    "effective_cold_draw_exposure": null,
+    "parameters": 7142,
+    "main_schedule": "e68a13b1082e845663124879cb567c8b6ae8f39b05306cd8be7c11aac0e10f50",
+    "cold_date_exposure": [
+      1334,
+      1334,
+      1333,
+      1334,
+      1333,
+      1333,
+      1333,
+      1333,
+      1333
+    ],
+    "shared_input_schedule": "089f7358a8d5ac6b745eccecc787eb02577003edfb0d28cd894c3db3003b47d9"
+  },
+  "H96-W1-S3407": {
+    "binding": {
+      "plan": "4b119d8b3a0d4492ad9bba64cb1e3a28b13f83b540aeece5a9c4ecc610ed149a",
+      "arm": "W1",
+      "seed": 3407,
+      "steps": 2000,
+      "sampler": "5810b5074fb8c350909a094b9c0a57a3298b7db5a22c1e10ee11b26e2f06b356"
+    },
+    "step": 2000,
+    "checkpoint_sha256": "34d53b1103371b79a3ea43b68bb4784e166bc992f88b47c2a98fc48d315b3322",
+    "initialization": "fcd009c0f2bf3b28936a1c76b1bf89de758524a78a351af947d0653e6e2bbb11",
+    "train_seconds": 78.43209999997634,
+    "real_exposures": 68000,
+    "enhanced_exposures": 12000,
+    "effective_cold_draw_exposure": null,
+    "parameters": 7142,
+    "main_schedule": "0edbceb479e26db734babff3fa2580c61efd2c43291a455b23d26934966b286f",
+    "cold_date_exposure": [
+      1333,
+      1333,
+      1334,
+      1334,
+      1333,
+      1333,
+      1333,
+      1334,
+      1333
+    ],
+    "shared_input_schedule": "97dd3c99407d3be777d86aa724224fa94fe6fc2992647235edd90b51b0357ed3"
+  },
+  "H96-W2-S42": {
+    "binding": {
+      "plan": "4b119d8b3a0d4492ad9bba64cb1e3a28b13f83b540aeece5a9c4ecc610ed149a",
+      "arm": "W2",
+      "seed": 42,
+      "steps": 2000,
+      "sampler": "32868c752e9d729d1d0f048f32a9e3cb9973233c77025f959fc435bd3ba72e8a"
+    },
+    "step": 2000,
+    "checkpoint_sha256": "142c0ca45cb51017156c3e7c1e58ff6e7c8d1c79b22f2ebdfd72cbbd7ae9070e",
+    "initialization": "e6ee06873991d276b695aaea6f0c92d95647063f268c53328209dd3e6e44499b",
+    "train_seconds": 77.07042500004172,
+    "real_exposures": 68000,
+    "enhanced_exposures": 12000,
+    "effective_cold_draw_exposure": [
+      [
+        333,
+        333,
+        334,
+        334
+      ],
+      [
+        333,
+        334,
+        333,
+        334
+      ],
+      [
+        333,
+        333,
+        333,
+        334
+      ],
+      [
+        334,
+        334,
+        333,
+        333
+      ],
+      [
+        334,
+        333,
+        333,
+        333
+      ],
+      [
+        333,
+        334,
+        333,
+        333
+      ],
+      [
+        333,
+        333,
+        334,
+        333
+      ],
+      [
+        333,
+        333,
+        333,
+        334
+      ],
+      [
+        333,
+        333,
+        333,
+        334
+      ]
+    ],
+    "parameters": 7142,
+    "main_schedule": "e68a13b1082e845663124879cb567c8b6ae8f39b05306cd8be7c11aac0e10f50",
+    "cold_date_exposure": [
+      1334,
+      1334,
+      1333,
+      1334,
+      1333,
+      1333,
+      1333,
+      1333,
+      1333
+    ],
+    "shared_input_schedule": "089f7358a8d5ac6b745eccecc787eb02577003edfb0d28cd894c3db3003b47d9"
+  },
+  "H96-W2-S3407": {
+    "binding": {
+      "plan": "4b119d8b3a0d4492ad9bba64cb1e3a28b13f83b540aeece5a9c4ecc610ed149a",
+      "arm": "W2",
+      "seed": 3407,
+      "steps": 2000,
+      "sampler": "5810b5074fb8c350909a094b9c0a57a3298b7db5a22c1e10ee11b26e2f06b356"
+    },
+    "step": 2000,
+    "checkpoint_sha256": "e202443885028a160ff35f57ce512f49f72e6113cdd5d37ea9d4a274910d2bec",
+    "initialization": "fcd009c0f2bf3b28936a1c76b1bf89de758524a78a351af947d0653e6e2bbb11",
+    "train_seconds": 75.97016629995778,
+    "real_exposures": 68000,
+    "enhanced_exposures": 12000,
+    "effective_cold_draw_exposure": [
+      [
+        333,
+        334,
+        333,
+        333
+      ],
+      [
+        333,
+        334,
+        333,
+        333
+      ],
+      [
+        333,
+        334,
+        334,
+        333
+      ],
+      [
+        333,
+        334,
+        334,
+        333
+      ],
+      [
+        333,
+        333,
+        333,
+        334
+      ],
+      [
+        333,
+        333,
+        334,
+        333
+      ],
+      [
+        333,
+        333,
+        334,
+        333
+      ],
+      [
+        334,
+        334,
+        333,
+        333
+      ],
+      [
+        334,
+        333,
+        333,
+        333
+      ]
+    ],
+    "parameters": 7142,
+    "main_schedule": "0edbceb479e26db734babff3fa2580c61efd2c43291a455b23d26934966b286f",
+    "cold_date_exposure": [
+      1333,
+      1333,
+      1334,
+      1334,
+      1333,
+      1333,
+      1333,
+      1334,
+      1333
+    ],
+    "shared_input_schedule": "97dd3c99407d3be777d86aa724224fa94fe6fc2992647235edd90b51b0357ed3"
+  }
+}

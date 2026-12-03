@@ -1,0 +1,20 @@
+{
+  "source_sha256": "8aa4815a33a52523b7828881b4129de4a42a6e9c7183609dc73df0d194f8f577",
+  "details": {
+    "C_R_TRAIN_SEVERITY.csv": {
+      "regenerated_CRLF": 263,
+      "readtext_CRLF": 0,
+      "literal_equal": false,
+      "lineending_normalized_equal": true,
+      "file_sha256": "a2184b913eebf9d8f20f90c984c00e86fdf1e7f7a9ec02eca1cdb1e4b7d7b154"
+    },
+    "SAMPLING_AND_WEIGHT_AUDIT.csv": {
+      "regenerated_CRLF": 2097,
+      "readtext_CRLF": 0,
+      "literal_equal": false,
+      "lineending_normalized_equal": true,
+      "file_sha256": "421242e03563b4b14d155a58baf3ef96b3de7b4def9e71684baccb564666a01a"
+    }
+  },
+  "calibration_equal": true
+}

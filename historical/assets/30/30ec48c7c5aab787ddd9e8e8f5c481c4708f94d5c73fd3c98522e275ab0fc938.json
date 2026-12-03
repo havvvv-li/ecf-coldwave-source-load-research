@@ -1,0 +1,11 @@
+{
+  "status": "MEASURED_SYNTHETIC_WORKFLOW",
+  "fits52_timer_sum_seconds": 40.63567470014095,
+  "evaluation_seconds": 348.4381185999373,
+  "archive_seconds": 21.80237519997172,
+  "full_acceptance_seconds": 452.75039099995047,
+  "fixture_steps": 52,
+  "tasks": 14,
+  "snapshots": 84,
+  "formal_runtime_measured": false
+}

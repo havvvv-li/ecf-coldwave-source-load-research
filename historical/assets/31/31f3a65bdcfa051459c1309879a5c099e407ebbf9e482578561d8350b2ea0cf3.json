@@ -1,0 +1,101 @@
+{
+  "status": "PENDING",
+  "researcher": "",
+  "plan": {
+    "protocol": "H96 weather-history Oracle-weather",
+    "assets": {
+      "CHIFENG_TRAIN_ORDINARY_VAL_NATIVE.npz": "558b790a2bcd55ccc7151719022048b9a2f9c1f88ed1f4483d55f29b76b674fe",
+      "REAL_PV_PHYS_DEVELOPMENT.npz": "7dce433e2634cfb5a9c3a27fd71970f78f4c17cda83bd7cc720005dd44d3668c",
+      "diffusion_scaler_seed3407.json": "b90b5ef4bed3e46526a06cd08861eb4a8eba501e49fdca62c567c87ff9bb4759",
+      "train_cold.npz": "0735d9692bbc65b0799fcd432ed64eb75f27600875933708049f994245e960ad",
+      "RUN_IDENTITY.json": "0386c590a543f35020b025b7d4f76cfdf2e074731dc72ae5a23997eecc6d2e74",
+      "train_cold_COMPLETE.json": "7901cc532dd9520c488cc8f967813c31f40b5d9a6fc50203507250d74db6ca08",
+      "V2_REFERENCE.zip": "c092dfef3357ae8ecc1ac3141490b233a74cdae1224cae324467ebf285ee65b2"
+    },
+    "sources": {
+      "src/h96_data.py": "bc12ad3009c4715f37650097c2811ecb3bc495ac74a116ca4e23b461b7923ec7",
+      "src/h96_fit.py": "52e2edd325d169dcc6b74027697bc34a9339b015e40adbabf7a1916e6154c036",
+      "src/h96_reference.py": "0aa5e01e5fa1d2e405b88e23f1256e086ca245310433c0be687b793d2efcfd8f",
+      "src/h96_review.py": "16b7ff36aa22717c78962752186dff31db11fce88ecb7de4a5ee7cd2c03f0f55",
+      "src/h96_run.py": "13dbda79906be4081afd6ace62105c7c60565871799c6bf98d5cddf1bedcc261",
+      "src/h96_test.py": "3319a641d8ea60fef579a8b6fd2b7f339cb437e28dafe6a1d05417f694e869cd",
+      "H96_PROTOCOL.md": "5bb456b59ef1aeba768e0558e1f13a03116dff29a57dc017636617d84c6cf7a7",
+      "H96_FIT_MATRIX.csv": "5591d72ed76b0a2298a83c457dd6e8eaec776a26ac446ac1abbce613132b934e"
+    },
+    "config": {
+      "steps": 2000,
+      "batch": 40,
+      "enhanced": 6,
+      "width": 16,
+      "lr": 0.001,
+      "threads": 2,
+      "checkpoint_every": 50,
+      "lightgbm_trees": 250
+    },
+    "tasks": [
+      {
+        "arm": "F0",
+        "seed": 42
+      },
+      {
+        "arm": "F0",
+        "seed": 3407
+      },
+      {
+        "arm": "F1",
+        "seed": 42
+      },
+      {
+        "arm": "F1",
+        "seed": 3407
+      },
+      {
+        "arm": "F2",
+        "seed": 42
+      },
+      {
+        "arm": "F2",
+        "seed": 3407
+      },
+      {
+        "arm": "W0",
+        "seed": 42
+      },
+      {
+        "arm": "W0",
+        "seed": 3407
+      },
+      {
+        "arm": "W1",
+        "seed": 42
+      },
+      {
+        "arm": "W1",
+        "seed": 3407
+      },
+      {
+        "arm": "W2",
+        "seed": 42
+      },
+      {
+        "arm": "W2",
+        "seed": 3407
+      }
+    ],
+    "output": "CHIFENG_H96_WEATHER_HISTORY_SYNTHETIC_FORMAL_V2",
+    "domains": [
+      "Cold-Val",
+      "Ordinary Val"
+    ],
+    "final_test": "SEALED",
+    "runtime": {
+      "python": "3.10.18",
+      "torch": "2.2.2+cu121",
+      "numpy": "1.26.4",
+      "lightgbm": "4.6.0",
+      "device": "cpu"
+    }
+  },
+  "plan_sha256": "4b119d8b3a0d4492ad9bba64cb1e3a28b13f83b540aeece5a9c4ecc610ed149a",
+  "approved_plan_sha256": ""
+}

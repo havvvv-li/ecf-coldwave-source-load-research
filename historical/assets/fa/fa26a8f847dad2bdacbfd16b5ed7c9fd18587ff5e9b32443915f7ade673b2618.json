@@ -1,0 +1,343 @@
+{
+  "status": "PASS",
+  "legacy_source_sha256": "73c2f629425d6dfdaa246f0fcbdd86a283add5ca4ab760426e0f092aa96ecef8",
+  "pairs": [
+    {
+      "task": "A1-S42",
+      "status": "BITWISE PASS",
+      "steps": 55,
+      "diagnostic_steps": [
+        1,
+        50,
+        55
+      ],
+      "sampler": "d6bd2105aefbc80d4116ae99d27f9d4dfe902da97425423968061fcdd239a225",
+      "initial_hash": "1e46bf5112fdbc204f17f8c31d25db2abbb497c9854e34d04c57279b03ea2aef"
+    },
+    {
+      "task": "A1-S3407",
+      "status": "BITWISE PASS",
+      "steps": 55,
+      "diagnostic_steps": [
+        1,
+        50,
+        55
+      ],
+      "sampler": "9d07054b354d39fc5feb5ec2e9cd7c7ee63c7d8ca91f95017d8d65e75a6ff93c",
+      "initial_hash": "25a99bff8febac07dc03ed1fe298fa7690e4fada01144947cdcdbb011c94c3f5"
+    },
+    {
+      "task": "A2-S42",
+      "status": "BITWISE PASS",
+      "steps": 55,
+      "diagnostic_steps": [
+        1,
+        50,
+        55
+      ],
+      "sampler": "4bf0e13b42db7adcd455b4785517ec431367af49893ecdb6dbe8a2594328ffd3",
+      "initial_hash": "1e46bf5112fdbc204f17f8c31d25db2abbb497c9854e34d04c57279b03ea2aef"
+    },
+    {
+      "task": "A2-S3407",
+      "status": "BITWISE PASS",
+      "steps": 55,
+      "diagnostic_steps": [
+        1,
+        50,
+        55
+      ],
+      "sampler": "424b8da744ac13f796de230a222f4787534e73dd14d01729a38d0cff7277d19e",
+      "initial_hash": "25a99bff8febac07dc03ed1fe298fa7690e4fada01144947cdcdbb011c94c3f5"
+    },
+    {
+      "task": "A3-S42",
+      "status": "BITWISE PASS",
+      "steps": 55,
+      "diagnostic_steps": [
+        1,
+        50,
+        55
+      ],
+      "sampler": "4bf0e13b42db7adcd455b4785517ec431367af49893ecdb6dbe8a2594328ffd3",
+      "initial_hash": "1e46bf5112fdbc204f17f8c31d25db2abbb497c9854e34d04c57279b03ea2aef"
+    },
+    {
+      "task": "A3-S3407",
+      "status": "BITWISE PASS",
+      "steps": 55,
+      "diagnostic_steps": [
+        1,
+        50,
+        55
+      ],
+      "sampler": "424b8da744ac13f796de230a222f4787534e73dd14d01729a38d0cff7277d19e",
+      "initial_hash": "25a99bff8febac07dc03ed1fe298fa7690e4fada01144947cdcdbb011c94c3f5"
+    }
+  ],
+  "comparisons": "all 6 tasks, 55 steps, old every-step vs R1 sparse; interrupted at 49 and resumed",
+  "equality": "bitwise model, Adam, RNG, initialization, per-step losses and update gradient norms, predictions, common diagnostics",
+  "diagnostic_side_effects": "no model/buffer/parameter .grad or Python/NumPy/Torch RNG changes",
+  "normal_update_without_diagnostics": "same bitwise results",
+  "performance": [
+    {
+      "task": "A1-S42",
+      "mode": "old",
+      "steps": 55,
+      "checkpoint_seconds": 0.035582400043495,
+      "checkpoint_calls": 2,
+      "diagnostic_seconds": 7.351846600067802,
+      "diagnostic_calls": 55,
+      "wall_seconds": 8.906799899996258,
+      "loop_seconds": 8.831066599930637,
+      "milliseconds_per_update": 160.5648472714661,
+      "projected_2000_seconds": 321.1296945429322,
+      "loop_excluding_checkpoint_ms": 159.91789454340258
+    },
+    {
+      "task": "A1-S42",
+      "mode": "sparse",
+      "steps": 55,
+      "checkpoint_seconds": 0.034710600040853024,
+      "checkpoint_calls": 2,
+      "diagnostic_seconds": 0.4162230999208987,
+      "diagnostic_calls": 3,
+      "wall_seconds": 2.0375271999510005,
+      "loop_seconds": 1.9713534000329673,
+      "milliseconds_per_update": 35.8427890915085,
+      "projected_2000_seconds": 71.685578183017,
+      "loop_excluding_checkpoint_ms": 35.211687272583895
+    },
+    {
+      "task": "A1-S42",
+      "mode": "none",
+      "steps": 55,
+      "checkpoint_seconds": 0.02456350007560104,
+      "checkpoint_calls": 2,
+      "diagnostic_seconds": 0.0,
+      "diagnostic_calls": 0,
+      "wall_seconds": 1.5424480000510812,
+      "loop_seconds": 1.4817462000064552,
+      "milliseconds_per_update": 26.940840000117365,
+      "projected_2000_seconds": 53.88168000023473,
+      "loop_excluding_checkpoint_ms": 26.49423090783371
+    },
+    {
+      "task": "A1-S3407",
+      "mode": "none",
+      "steps": 55,
+      "checkpoint_seconds": 0.027224099962040782,
+      "checkpoint_calls": 2,
+      "diagnostic_seconds": 0.0,
+      "diagnostic_calls": 0,
+      "wall_seconds": 1.453762200078927,
+      "loop_seconds": 1.3968241999391466,
+      "milliseconds_per_update": 25.39680363525721,
+      "projected_2000_seconds": 50.79360727051442,
+      "loop_excluding_checkpoint_ms": 24.901819999583743
+    },
+    {
+      "task": "A1-S3407",
+      "mode": "sparse",
+      "steps": 55,
+      "checkpoint_seconds": 0.030414899927563965,
+      "checkpoint_calls": 2,
+      "diagnostic_seconds": 0.4036783999763429,
+      "diagnostic_calls": 3,
+      "wall_seconds": 1.9642262000124902,
+      "loop_seconds": 1.9037433000048622,
+      "milliseconds_per_update": 34.61351454554295,
+      "projected_2000_seconds": 69.2270290910859,
+      "loop_excluding_checkpoint_ms": 34.060516365041785
+    },
+    {
+      "task": "A1-S3407",
+      "mode": "old",
+      "steps": 55,
+      "checkpoint_seconds": 0.032924900064244866,
+      "checkpoint_calls": 2,
+      "diagnostic_seconds": 7.1874816997442394,
+      "diagnostic_calls": 55,
+      "wall_seconds": 8.700616999994963,
+      "loop_seconds": 8.63222480006516,
+      "milliseconds_per_update": 156.94954181936654,
+      "projected_2000_seconds": 313.8990836387331,
+      "loop_excluding_checkpoint_ms": 156.3509072727439
+    },
+    {
+      "task": "A2-S42",
+      "mode": "old",
+      "steps": 55,
+      "checkpoint_seconds": 0.031711500021629035,
+      "checkpoint_calls": 2,
+      "diagnostic_seconds": 7.22451449977234,
+      "diagnostic_calls": 55,
+      "wall_seconds": 8.720159400021657,
+      "loop_seconds": 8.66279840003699,
+      "milliseconds_per_update": 157.50542545521802,
+      "projected_2000_seconds": 315.01085091043603,
+      "loop_excluding_checkpoint_ms": 156.92885272755203
+    },
+    {
+      "task": "A2-S42",
+      "mode": "sparse",
+      "steps": 55,
+      "checkpoint_seconds": 0.030060899909585714,
+      "checkpoint_calls": 2,
+      "diagnostic_seconds": 0.37665700004436076,
+      "diagnostic_calls": 3,
+      "wall_seconds": 1.8347008000127971,
+      "loop_seconds": 1.7792336998973042,
+      "milliseconds_per_update": 32.34970363449644,
+      "projected_2000_seconds": 64.69940726899289,
+      "loop_excluding_checkpoint_ms": 31.80314181795852
+    },
+    {
+      "task": "A2-S42",
+      "mode": "none",
+      "steps": 55,
+      "checkpoint_seconds": 0.026483300025574863,
+      "checkpoint_calls": 2,
+      "diagnostic_seconds": 0.0,
+      "diagnostic_calls": 0,
+      "wall_seconds": 1.576775599969551,
+      "loop_seconds": 1.5126275999937207,
+      "milliseconds_per_update": 27.50231999988583,
+      "projected_2000_seconds": 55.00463999977166,
+      "loop_excluding_checkpoint_ms": 27.020805453966286
+    },
+    {
+      "task": "A2-S3407",
+      "mode": "none",
+      "steps": 55,
+      "checkpoint_seconds": 0.02485970000270754,
+      "checkpoint_calls": 2,
+      "diagnostic_seconds": 0.0,
+      "diagnostic_calls": 0,
+      "wall_seconds": 1.4872764999745414,
+      "loop_seconds": 1.4324524000985548,
+      "milliseconds_per_update": 26.044589092700996,
+      "projected_2000_seconds": 52.08917818540199,
+      "loop_excluding_checkpoint_ms": 25.592594547197223
+    },
+    {
+      "task": "A2-S3407",
+      "mode": "sparse",
+      "steps": 55,
+      "checkpoint_seconds": 0.025167299900203943,
+      "checkpoint_calls": 2,
+      "diagnostic_seconds": 0.37446630001068115,
+      "diagnostic_calls": 3,
+      "wall_seconds": 1.8778522000648081,
+      "loop_seconds": 1.8232866999460384,
+      "milliseconds_per_update": 33.15066727174615,
+      "projected_2000_seconds": 66.3013345434923,
+      "loop_excluding_checkpoint_ms": 32.693080000833355
+    },
+    {
+      "task": "A2-S3407",
+      "mode": "old",
+      "steps": 55,
+      "checkpoint_seconds": 0.030053299968130887,
+      "checkpoint_calls": 2,
+      "diagnostic_seconds": 7.35081389977131,
+      "diagnostic_calls": 55,
+      "wall_seconds": 8.883055200101808,
+      "loop_seconds": 8.820176900015213,
+      "milliseconds_per_update": 160.36685272754931,
+      "projected_2000_seconds": 320.73370545509863,
+      "loop_excluding_checkpoint_ms": 159.82042909176513
+    },
+    {
+      "task": "A3-S42",
+      "mode": "old",
+      "steps": 55,
+      "checkpoint_seconds": 0.02701679989695549,
+      "checkpoint_calls": 2,
+      "diagnostic_seconds": 6.91075069992803,
+      "diagnostic_calls": 55,
+      "wall_seconds": 8.32487189990934,
+      "loop_seconds": 8.257366700097919,
+      "milliseconds_per_update": 150.13394000178033,
+      "projected_2000_seconds": 300.26788000356066,
+      "loop_excluding_checkpoint_ms": 149.64272545819932
+    },
+    {
+      "task": "A3-S42",
+      "mode": "sparse",
+      "steps": 55,
+      "checkpoint_seconds": 0.02446310012601316,
+      "checkpoint_calls": 2,
+      "diagnostic_seconds": 0.40929779992438853,
+      "diagnostic_calls": 3,
+      "wall_seconds": 1.7941693000029773,
+      "loop_seconds": 1.74290369998198,
+      "milliseconds_per_update": 31.689158181490544,
+      "projected_2000_seconds": 63.37831636298109,
+      "loop_excluding_checkpoint_ms": 31.24437454283576
+    },
+    {
+      "task": "A3-S42",
+      "mode": "none",
+      "steps": 55,
+      "checkpoint_seconds": 0.025920200045220554,
+      "checkpoint_calls": 2,
+      "diagnostic_seconds": 0.0,
+      "diagnostic_calls": 0,
+      "wall_seconds": 1.4796784999780357,
+      "loop_seconds": 1.430520199937746,
+      "milliseconds_per_update": 26.00945818068629,
+      "projected_2000_seconds": 52.01891636137258,
+      "loop_excluding_checkpoint_ms": 25.538181816227734
+    },
+    {
+      "task": "A3-S3407",
+      "mode": "none",
+      "steps": 55,
+      "checkpoint_seconds": 0.021421800018288195,
+      "checkpoint_calls": 2,
+      "diagnostic_seconds": 0.0,
+      "diagnostic_calls": 0,
+      "wall_seconds": 1.4787409999407828,
+      "loop_seconds": 1.426700699958019,
+      "milliseconds_per_update": 25.940012726509437,
+      "projected_2000_seconds": 51.880025453018874,
+      "loop_excluding_checkpoint_ms": 25.55052545344965
+    },
+    {
+      "task": "A3-S3407",
+      "mode": "sparse",
+      "steps": 55,
+      "checkpoint_seconds": 0.027073799981735647,
+      "checkpoint_calls": 2,
+      "diagnostic_seconds": 0.3960244000190869,
+      "diagnostic_calls": 3,
+      "wall_seconds": 1.9242826000554487,
+      "loop_seconds": 1.8734117000130937,
+      "milliseconds_per_update": 34.062030909328975,
+      "projected_2000_seconds": 68.12406181865795,
+      "loop_excluding_checkpoint_ms": 33.56978000057015
+    },
+    {
+      "task": "A3-S3407",
+      "mode": "old",
+      "steps": 55,
+      "checkpoint_seconds": 0.029455099953338504,
+      "checkpoint_calls": 2,
+      "diagnostic_seconds": 6.898487099679187,
+      "diagnostic_calls": 55,
+      "wall_seconds": 8.34502829995472,
+      "loop_seconds": 8.293835300020874,
+      "milliseconds_per_update": 150.79700545492497,
+      "projected_2000_seconds": 301.59401090984994,
+      "loop_excluding_checkpoint_ms": 150.2614581830461
+    }
+  ],
+  "evaluation": {
+    "scope": "full 68-day Ordinary Val, 3-day Cold-Val, Train Cold, fixed severity groups",
+    "synthetic_data": true,
+    "total_evaluation_export_and_zip_seconds": 19.572648499975912,
+    "zip_write_and_verify_seconds": 1.9639429999515414,
+    "inference_metrics_csv_seconds": 17.60870550002437
+  }
+}

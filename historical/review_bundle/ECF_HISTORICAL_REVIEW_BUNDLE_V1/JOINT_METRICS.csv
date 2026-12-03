@@ -1,0 +1,97 @@
+experiment,method,seed,domain,joint_nMAE,n_target_values,seed_aggregation
+A3,A0,42,Cold-Val,0.0897302967866424,864,individual
+A3,A0,42,Ordinary Val,0.08972497503140538,19584,individual
+A3,A0,3407,Cold-Val,0.09098547472207863,864,individual
+A3,A0,3407,Ordinary Val,0.0854664237894243,19584,individual
+A3,A3,42,Cold-Val,0.0826272471887753,864,individual
+A3,A3,42,Ordinary Val,0.08600113677719189,19584,individual
+A3,A3,3407,Cold-Val,0.0778159890826083,864,individual
+A3,A3,3407,Ordinary Val,0.08321627287104193,19584,individual
+AUG,F0,42,Cold-Val,0.10186917669039817,864,individual
+AUG,F0,42,Ordinary Val,0.08759118197905003,19584,individual
+AUG,F0,3407,Cold-Val,0.10543575936274126,864,individual
+AUG,F0,3407,Ordinary Val,0.0865613082946537,19584,individual
+AUG,F1,42,Cold-Val,0.10122099798831856,864,individual
+AUG,F1,42,Ordinary Val,0.08434889124692346,19584,individual
+AUG,F1,3407,Cold-Val,0.10983788302212587,864,individual
+AUG,F1,3407,Ordinary Val,0.08617804487245,19584,individual
+AUG,F2,42,Cold-Val,0.1058891392588069,864,individual
+AUG,F2,42,Ordinary Val,0.08340226727942608,19584,individual
+AUG,F2,3407,Cold-Val,0.10457101644491379,864,individual
+AUG,F2,3407,Ordinary Val,0.08648386191845235,19584,individual
+AUG,W0,42,Cold-Val,0.10081402249137272,864,individual
+AUG,W0,42,Ordinary Val,0.08649421134716277,19584,individual
+AUG,W0,3407,Cold-Val,0.11300078100237361,864,individual
+AUG,W0,3407,Ordinary Val,0.09026049822813172,19584,individual
+AUG,W1,42,Cold-Val,0.11896328090445363,864,individual
+AUG,W1,42,Ordinary Val,0.09130406572124478,19584,individual
+AUG,W1,3407,Cold-Val,0.11766702029756942,864,individual
+AUG,W1,3407,Ordinary Val,0.0925566416032232,19584,individual
+AUG,W2,42,Cold-Val,0.10812716561931661,864,individual
+AUG,W2,42,Ordinary Val,0.088000588530593,19584,individual
+AUG,W2,3407,Cold-Val,0.1268425278595218,864,individual
+AUG,W2,3407,Ordinary Val,0.09125673752334888,19584,individual
+H2_H3,H1,42,Cold-Val,0.08148930592338462,864,individual
+H2_H3,H1,42,Ordinary Val,0.08835781289587286,19584,individual
+H2_H3,H1,3407,Cold-Val,0.07535699370418196,864,individual
+H2_H3,H1,3407,Ordinary Val,0.08374354375213842,19584,individual
+H2_H3,H2,42,Cold-Val,0.07965878423389257,864,individual
+H2_H3,H2,42,Ordinary Val,0.08687243403700078,19584,individual
+H2_H3,H2,3407,Cold-Val,0.07503901418206659,864,individual
+H2_H3,H2,3407,Ordinary Val,0.0835354800766573,19584,individual
+H2_H3,H3-Dynamic,42,Cold-Val,0.08020132294182684,864,individual
+H2_H3,H3-Dynamic,42,Ordinary Val,0.0879107899047266,19584,individual
+H2_H3,H3-Dynamic,3407,Cold-Val,0.07483594415268809,864,individual
+H2_H3,H3-Dynamic,3407,Ordinary Val,0.08420877806262683,19584,individual
+H2_H3,H3-Static,42,Cold-Val,0.08187674921407544,864,individual
+H2_H3,H3-Static,42,Ordinary Val,0.08830454396601985,19584,individual
+H2_H3,H3-Static,3407,Cold-Val,0.07497460437085737,864,individual
+H2_H3,H3-Static,3407,Ordinary Val,0.0839845750700816,19584,individual
+H2_H3,H4,42,Cold-Val,0.08155433759792953,864,individual
+H2_H3,H4,42,Ordinary Val,0.08784294116848725,19584,individual
+H2_H3,H4,3407,Cold-Val,0.07646115526689076,864,individual
+H2_H3,H4,3407,Ordinary Val,0.08387987329565853,19584,individual
+H2_H3,O4,42,Cold-Val,0.08221285030639201,864,individual
+H2_H3,O4,42,Ordinary Val,0.08803671717515338,19584,individual
+H2_H3,O4,3407,Cold-Val,0.07611201506917108,864,individual
+H2_H3,O4,3407,Ordinary Val,0.08304530331601463,19584,individual
+O4,A3,42,Cold-Val,0.0826272471887753,864,individual
+O4,A3,42,Ordinary Val,0.0860011367771919,19584,individual
+O4,A3,3407,Cold-Val,0.0778159890826083,864,individual
+O4,A3,3407,Ordinary Val,0.08321627287104193,19584,individual
+O4,O4,42,Cold-Val,0.08221285030639201,864,individual
+O4,O4,42,Ordinary Val,0.08803671717515338,19584,individual
+O4,O4,3407,Cold-Val,0.07611201506917108,864,individual
+O4,O4,3407,Ordinary Val,0.08304530331601463,19584,individual
+A3,A0,mean_42_3407,Cold-Val,0.09035788575436052,864,arithmetic_mean_of_metrics
+A3,A0,mean_42_3407,Ordinary Val,0.08759569941041484,19584,arithmetic_mean_of_metrics
+A3,A3,mean_42_3407,Cold-Val,0.0802216181356918,864,arithmetic_mean_of_metrics
+A3,A3,mean_42_3407,Ordinary Val,0.0846087048241169,19584,arithmetic_mean_of_metrics
+AUG,F0,mean_42_3407,Cold-Val,0.10365246802656972,864,arithmetic_mean_of_metrics
+AUG,F0,mean_42_3407,Ordinary Val,0.08707624513685186,19584,arithmetic_mean_of_metrics
+AUG,F1,mean_42_3407,Cold-Val,0.10552944050522221,864,arithmetic_mean_of_metrics
+AUG,F1,mean_42_3407,Ordinary Val,0.08526346805968674,19584,arithmetic_mean_of_metrics
+AUG,F2,mean_42_3407,Cold-Val,0.10523007785186034,864,arithmetic_mean_of_metrics
+AUG,F2,mean_42_3407,Ordinary Val,0.08494306459893922,19584,arithmetic_mean_of_metrics
+AUG,W0,mean_42_3407,Cold-Val,0.10690740174687316,864,arithmetic_mean_of_metrics
+AUG,W0,mean_42_3407,Ordinary Val,0.08837735478764724,19584,arithmetic_mean_of_metrics
+AUG,W1,mean_42_3407,Cold-Val,0.11831515060101153,864,arithmetic_mean_of_metrics
+AUG,W1,mean_42_3407,Ordinary Val,0.09193035366223398,19584,arithmetic_mean_of_metrics
+AUG,W2,mean_42_3407,Cold-Val,0.1174848467394192,864,arithmetic_mean_of_metrics
+AUG,W2,mean_42_3407,Ordinary Val,0.08962866302697095,19584,arithmetic_mean_of_metrics
+H2_H3,H1,mean_42_3407,Cold-Val,0.07842314981378329,864,arithmetic_mean_of_metrics
+H2_H3,H1,mean_42_3407,Ordinary Val,0.08605067832400565,19584,arithmetic_mean_of_metrics
+H2_H3,H2,mean_42_3407,Cold-Val,0.07734889920797958,864,arithmetic_mean_of_metrics
+H2_H3,H2,mean_42_3407,Ordinary Val,0.08520395705682904,19584,arithmetic_mean_of_metrics
+H2_H3,H3-Dynamic,mean_42_3407,Cold-Val,0.07751863354725747,864,arithmetic_mean_of_metrics
+H2_H3,H3-Dynamic,mean_42_3407,Ordinary Val,0.08605978398367672,19584,arithmetic_mean_of_metrics
+H2_H3,H3-Static,mean_42_3407,Cold-Val,0.0784256767924664,864,arithmetic_mean_of_metrics
+H2_H3,H3-Static,mean_42_3407,Ordinary Val,0.08614455951805072,19584,arithmetic_mean_of_metrics
+H2_H3,H4,mean_42_3407,Cold-Val,0.07900774643241015,864,arithmetic_mean_of_metrics
+H2_H3,H4,mean_42_3407,Ordinary Val,0.08586140723207289,19584,arithmetic_mean_of_metrics
+H2_H3,O4,mean_42_3407,Cold-Val,0.07916243268778154,864,arithmetic_mean_of_metrics
+H2_H3,O4,mean_42_3407,Ordinary Val,0.085541010245584,19584,arithmetic_mean_of_metrics
+O4,A3,mean_42_3407,Cold-Val,0.0802216181356918,864,arithmetic_mean_of_metrics
+O4,A3,mean_42_3407,Ordinary Val,0.08460870482411692,19584,arithmetic_mean_of_metrics
+O4,O4,mean_42_3407,Cold-Val,0.07916243268778154,864,arithmetic_mean_of_metrics
+O4,O4,mean_42_3407,Ordinary Val,0.085541010245584,19584,arithmetic_mean_of_metrics

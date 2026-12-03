@@ -1,0 +1,197 @@
+{
+  "config": {
+    "steps": 2000,
+    "batch": 40,
+    "width": 16,
+    "lr": 0.001,
+    "threads": 2,
+    "checkpoint_every": 50,
+    "gradient_diagnostic_every": 50
+  },
+  "experiments": [
+    "A1",
+    "A2",
+    "A3"
+  ],
+  "seeds": [
+    42,
+    3407
+  ],
+  "assets": {
+    "data": {
+      "CHIFENG_TRAIN_ORDINARY_VAL_NATIVE.npz": "558b790a2bcd55ccc7151719022048b9a2f9c1f88ed1f4483d55f29b76b674fe",
+      "REAL_PV_PHYS_DEVELOPMENT.npz": "7dce433e2634cfb5a9c3a27fd71970f78f4c17cda83bd7cc720005dd44d3668c",
+      "diffusion_scaler_seed3407.json": "b90b5ef4bed3e46526a06cd08861eb4a8eba501e49fdca62c567c87ff9bb4759",
+      "train_cold.npz": "0735d9692bbc65b0799fcd432ed64eb75f27600875933708049f994245e960ad",
+      "RUN_IDENTITY.json": "0386c590a543f35020b025b7d4f76cfdf2e074731dc72ae5a23997eecc6d2e74",
+      "train_cold_COMPLETE.json": "7901cc532dd9520c488cc8f967813c31f40b5d9a6fc50203507250d74db6ca08"
+    },
+    "history_reviews": {
+      "CHIFENG_H96_V2_CHATGPT_RESEARCH_REVIEW.zip": "93bcf66fbe9b0f579593fe16848f669b478e70381743ee25e2bd16cec33d5be9",
+      "CHIFENG_H96_WEATHER_HISTORY_V2_CHATGPT_REVIEW.zip": "42af5dad4e680c6b875e84685f379bd2e64351e9cdc9a2d6535b216f630f4236",
+      "CHIFENG_H96_DUAL_ROUTE_ROOT_CAUSE.zip": "6f646002d7dd4f0683c04548d65cc9383c2736744641b71b9688993c2602f0d1"
+    },
+    "pilot_plan": "3cfbd5d0b48ebda90e23a8f53cb2c557011c0558cfdfa776b1d5c46bf9211dc8",
+    "weather_history_plan": "4b119d8b3a0d4492ad9bba64cb1e3a28b13f83b540aeece5a9c4ecc610ed149a",
+    "CHIFENG_H96_DAYAHEAD_PILOT_FORMAL_V2": {
+      "Cold-Val_POINTWISE.csv": "534933ce954c54038c13d8f1fbf8c973d3690bf753046f8055291645fe2b73e3",
+      "Ordinary Val_POINTWISE.csv": "8efec065121e7194dd4753840df26915473dbae07731e2964ee715b6a2d8896c",
+      "H96-D-S42": {
+        "binding": {
+          "plan": "3cfbd5d0b48ebda90e23a8f53cb2c557011c0558cfdfa776b1d5c46bf9211dc8",
+          "arm": "D",
+          "seed": 42,
+          "steps": 2000,
+          "sampler": "f2c04094d020fd73458e38c1503174f6ab6f2a6a343f75582cfbd0eddf161ed2"
+        },
+        "step": 2000,
+        "checkpoint_sha256": "897f1d82b0127c8ecda3d09246d2f78094e015b7e8c77014bd58b45049d305fb",
+        "initialization": "1e46bf5112fdbc204f17f8c31d25db2abbb497c9854e34d04c57279b03ea2aef",
+        "train_seconds": 57.43899000005331,
+        "real_exposures": 80000,
+        "enhanced_exposures": 0,
+        "effective_cold_draw_exposure": null,
+        "cold_date_exposure": [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        "shared_input_schedule": "f2c04094d020fd73458e38c1503174f6ab6f2a6a343f75582cfbd0eddf161ed2"
+      },
+      "H96-D-S3407": {
+        "binding": {
+          "plan": "3cfbd5d0b48ebda90e23a8f53cb2c557011c0558cfdfa776b1d5c46bf9211dc8",
+          "arm": "D",
+          "seed": 3407,
+          "steps": 2000,
+          "sampler": "7d598a5ba482226b8c216d5011ad7ac529e9856b4c89c21632b417f5f50fe4ed"
+        },
+        "step": 2000,
+        "checkpoint_sha256": "430ec79179785fe75923abe43c09189190dc1a9a5a8bee2cde427cde932f669d",
+        "initialization": "25a99bff8febac07dc03ed1fe298fa7690e4fada01144947cdcdbb011c94c3f5",
+        "train_seconds": 62.13713759998791,
+        "real_exposures": 80000,
+        "enhanced_exposures": 0,
+        "effective_cold_draw_exposure": null,
+        "cold_date_exposure": [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        "shared_input_schedule": "7d598a5ba482226b8c216d5011ad7ac529e9856b4c89c21632b417f5f50fe4ed"
+      }
+    },
+    "CHIFENG_H96_WEATHER_HISTORY_SYNTHETIC_FORMAL_V2": {
+      "Cold-Val_POINTWISE.csv": "02b425a5d8cdbb2d7eb934e1ad9420528d70efceb3607e64dc3017734125e6fd",
+      "Ordinary Val_POINTWISE.csv": "d114efb20a7bbb51c1d84cb7c0e95a0ab19bce4e94c1d602795c162ee9510757"
+    }
+  },
+  "A0": {
+    "plan_sha256": "65d3dccf7469be5b48260ef772a1dcd35505a768a93bfbcedcd4b21d9c3b0f15",
+    "models": {
+      "42": {
+        "receipt": {
+          "binding": {
+            "plan": "65d3dccf7469be5b48260ef772a1dcd35505a768a93bfbcedcd4b21d9c3b0f15",
+            "experiment": "S1-REF",
+            "seed": 42,
+            "steps": 2000,
+            "sampler": "f2c04094d020fd73458e38c1503174f6ab6f2a6a343f75582cfbd0eddf161ed2"
+          },
+          "step": 2000,
+          "checkpoint_sha256": "64d88d326d579abf0b521cda27447eb7a4fcb9ebd0fb23afd19902311f0aa2e2",
+          "initialization": "1e46bf5112fdbc204f17f8c31d25db2abbb497c9854e34d04c57279b03ea2aef",
+          "exposures": 80000,
+          "seconds": 61.8728865000885,
+          "gradients": {
+            "private_gradient_norm_by_target": [
+              {},
+              {},
+              {}
+            ],
+            "shared_gradient_cosine": {
+              "0-1": 0.12850771844387054,
+              "0-2": 0.2706950902938843,
+              "1-2": 0.09761704504489899
+            }
+          },
+          "parameter_count": 5267
+        },
+        "checkpoint_sha256": "64d88d326d579abf0b521cda27447eb7a4fcb9ebd0fb23afd19902311f0aa2e2"
+      },
+      "3407": {
+        "receipt": {
+          "binding": {
+            "plan": "65d3dccf7469be5b48260ef772a1dcd35505a768a93bfbcedcd4b21d9c3b0f15",
+            "experiment": "S1-REF",
+            "seed": 3407,
+            "steps": 2000,
+            "sampler": "7d598a5ba482226b8c216d5011ad7ac529e9856b4c89c21632b417f5f50fe4ed"
+          },
+          "step": 2000,
+          "checkpoint_sha256": "4b07b9d8fdfa9d9132ae261606a39ab2e03906d2452bfb900b2f42538555ed02",
+          "initialization": "25a99bff8febac07dc03ed1fe298fa7690e4fada01144947cdcdbb011c94c3f5",
+          "exposures": 80000,
+          "seconds": 62.36633919994347,
+          "gradients": {
+            "private_gradient_norm_by_target": [
+              {},
+              {},
+              {}
+            ],
+            "shared_gradient_cosine": {
+              "0-1": 0.08655548095703125,
+              "0-2": 0.6773234009742737,
+              "1-2": 0.05902601778507233
+            }
+          },
+          "parameter_count": 5267
+        },
+        "checkpoint_sha256": "4b07b9d8fdfa9d9132ae261606a39ab2e03906d2452bfb900b2f42538555ed02"
+      }
+    },
+    "pointwise": {
+      "Cold-Val_POINTWISE.csv": "9d7572ed440f5ee0aa1f857705983fa83a2e13395a27319f53eecd76aca9c738",
+      "Ordinary Val_POINTWISE.csv": "597b4f5e3056047bdfb6e1ab4d3c49b39afe4a301b128999c0e7f31768c34d6c"
+    }
+  },
+  "sources": {
+    "src/acceptance.py": "6bd7ba1ed9e188d32e60bb10deff7fa8341789ea6979248194c228d05519c7dc",
+    "src/assets.py": "47f09d570fccc0fc61a64a1a68c55c3f32b8f14e9f6835eed32a3da42a8c3bc5",
+    "src/ca.py": "a49f08c2352affab574a0a83f57e38020fb550c4f3481e4a0e910c5963ca2e44",
+    "src/cold_weights.py": "68be3685ea210d982504c74cd418f55068303f9910f8ba118a99a5e23a2dafa1",
+    "src/compatibility_tests.py": "d3660f19bc44214f9d78944cdea2d181608156ddb4a8183c2f065f74469f24f6",
+    "src/equivalence.py": "fe2202bc3d0fed6320987b8629c8cde3c361dcbec146cf84ca7b213467a80c91",
+    "src/frozen_allocation.py": "54f36e513b272093bf35c78a1e80bbaa5da43ca5e65ad922d923be166567f8cb",
+    "src/h96_data.py": "bc12ad3009c4715f37650097c2811ecb3bc495ac74a116ca4e23b461b7923ec7",
+    "src/h96_fit.py": "94877a0f37f5b02b7823164bca4adcc0c43a650e60970c95d7a3d51c6208fe76",
+    "src/h96_review.py": "1244378e3f8857a61a8dce75b627bab82fdc4649433268f76e615d4de0207662",
+    "src/runtime.py": "8e153e11b803bc8778c68517a3cd123222159c9f677722417340a2739da82563",
+    "RESEARCH_PROTOCOL.md": "af8060752d6ad693582a06a5964dfc7ef94ec2f6014ef2f4ebfa7ba62979f39a",
+    "COLD_AWARE_CAUSAL_CONTRACT.csv": "eab624b6920e9d0e1a2156814a7a9ca9fb4809cfad645d4550692a0e5fac587c",
+    "EXPERIMENT_MATRIX.csv": "7adc6ea20d0ca77f290b98abce18d190565a896abd114e4478d572fd413ecfd4",
+    "C_R_TRAIN_SEVERITY.csv": "a2184b913eebf9d8f20f90c984c00e86fdf1e7f7a9ec02eca1cdb1e4b7d7b154",
+    "TRAIN_ONLY_WEIGHT_CALIBRATION.json": "8eecd96dfb3740970839f9f34d285de6a496f7ba3aaccbd757831cd1106bdf4d",
+    "SAMPLING_AND_WEIGHT_AUDIT.csv": "421242e03563b4b14d155a58baf3ef96b3de7b4def9e71684baccb564666a01a"
+  },
+  "output": "CHIFENG_H96_COLD_AWARE_TRAINING_R2_FORMAL",
+  "runtime": {
+    "python": "3.10.18",
+    "torch": "2.2.2+cu121",
+    "numpy": "1.26.4",
+    "pandas": "2.3.3"
+  },
+  "final_test": "SEALED"
+}

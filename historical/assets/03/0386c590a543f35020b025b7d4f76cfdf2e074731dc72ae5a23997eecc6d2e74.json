@@ -1,0 +1,58 @@
+{
+  "status": "WCSL_M0_RESEARCHER_APPROVED",
+  "identity": {
+    "assets": {
+      "dev": "558b790a2bcd55ccc7151719022048b9a2f9c1f88ed1f4483d55f29b76b674fe",
+      "scaler": "b90b5ef4bed3e46526a06cd08861eb4a8eba501e49fdca62c567c87ff9bb4759"
+    },
+    "code": {
+      "wcsl.py": "3241f28b4c3efad140e42549c82592ac95722c9ffdc0f391582d310e8319d0c6",
+      "run.py": "b8b4ccdf70a1d03c66a9078759f2cf7a34313c3abba2634fcbcf02f6fde91f96",
+      "quality.py": "59b690d31f7cca037673f030ab89f759c82adaa8a16cb78574571901b3669c71",
+      "INPUT_PROVENANCE.csv": "bfa678eaed2bda78ca1c07915250229d5f0f1fac569f466252b810630d28183f",
+      "START_WCSL_M0.ps1": "30d685ace1bbad2cfe955b09581ab360c9e750bf3f381479dcbea6946d4008bd",
+      "config.json": "8ab505a66982b40090524c432b1aa34d6872b3df43ff77b110469b19392d5490",
+      "WCSL_M0_REVISED_TASKBOOK.md": "fb04767b263f47d11da673bec41ae8926bc73455cf560da1d4033f6c505475dc"
+    },
+    "runtime": {
+      "python": "3.10.18",
+      "torch": "2.2.2+cu121",
+      "cuda": "12.1",
+      "numpy": "1.26.4"
+    },
+    "scope": {
+      "classifier_enabled": false,
+      "guidance_mode": "none",
+      "guidance_lambda": 0,
+      "arms": [
+        "T1",
+        "W8"
+      ],
+      "seeds": [
+        3407,
+        42
+      ],
+      "fit_count": 4,
+      "cold_draws": 36,
+      "val_draws": 272,
+      "output": "D:\\codex code\\ECF_GITHUB_REPOSITORY\\repository\\runs\\WEATHER_CONDITIONED_SOURCE_LOAD_DIFFUSION_RESUMABLE_20261110\\formal_output",
+      "input_partitions": [
+        "Train",
+        "Ordinary Val"
+      ],
+      "val_nodes": [
+        0,
+        143,
+        285,
+        428,
+        571,
+        714,
+        856,
+        999
+      ],
+      "validation_seed_offset": 70000,
+      "checkpoint_unit": "completed epoch",
+      "generation_days_per_batch": 4
+    }
+  }
+}

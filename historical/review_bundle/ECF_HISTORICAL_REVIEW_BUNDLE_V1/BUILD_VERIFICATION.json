@@ -1,0 +1,21 @@
+{
+  "task": "ECF-HISTORICAL-REVIEW-ASSET-COMPLETE-ARCHIVE-V2-20261203",
+  "original_source_records": 531,
+  "unique_original_payloads": 445,
+  "original_unique_bytes": 603166717,
+  "pointwise_rows": 654336,
+  "target_metric_rows": 192,
+  "daily_metric_rows": 6816,
+  "joint_metric_rows": 96,
+  "partition_files": 16,
+  "generated_trajectories": 36,
+  "generated_rows": 3456,
+  "final_checkpoints": 28,
+  "originals_sha256_verified": true,
+  "fit_calls": 0,
+  "forward_calls": 0,
+  "generation_calls": 0,
+  "final_test_accesses": 0,
+  "pointwise_file": "POINTWISE_PREDICTIONS.csv",
+  "archived_original_bytes": 247568112
+}

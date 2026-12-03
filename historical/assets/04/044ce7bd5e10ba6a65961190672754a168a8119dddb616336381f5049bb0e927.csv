@@ -1,0 +1,7 @@
+﻿source,target,abs_ramp_p95,ramp_n
+Real,wind,75.97355919999985,855
+Real,pv,44.83756919999996,855
+Real,load,43.3951172,855
+Generated,wind,92.62099768670979,3420
+Generated,pv,43.86373237214539,3420
+Generated,load,38.46513108506335,3420

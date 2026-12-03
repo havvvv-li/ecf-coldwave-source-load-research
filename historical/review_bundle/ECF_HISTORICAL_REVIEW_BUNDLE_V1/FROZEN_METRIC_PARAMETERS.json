@@ -1,0 +1,29 @@
+{
+  "targets": [
+    "wind",
+    "pv",
+    "load"
+  ],
+  "train_power_span": [
+    2657.570875,
+    766.711477,
+    1125.597961
+  ],
+  "ramp_threshold_q90": [
+    86.1028564000001,
+    41.49119860000001,
+    40.789562799999985
+  ],
+  "train_days_for_statistics": 263,
+  "forecast_train_target_days": 262,
+  "seed_ids": [
+    42,
+    3407
+  ],
+  "domains": [
+    "Cold-Val",
+    "Ordinary Val"
+  ],
+  "forecast_minutes": 15,
+  "source_asset_id": "S00014"
+}

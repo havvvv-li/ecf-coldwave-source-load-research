@@ -1,0 +1,27 @@
+{
+  "binding": {
+    "plan": "65d3dccf7469be5b48260ef772a1dcd35505a768a93bfbcedcd4b21d9c3b0f15",
+    "experiment": "S1-REF",
+    "seed": 3407,
+    "steps": 2000,
+    "sampler": "7d598a5ba482226b8c216d5011ad7ac529e9856b4c89c21632b417f5f50fe4ed"
+  },
+  "step": 2000,
+  "checkpoint_sha256": "4b07b9d8fdfa9d9132ae261606a39ab2e03906d2452bfb900b2f42538555ed02",
+  "initialization": "25a99bff8febac07dc03ed1fe298fa7690e4fada01144947cdcdbb011c94c3f5",
+  "exposures": 80000,
+  "seconds": 62.36633919994347,
+  "gradients": {
+    "private_gradient_norm_by_target": [
+      {},
+      {},
+      {}
+    ],
+    "shared_gradient_cosine": {
+      "0-1": 0.08655548095703125,
+      "0-2": 0.6773234009742737,
+      "1-2": 0.05902601778507233
+    }
+  },
+  "parameter_count": 5267
+}

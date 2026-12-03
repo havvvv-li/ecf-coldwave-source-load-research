@@ -1,0 +1,5 @@
+id,seeds,new_fits,model,batch,steps,main_sampling,supervision
+A0,42|3407,0,V2-D-5267,40,2000,original natural frozen stream,equal L1 R1 S1-REF reused
+A1,42|3407,2,V2-D-5267,40,2000,first34 natural plus6 balanced Cold,equal L1
+A2,42|3407,2,V2-D-5267,40,2000,all40 original natural,fixed Cold-label weighting
+A3,42|3407,2,V2-D-5267,40,2000,all40 original natural,Train-calibrated continuous weighting

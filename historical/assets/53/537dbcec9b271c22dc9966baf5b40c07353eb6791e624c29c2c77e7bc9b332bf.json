@@ -1,0 +1,47 @@
+{
+  "status": "PASS",
+  "generated_at": "2026-11-19T11:06:35.267947+08:00",
+  "plan_sha256": "b6f6738329a9e358186674bafb75a2a9e38fc2cb6b855420aee92cd1194df6bd",
+  "checks": {
+    "actual_asset_and_reference_replay": {
+      "status": "PASS",
+      "file": "POPT_A3_ASSET_REGISTER.json",
+      "sha256": "54bf71fae7a220e44450bc3ca1cc90250f9f68cf69771878b1cb64b8705f7c16"
+    },
+    "actual_fourteen_initializations": {
+      "status": "PASS",
+      "file": "POPT_REAL_INITIALIZATION_TEST.json",
+      "sha256": "6c70dd42be71ba593393e2bb1e6a45bd4868269daa01e81af1f802f0ae6ed7f5"
+    },
+    "fourteen_52_step_training_and_resume": {
+      "status": "PASS",
+      "file": "audit/POPT_TRAIN_SYNTHETIC_ACCEPTANCE.json",
+      "sha256": "e907c47b6709d915db9c9af0f5f5daf3dfca58778330e80364f330dc3e2e8827"
+    },
+    "full_scheduler_evaluation_archive": {
+      "status": "PASS",
+      "file": "POPT_SYNTHETIC_ACCEPTANCE.json",
+      "sha256": "83d7c80f5b888d190e7db361ce7b47b06fc8432e5fffca8a9824528d9a5922cc"
+    },
+    "actual_Windows_preflight_exceptions_and_locks": {
+      "status": "PASS",
+      "file": "POPT_WINDOWS_ACCEPTANCE.json",
+      "sha256": "cb6beea47601e1b38726d5d384f1756ff39ad5682aa09ec7eb5e1d188d5b16e6"
+    },
+    "actual_production_preflight": {
+      "status": "PASS",
+      "file": "POPT_REAL_PREFLIGHT.json",
+      "sha256": "f465b16b65ccdd705fc089a22a5dae82a3f7b8728865984baf1bcaa3ec61fb26"
+    },
+    "separate_Popt_S_namespace": {
+      "status": "PASS",
+      "file": "POPT_S_NAMESPACE_ISOLATION.json",
+      "sha256": "8c8831442b669807106dd3c6a4cd98c1f91ed62d7e55958762fa3d82a9a1714c"
+    }
+  },
+  "scope": "Production preparation only. Synthetic 52-step updates are not real formal fits.",
+  "cost_report": "POPT_COST_AND_GO_NO_GO.md",
+  "formal_training": "NOT STARTED",
+  "approval": "PENDING",
+  "final_test": "SEALED"
+}

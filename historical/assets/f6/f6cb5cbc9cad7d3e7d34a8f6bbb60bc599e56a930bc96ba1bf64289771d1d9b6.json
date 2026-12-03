@@ -1,0 +1,21 @@
+{
+  "ramp_threshold": [
+    86.1028564000001,
+    41.49119860000001,
+    40.789562799999985
+  ],
+  "random_projection_seed": 3407,
+  "projections": 256,
+  "targets": [
+    "wind",
+    "pv",
+    "load"
+  ],
+  "seed_ids": [
+    42,
+    3407
+  ],
+  "min_date": "2022-11-28",
+  "max_date": "2022-11-30",
+  "power_unit": "native source power unit"
+}

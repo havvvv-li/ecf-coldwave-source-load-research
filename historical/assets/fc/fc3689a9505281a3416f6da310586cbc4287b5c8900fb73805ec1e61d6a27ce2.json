@@ -1,0 +1,10 @@
+{
+  "source_files_reverified": 43,
+  "figures_verified": 18,
+  "p1_points": 3456,
+  "p2_points": 5184,
+  "generated_trajectories": 36,
+  "final_test_accessed": false,
+  "training_or_generation_started": false,
+  "status": "PASS"
+}

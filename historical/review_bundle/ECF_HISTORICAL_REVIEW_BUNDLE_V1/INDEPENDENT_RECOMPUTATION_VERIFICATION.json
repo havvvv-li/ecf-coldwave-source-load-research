@@ -1,0 +1,35 @@
+{
+  "status": "PASS",
+  "pointwise_rows": 654336,
+  "target_rows": 192,
+  "daily_rows": 6816,
+  "joint_rows": 64,
+  "generation_diagnostics": {
+    "wind_jump_above_train_max": 24,
+    "pv_night_nonzero": 1776,
+    "pv_outside_night_negative": 103,
+    "load_mean_generated": 557.6208568870728,
+    "load_mean_real": 585.8844621099537,
+    "load_sd_generated": 165.37707150475774,
+    "load_sd_real": 188.52550315649566,
+    "load_ramp_p95_generated": 38.46513108506335,
+    "load_ramp_p95_real": 43.3951172
+  },
+  "augmentation_contrasts": [
+    {
+      "seed": 42,
+      "comparison": "F2 vs F1 Cold-Val joint_nMAE",
+      "change_percent": 4.611830907878489
+    },
+    {
+      "seed": 3407,
+      "comparison": "F2 vs F1 Cold-Val joint_nMAE",
+      "change_percent": -4.795127539148869
+    }
+  ],
+  "assets_verified": true,
+  "fit_calls": 0,
+  "forward_calls": 0,
+  "generation_calls": 0,
+  "final_test_accesses": 0
+}

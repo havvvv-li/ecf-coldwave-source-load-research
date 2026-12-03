@@ -1,0 +1,17 @@
+standardized_path,source_asset_id,rows
+pointwise/A3_Cold-Val_S42.csv,S00016,1728
+pointwise/A3_Cold-Val_S3407.csv,S00016,1728
+pointwise/A3_Ordinary_Val_S42.csv,S00017,39168
+pointwise/A3_Ordinary_Val_S3407.csv,S00017,39168
+pointwise/O4_Cold-Val_S42.csv,S00031,1728
+pointwise/O4_Cold-Val_S3407.csv,S00031,1728
+pointwise/O4_Ordinary_Val_S42.csv,S00032,39168
+pointwise/O4_Ordinary_Val_S3407.csv,S00032,39168
+pointwise/H2_H3_Cold-Val_S42.csv,S00059,5184
+pointwise/H2_H3_Cold-Val_S3407.csv,S00059,5184
+pointwise/H2_H3_Ordinary_Val_S42.csv,S00060,117504
+pointwise/H2_H3_Ordinary_Val_S3407.csv,S00060,117504
+pointwise/AUG_Cold-Val_S42.csv,S00124,5184
+pointwise/AUG_Cold-Val_S3407.csv,S00124,5184
+pointwise/AUG_Ordinary_Val_S42.csv,S00125,117504
+pointwise/AUG_Ordinary_Val_S3407.csv,S00125,117504

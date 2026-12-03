@@ -1,0 +1,3031 @@
+domain,method,seed,target,date,shared_gate,private_gate
+Cold-Val,H1,42,load,2022-11-28,0.0,0.0
+Cold-Val,H1,42,load,2022-11-29,0.0,0.0
+Cold-Val,H1,42,load,2022-11-30,0.0,0.0
+Cold-Val,H1,42,pv,2022-11-28,0.0,0.0
+Cold-Val,H1,42,pv,2022-11-29,0.0,0.0
+Cold-Val,H1,42,pv,2022-11-30,0.0,0.0
+Cold-Val,H1,42,wind,2022-11-28,0.0,0.0
+Cold-Val,H1,42,wind,2022-11-29,0.0,0.0
+Cold-Val,H1,42,wind,2022-11-30,0.0,0.0
+Cold-Val,H1,3407,load,2022-11-28,0.0,0.0
+Cold-Val,H1,3407,load,2022-11-29,0.0,0.0
+Cold-Val,H1,3407,load,2022-11-30,0.0,0.0
+Cold-Val,H1,3407,pv,2022-11-28,0.0,0.0
+Cold-Val,H1,3407,pv,2022-11-29,0.0,0.0
+Cold-Val,H1,3407,pv,2022-11-30,0.0,0.0
+Cold-Val,H1,3407,wind,2022-11-28,0.0,0.0
+Cold-Val,H1,3407,wind,2022-11-29,0.0,0.0
+Cold-Val,H1,3407,wind,2022-11-30,0.0,0.0
+Cold-Val,H2,42,load,2022-11-28,0.0,0.0
+Cold-Val,H2,42,load,2022-11-29,0.0,0.0
+Cold-Val,H2,42,load,2022-11-30,0.0,0.0
+Cold-Val,H2,42,pv,2022-11-28,0.0,0.0
+Cold-Val,H2,42,pv,2022-11-29,0.0,0.0
+Cold-Val,H2,42,pv,2022-11-30,0.0,0.0
+Cold-Val,H2,42,wind,2022-11-28,0.0,0.0
+Cold-Val,H2,42,wind,2022-11-29,0.0,0.0
+Cold-Val,H2,42,wind,2022-11-30,0.0,0.0
+Cold-Val,H2,3407,load,2022-11-28,0.0,0.0
+Cold-Val,H2,3407,load,2022-11-29,0.0,0.0
+Cold-Val,H2,3407,load,2022-11-30,0.0,0.0
+Cold-Val,H2,3407,pv,2022-11-28,0.0,0.0
+Cold-Val,H2,3407,pv,2022-11-29,0.0,0.0
+Cold-Val,H2,3407,pv,2022-11-30,0.0,0.0
+Cold-Val,H2,3407,wind,2022-11-28,0.0,0.0
+Cold-Val,H2,3407,wind,2022-11-29,0.0,0.0
+Cold-Val,H2,3407,wind,2022-11-30,0.0,0.0
+Cold-Val,H3-Dynamic,42,load,2022-11-28,0.017280166450802308,0.07251254949536838
+Cold-Val,H3-Dynamic,42,load,2022-11-29,0.023474160131108392,0.07762052473314467
+Cold-Val,H3-Dynamic,42,load,2022-11-30,0.0019988260994719324,0.005229344345038752
+Cold-Val,H3-Dynamic,42,pv,2022-11-28,0.005522814028161113,0.0009215095844456797
+Cold-Val,H3-Dynamic,42,pv,2022-11-29,0.0022895945799381806,0.0023780822228868254
+Cold-Val,H3-Dynamic,42,pv,2022-11-30,0.0007390859691350313,0.0013805835764646498
+Cold-Val,H3-Dynamic,42,wind,2022-11-28,0.013697328566633424,0.05306039217533037
+Cold-Val,H3-Dynamic,42,wind,2022-11-29,0.0055189919591182406,0.04628404387032072
+Cold-Val,H3-Dynamic,42,wind,2022-11-30,0.0021534350660026187,0.028343106613153864
+Cold-Val,H3-Dynamic,3407,load,2022-11-28,8.444552944569861e-05,0.026152563219353275
+Cold-Val,H3-Dynamic,3407,load,2022-11-29,0.00017289193305459132,0.05225042766865269
+Cold-Val,H3-Dynamic,3407,load,2022-11-30,9.924262034027521e-05,0.0271999406603629
+Cold-Val,H3-Dynamic,3407,pv,2022-11-28,0.01636630638778629,0.000655908743568035
+Cold-Val,H3-Dynamic,3407,pv,2022-11-29,0.021187707481587485,0.001967507549520839
+Cold-Val,H3-Dynamic,3407,pv,2022-11-30,0.0013169129500431448,0.0004196738865037084
+Cold-Val,H3-Dynamic,3407,wind,2022-11-28,0.006019511246509042,0.0047326334273366044
+Cold-Val,H3-Dynamic,3407,wind,2022-11-29,0.00477313466725686,0.0022224782039216226
+Cold-Val,H3-Dynamic,3407,wind,2022-11-30,0.0012418498029249793,0.0007400295869859441
+Cold-Val,H3-Static,42,load,2022-11-28,0.0,0.0
+Cold-Val,H3-Static,42,load,2022-11-29,0.0,0.0
+Cold-Val,H3-Static,42,load,2022-11-30,0.0,0.0
+Cold-Val,H3-Static,42,pv,2022-11-28,0.0,0.0
+Cold-Val,H3-Static,42,pv,2022-11-29,0.0,0.0
+Cold-Val,H3-Static,42,pv,2022-11-30,0.0,0.0
+Cold-Val,H3-Static,42,wind,2022-11-28,0.0,0.0
+Cold-Val,H3-Static,42,wind,2022-11-29,0.0,0.0
+Cold-Val,H3-Static,42,wind,2022-11-30,0.0,0.0
+Cold-Val,H3-Static,3407,load,2022-11-28,0.0,0.0
+Cold-Val,H3-Static,3407,load,2022-11-29,0.0,0.0
+Cold-Val,H3-Static,3407,load,2022-11-30,0.0,0.0
+Cold-Val,H3-Static,3407,pv,2022-11-28,0.0,0.0
+Cold-Val,H3-Static,3407,pv,2022-11-29,0.0,0.0
+Cold-Val,H3-Static,3407,pv,2022-11-30,0.0,0.0
+Cold-Val,H3-Static,3407,wind,2022-11-28,0.0,0.0
+Cold-Val,H3-Static,3407,wind,2022-11-29,0.0,0.0
+Cold-Val,H3-Static,3407,wind,2022-11-30,0.0,0.0
+Cold-Val,H4,42,load,2022-11-28,0.0,0.0
+Cold-Val,H4,42,load,2022-11-29,0.0,0.0
+Cold-Val,H4,42,load,2022-11-30,0.0,0.0
+Cold-Val,H4,42,pv,2022-11-28,0.0,0.0
+Cold-Val,H4,42,pv,2022-11-29,0.0,0.0
+Cold-Val,H4,42,pv,2022-11-30,0.0,0.0
+Cold-Val,H4,42,wind,2022-11-28,0.0,0.0
+Cold-Val,H4,42,wind,2022-11-29,0.0,0.0
+Cold-Val,H4,42,wind,2022-11-30,0.0,0.0
+Cold-Val,H4,3407,load,2022-11-28,0.0,0.0
+Cold-Val,H4,3407,load,2022-11-29,0.0,0.0
+Cold-Val,H4,3407,load,2022-11-30,0.0,0.0
+Cold-Val,H4,3407,pv,2022-11-28,0.0,0.0
+Cold-Val,H4,3407,pv,2022-11-29,0.0,0.0
+Cold-Val,H4,3407,pv,2022-11-30,0.0,0.0
+Cold-Val,H4,3407,wind,2022-11-28,0.0,0.0
+Cold-Val,H4,3407,wind,2022-11-29,0.0,0.0
+Cold-Val,H4,3407,wind,2022-11-30,0.0,0.0
+Ordinary Val,H1,42,load,2022-09-21,0.0,0.0
+Ordinary Val,H1,42,load,2022-09-22,0.0,0.0
+Ordinary Val,H1,42,load,2022-09-23,0.0,0.0
+Ordinary Val,H1,42,load,2022-09-24,0.0,0.0
+Ordinary Val,H1,42,load,2022-09-25,0.0,0.0
+Ordinary Val,H1,42,load,2022-09-26,0.0,0.0
+Ordinary Val,H1,42,load,2022-09-27,0.0,0.0
+Ordinary Val,H1,42,load,2022-09-28,0.0,0.0
+Ordinary Val,H1,42,load,2022-09-29,0.0,0.0
+Ordinary Val,H1,42,load,2022-09-30,0.0,0.0
+Ordinary Val,H1,42,load,2022-10-01,0.0,0.0
+Ordinary Val,H1,42,load,2022-10-02,0.0,0.0
+Ordinary Val,H1,42,load,2022-10-03,0.0,0.0
+Ordinary Val,H1,42,load,2022-10-04,0.0,0.0
+Ordinary Val,H1,42,load,2022-10-05,0.0,0.0
+Ordinary Val,H1,42,load,2022-10-06,0.0,0.0
+Ordinary Val,H1,42,load,2022-10-07,0.0,0.0
+Ordinary Val,H1,42,load,2022-10-08,0.0,0.0
+Ordinary Val,H1,42,load,2022-10-09,0.0,0.0
+Ordinary Val,H1,42,load,2022-10-10,0.0,0.0
+Ordinary Val,H1,42,load,2022-10-11,0.0,0.0
+Ordinary Val,H1,42,load,2022-10-12,0.0,0.0
+Ordinary Val,H1,42,load,2022-10-13,0.0,0.0
+Ordinary Val,H1,42,load,2022-10-14,0.0,0.0
+Ordinary Val,H1,42,load,2022-10-15,0.0,0.0
+Ordinary Val,H1,42,load,2022-10-16,0.0,0.0
+Ordinary Val,H1,42,load,2022-10-17,0.0,0.0
+Ordinary Val,H1,42,load,2022-10-18,0.0,0.0
+Ordinary Val,H1,42,load,2022-10-19,0.0,0.0
+Ordinary Val,H1,42,load,2022-10-20,0.0,0.0
+Ordinary Val,H1,42,load,2022-10-21,0.0,0.0
+Ordinary Val,H1,42,load,2022-10-22,0.0,0.0
+Ordinary Val,H1,42,load,2022-10-23,0.0,0.0
+Ordinary Val,H1,42,load,2022-10-24,0.0,0.0
+Ordinary Val,H1,42,load,2022-10-25,0.0,0.0
+Ordinary Val,H1,42,load,2022-10-26,0.0,0.0
+Ordinary Val,H1,42,load,2022-10-27,0.0,0.0
+Ordinary Val,H1,42,load,2022-10-28,0.0,0.0
+Ordinary Val,H1,42,load,2022-10-29,0.0,0.0
+Ordinary Val,H1,42,load,2022-10-30,0.0,0.0
+Ordinary Val,H1,42,load,2022-10-31,0.0,0.0
+Ordinary Val,H1,42,load,2022-11-01,0.0,0.0
+Ordinary Val,H1,42,load,2022-11-02,0.0,0.0
+Ordinary Val,H1,42,load,2022-11-03,0.0,0.0
+Ordinary Val,H1,42,load,2022-11-04,0.0,0.0
+Ordinary Val,H1,42,load,2022-11-05,0.0,0.0
+Ordinary Val,H1,42,load,2022-11-06,0.0,0.0
+Ordinary Val,H1,42,load,2022-11-07,0.0,0.0
+Ordinary Val,H1,42,load,2022-11-08,0.0,0.0
+Ordinary Val,H1,42,load,2022-11-09,0.0,0.0
+Ordinary Val,H1,42,load,2022-11-10,0.0,0.0
+Ordinary Val,H1,42,load,2022-11-11,0.0,0.0
+Ordinary Val,H1,42,load,2022-11-12,0.0,0.0
+Ordinary Val,H1,42,load,2022-11-13,0.0,0.0
+Ordinary Val,H1,42,load,2022-11-14,0.0,0.0
+Ordinary Val,H1,42,load,2022-11-15,0.0,0.0
+Ordinary Val,H1,42,load,2022-11-16,0.0,0.0
+Ordinary Val,H1,42,load,2022-11-17,0.0,0.0
+Ordinary Val,H1,42,load,2022-11-18,0.0,0.0
+Ordinary Val,H1,42,load,2022-11-19,0.0,0.0
+Ordinary Val,H1,42,load,2022-11-20,0.0,0.0
+Ordinary Val,H1,42,load,2022-11-21,0.0,0.0
+Ordinary Val,H1,42,load,2022-11-22,0.0,0.0
+Ordinary Val,H1,42,load,2022-11-23,0.0,0.0
+Ordinary Val,H1,42,load,2022-11-24,0.0,0.0
+Ordinary Val,H1,42,load,2022-11-25,0.0,0.0
+Ordinary Val,H1,42,load,2022-11-26,0.0,0.0
+Ordinary Val,H1,42,load,2022-11-27,0.0,0.0
+Ordinary Val,H1,42,pv,2022-09-21,0.0,0.0
+Ordinary Val,H1,42,pv,2022-09-22,0.0,0.0
+Ordinary Val,H1,42,pv,2022-09-23,0.0,0.0
+Ordinary Val,H1,42,pv,2022-09-24,0.0,0.0
+Ordinary Val,H1,42,pv,2022-09-25,0.0,0.0
+Ordinary Val,H1,42,pv,2022-09-26,0.0,0.0
+Ordinary Val,H1,42,pv,2022-09-27,0.0,0.0
+Ordinary Val,H1,42,pv,2022-09-28,0.0,0.0
+Ordinary Val,H1,42,pv,2022-09-29,0.0,0.0
+Ordinary Val,H1,42,pv,2022-09-30,0.0,0.0
+Ordinary Val,H1,42,pv,2022-10-01,0.0,0.0
+Ordinary Val,H1,42,pv,2022-10-02,0.0,0.0
+Ordinary Val,H1,42,pv,2022-10-03,0.0,0.0
+Ordinary Val,H1,42,pv,2022-10-04,0.0,0.0
+Ordinary Val,H1,42,pv,2022-10-05,0.0,0.0
+Ordinary Val,H1,42,pv,2022-10-06,0.0,0.0
+Ordinary Val,H1,42,pv,2022-10-07,0.0,0.0
+Ordinary Val,H1,42,pv,2022-10-08,0.0,0.0
+Ordinary Val,H1,42,pv,2022-10-09,0.0,0.0
+Ordinary Val,H1,42,pv,2022-10-10,0.0,0.0
+Ordinary Val,H1,42,pv,2022-10-11,0.0,0.0
+Ordinary Val,H1,42,pv,2022-10-12,0.0,0.0
+Ordinary Val,H1,42,pv,2022-10-13,0.0,0.0
+Ordinary Val,H1,42,pv,2022-10-14,0.0,0.0
+Ordinary Val,H1,42,pv,2022-10-15,0.0,0.0
+Ordinary Val,H1,42,pv,2022-10-16,0.0,0.0
+Ordinary Val,H1,42,pv,2022-10-17,0.0,0.0
+Ordinary Val,H1,42,pv,2022-10-18,0.0,0.0
+Ordinary Val,H1,42,pv,2022-10-19,0.0,0.0
+Ordinary Val,H1,42,pv,2022-10-20,0.0,0.0
+Ordinary Val,H1,42,pv,2022-10-21,0.0,0.0
+Ordinary Val,H1,42,pv,2022-10-22,0.0,0.0
+Ordinary Val,H1,42,pv,2022-10-23,0.0,0.0
+Ordinary Val,H1,42,pv,2022-10-24,0.0,0.0
+Ordinary Val,H1,42,pv,2022-10-25,0.0,0.0
+Ordinary Val,H1,42,pv,2022-10-26,0.0,0.0
+Ordinary Val,H1,42,pv,2022-10-27,0.0,0.0
+Ordinary Val,H1,42,pv,2022-10-28,0.0,0.0
+Ordinary Val,H1,42,pv,2022-10-29,0.0,0.0
+Ordinary Val,H1,42,pv,2022-10-30,0.0,0.0
+Ordinary Val,H1,42,pv,2022-10-31,0.0,0.0
+Ordinary Val,H1,42,pv,2022-11-01,0.0,0.0
+Ordinary Val,H1,42,pv,2022-11-02,0.0,0.0
+Ordinary Val,H1,42,pv,2022-11-03,0.0,0.0
+Ordinary Val,H1,42,pv,2022-11-04,0.0,0.0
+Ordinary Val,H1,42,pv,2022-11-05,0.0,0.0
+Ordinary Val,H1,42,pv,2022-11-06,0.0,0.0
+Ordinary Val,H1,42,pv,2022-11-07,0.0,0.0
+Ordinary Val,H1,42,pv,2022-11-08,0.0,0.0
+Ordinary Val,H1,42,pv,2022-11-09,0.0,0.0
+Ordinary Val,H1,42,pv,2022-11-10,0.0,0.0
+Ordinary Val,H1,42,pv,2022-11-11,0.0,0.0
+Ordinary Val,H1,42,pv,2022-11-12,0.0,0.0
+Ordinary Val,H1,42,pv,2022-11-13,0.0,0.0
+Ordinary Val,H1,42,pv,2022-11-14,0.0,0.0
+Ordinary Val,H1,42,pv,2022-11-15,0.0,0.0
+Ordinary Val,H1,42,pv,2022-11-16,0.0,0.0
+Ordinary Val,H1,42,pv,2022-11-17,0.0,0.0
+Ordinary Val,H1,42,pv,2022-11-18,0.0,0.0
+Ordinary Val,H1,42,pv,2022-11-19,0.0,0.0
+Ordinary Val,H1,42,pv,2022-11-20,0.0,0.0
+Ordinary Val,H1,42,pv,2022-11-21,0.0,0.0
+Ordinary Val,H1,42,pv,2022-11-22,0.0,0.0
+Ordinary Val,H1,42,pv,2022-11-23,0.0,0.0
+Ordinary Val,H1,42,pv,2022-11-24,0.0,0.0
+Ordinary Val,H1,42,pv,2022-11-25,0.0,0.0
+Ordinary Val,H1,42,pv,2022-11-26,0.0,0.0
+Ordinary Val,H1,42,pv,2022-11-27,0.0,0.0
+Ordinary Val,H1,42,wind,2022-09-21,0.0,0.0
+Ordinary Val,H1,42,wind,2022-09-22,0.0,0.0
+Ordinary Val,H1,42,wind,2022-09-23,0.0,0.0
+Ordinary Val,H1,42,wind,2022-09-24,0.0,0.0
+Ordinary Val,H1,42,wind,2022-09-25,0.0,0.0
+Ordinary Val,H1,42,wind,2022-09-26,0.0,0.0
+Ordinary Val,H1,42,wind,2022-09-27,0.0,0.0
+Ordinary Val,H1,42,wind,2022-09-28,0.0,0.0
+Ordinary Val,H1,42,wind,2022-09-29,0.0,0.0
+Ordinary Val,H1,42,wind,2022-09-30,0.0,0.0
+Ordinary Val,H1,42,wind,2022-10-01,0.0,0.0
+Ordinary Val,H1,42,wind,2022-10-02,0.0,0.0
+Ordinary Val,H1,42,wind,2022-10-03,0.0,0.0
+Ordinary Val,H1,42,wind,2022-10-04,0.0,0.0
+Ordinary Val,H1,42,wind,2022-10-05,0.0,0.0
+Ordinary Val,H1,42,wind,2022-10-06,0.0,0.0
+Ordinary Val,H1,42,wind,2022-10-07,0.0,0.0
+Ordinary Val,H1,42,wind,2022-10-08,0.0,0.0
+Ordinary Val,H1,42,wind,2022-10-09,0.0,0.0
+Ordinary Val,H1,42,wind,2022-10-10,0.0,0.0
+Ordinary Val,H1,42,wind,2022-10-11,0.0,0.0
+Ordinary Val,H1,42,wind,2022-10-12,0.0,0.0
+Ordinary Val,H1,42,wind,2022-10-13,0.0,0.0
+Ordinary Val,H1,42,wind,2022-10-14,0.0,0.0
+Ordinary Val,H1,42,wind,2022-10-15,0.0,0.0
+Ordinary Val,H1,42,wind,2022-10-16,0.0,0.0
+Ordinary Val,H1,42,wind,2022-10-17,0.0,0.0
+Ordinary Val,H1,42,wind,2022-10-18,0.0,0.0
+Ordinary Val,H1,42,wind,2022-10-19,0.0,0.0
+Ordinary Val,H1,42,wind,2022-10-20,0.0,0.0
+Ordinary Val,H1,42,wind,2022-10-21,0.0,0.0
+Ordinary Val,H1,42,wind,2022-10-22,0.0,0.0
+Ordinary Val,H1,42,wind,2022-10-23,0.0,0.0
+Ordinary Val,H1,42,wind,2022-10-24,0.0,0.0
+Ordinary Val,H1,42,wind,2022-10-25,0.0,0.0
+Ordinary Val,H1,42,wind,2022-10-26,0.0,0.0
+Ordinary Val,H1,42,wind,2022-10-27,0.0,0.0
+Ordinary Val,H1,42,wind,2022-10-28,0.0,0.0
+Ordinary Val,H1,42,wind,2022-10-29,0.0,0.0
+Ordinary Val,H1,42,wind,2022-10-30,0.0,0.0
+Ordinary Val,H1,42,wind,2022-10-31,0.0,0.0
+Ordinary Val,H1,42,wind,2022-11-01,0.0,0.0
+Ordinary Val,H1,42,wind,2022-11-02,0.0,0.0
+Ordinary Val,H1,42,wind,2022-11-03,0.0,0.0
+Ordinary Val,H1,42,wind,2022-11-04,0.0,0.0
+Ordinary Val,H1,42,wind,2022-11-05,0.0,0.0
+Ordinary Val,H1,42,wind,2022-11-06,0.0,0.0
+Ordinary Val,H1,42,wind,2022-11-07,0.0,0.0
+Ordinary Val,H1,42,wind,2022-11-08,0.0,0.0
+Ordinary Val,H1,42,wind,2022-11-09,0.0,0.0
+Ordinary Val,H1,42,wind,2022-11-10,0.0,0.0
+Ordinary Val,H1,42,wind,2022-11-11,0.0,0.0
+Ordinary Val,H1,42,wind,2022-11-12,0.0,0.0
+Ordinary Val,H1,42,wind,2022-11-13,0.0,0.0
+Ordinary Val,H1,42,wind,2022-11-14,0.0,0.0
+Ordinary Val,H1,42,wind,2022-11-15,0.0,0.0
+Ordinary Val,H1,42,wind,2022-11-16,0.0,0.0
+Ordinary Val,H1,42,wind,2022-11-17,0.0,0.0
+Ordinary Val,H1,42,wind,2022-11-18,0.0,0.0
+Ordinary Val,H1,42,wind,2022-11-19,0.0,0.0
+Ordinary Val,H1,42,wind,2022-11-20,0.0,0.0
+Ordinary Val,H1,42,wind,2022-11-21,0.0,0.0
+Ordinary Val,H1,42,wind,2022-11-22,0.0,0.0
+Ordinary Val,H1,42,wind,2022-11-23,0.0,0.0
+Ordinary Val,H1,42,wind,2022-11-24,0.0,0.0
+Ordinary Val,H1,42,wind,2022-11-25,0.0,0.0
+Ordinary Val,H1,42,wind,2022-11-26,0.0,0.0
+Ordinary Val,H1,42,wind,2022-11-27,0.0,0.0
+Ordinary Val,H1,3407,load,2022-09-21,0.0,0.0
+Ordinary Val,H1,3407,load,2022-09-22,0.0,0.0
+Ordinary Val,H1,3407,load,2022-09-23,0.0,0.0
+Ordinary Val,H1,3407,load,2022-09-24,0.0,0.0
+Ordinary Val,H1,3407,load,2022-09-25,0.0,0.0
+Ordinary Val,H1,3407,load,2022-09-26,0.0,0.0
+Ordinary Val,H1,3407,load,2022-09-27,0.0,0.0
+Ordinary Val,H1,3407,load,2022-09-28,0.0,0.0
+Ordinary Val,H1,3407,load,2022-09-29,0.0,0.0
+Ordinary Val,H1,3407,load,2022-09-30,0.0,0.0
+Ordinary Val,H1,3407,load,2022-10-01,0.0,0.0
+Ordinary Val,H1,3407,load,2022-10-02,0.0,0.0
+Ordinary Val,H1,3407,load,2022-10-03,0.0,0.0
+Ordinary Val,H1,3407,load,2022-10-04,0.0,0.0
+Ordinary Val,H1,3407,load,2022-10-05,0.0,0.0
+Ordinary Val,H1,3407,load,2022-10-06,0.0,0.0
+Ordinary Val,H1,3407,load,2022-10-07,0.0,0.0
+Ordinary Val,H1,3407,load,2022-10-08,0.0,0.0
+Ordinary Val,H1,3407,load,2022-10-09,0.0,0.0
+Ordinary Val,H1,3407,load,2022-10-10,0.0,0.0
+Ordinary Val,H1,3407,load,2022-10-11,0.0,0.0
+Ordinary Val,H1,3407,load,2022-10-12,0.0,0.0
+Ordinary Val,H1,3407,load,2022-10-13,0.0,0.0
+Ordinary Val,H1,3407,load,2022-10-14,0.0,0.0
+Ordinary Val,H1,3407,load,2022-10-15,0.0,0.0
+Ordinary Val,H1,3407,load,2022-10-16,0.0,0.0
+Ordinary Val,H1,3407,load,2022-10-17,0.0,0.0
+Ordinary Val,H1,3407,load,2022-10-18,0.0,0.0
+Ordinary Val,H1,3407,load,2022-10-19,0.0,0.0
+Ordinary Val,H1,3407,load,2022-10-20,0.0,0.0
+Ordinary Val,H1,3407,load,2022-10-21,0.0,0.0
+Ordinary Val,H1,3407,load,2022-10-22,0.0,0.0
+Ordinary Val,H1,3407,load,2022-10-23,0.0,0.0
+Ordinary Val,H1,3407,load,2022-10-24,0.0,0.0
+Ordinary Val,H1,3407,load,2022-10-25,0.0,0.0
+Ordinary Val,H1,3407,load,2022-10-26,0.0,0.0
+Ordinary Val,H1,3407,load,2022-10-27,0.0,0.0
+Ordinary Val,H1,3407,load,2022-10-28,0.0,0.0
+Ordinary Val,H1,3407,load,2022-10-29,0.0,0.0
+Ordinary Val,H1,3407,load,2022-10-30,0.0,0.0
+Ordinary Val,H1,3407,load,2022-10-31,0.0,0.0
+Ordinary Val,H1,3407,load,2022-11-01,0.0,0.0
+Ordinary Val,H1,3407,load,2022-11-02,0.0,0.0
+Ordinary Val,H1,3407,load,2022-11-03,0.0,0.0
+Ordinary Val,H1,3407,load,2022-11-04,0.0,0.0
+Ordinary Val,H1,3407,load,2022-11-05,0.0,0.0
+Ordinary Val,H1,3407,load,2022-11-06,0.0,0.0
+Ordinary Val,H1,3407,load,2022-11-07,0.0,0.0
+Ordinary Val,H1,3407,load,2022-11-08,0.0,0.0
+Ordinary Val,H1,3407,load,2022-11-09,0.0,0.0
+Ordinary Val,H1,3407,load,2022-11-10,0.0,0.0
+Ordinary Val,H1,3407,load,2022-11-11,0.0,0.0
+Ordinary Val,H1,3407,load,2022-11-12,0.0,0.0
+Ordinary Val,H1,3407,load,2022-11-13,0.0,0.0
+Ordinary Val,H1,3407,load,2022-11-14,0.0,0.0
+Ordinary Val,H1,3407,load,2022-11-15,0.0,0.0
+Ordinary Val,H1,3407,load,2022-11-16,0.0,0.0
+Ordinary Val,H1,3407,load,2022-11-17,0.0,0.0
+Ordinary Val,H1,3407,load,2022-11-18,0.0,0.0
+Ordinary Val,H1,3407,load,2022-11-19,0.0,0.0
+Ordinary Val,H1,3407,load,2022-11-20,0.0,0.0
+Ordinary Val,H1,3407,load,2022-11-21,0.0,0.0
+Ordinary Val,H1,3407,load,2022-11-22,0.0,0.0
+Ordinary Val,H1,3407,load,2022-11-23,0.0,0.0
+Ordinary Val,H1,3407,load,2022-11-24,0.0,0.0
+Ordinary Val,H1,3407,load,2022-11-25,0.0,0.0
+Ordinary Val,H1,3407,load,2022-11-26,0.0,0.0
+Ordinary Val,H1,3407,load,2022-11-27,0.0,0.0
+Ordinary Val,H1,3407,pv,2022-09-21,0.0,0.0
+Ordinary Val,H1,3407,pv,2022-09-22,0.0,0.0
+Ordinary Val,H1,3407,pv,2022-09-23,0.0,0.0
+Ordinary Val,H1,3407,pv,2022-09-24,0.0,0.0
+Ordinary Val,H1,3407,pv,2022-09-25,0.0,0.0
+Ordinary Val,H1,3407,pv,2022-09-26,0.0,0.0
+Ordinary Val,H1,3407,pv,2022-09-27,0.0,0.0
+Ordinary Val,H1,3407,pv,2022-09-28,0.0,0.0
+Ordinary Val,H1,3407,pv,2022-09-29,0.0,0.0
+Ordinary Val,H1,3407,pv,2022-09-30,0.0,0.0
+Ordinary Val,H1,3407,pv,2022-10-01,0.0,0.0
+Ordinary Val,H1,3407,pv,2022-10-02,0.0,0.0
+Ordinary Val,H1,3407,pv,2022-10-03,0.0,0.0
+Ordinary Val,H1,3407,pv,2022-10-04,0.0,0.0
+Ordinary Val,H1,3407,pv,2022-10-05,0.0,0.0
+Ordinary Val,H1,3407,pv,2022-10-06,0.0,0.0
+Ordinary Val,H1,3407,pv,2022-10-07,0.0,0.0
+Ordinary Val,H1,3407,pv,2022-10-08,0.0,0.0
+Ordinary Val,H1,3407,pv,2022-10-09,0.0,0.0
+Ordinary Val,H1,3407,pv,2022-10-10,0.0,0.0
+Ordinary Val,H1,3407,pv,2022-10-11,0.0,0.0
+Ordinary Val,H1,3407,pv,2022-10-12,0.0,0.0
+Ordinary Val,H1,3407,pv,2022-10-13,0.0,0.0
+Ordinary Val,H1,3407,pv,2022-10-14,0.0,0.0
+Ordinary Val,H1,3407,pv,2022-10-15,0.0,0.0
+Ordinary Val,H1,3407,pv,2022-10-16,0.0,0.0
+Ordinary Val,H1,3407,pv,2022-10-17,0.0,0.0
+Ordinary Val,H1,3407,pv,2022-10-18,0.0,0.0
+Ordinary Val,H1,3407,pv,2022-10-19,0.0,0.0
+Ordinary Val,H1,3407,pv,2022-10-20,0.0,0.0
+Ordinary Val,H1,3407,pv,2022-10-21,0.0,0.0
+Ordinary Val,H1,3407,pv,2022-10-22,0.0,0.0
+Ordinary Val,H1,3407,pv,2022-10-23,0.0,0.0
+Ordinary Val,H1,3407,pv,2022-10-24,0.0,0.0
+Ordinary Val,H1,3407,pv,2022-10-25,0.0,0.0
+Ordinary Val,H1,3407,pv,2022-10-26,0.0,0.0
+Ordinary Val,H1,3407,pv,2022-10-27,0.0,0.0
+Ordinary Val,H1,3407,pv,2022-10-28,0.0,0.0
+Ordinary Val,H1,3407,pv,2022-10-29,0.0,0.0
+Ordinary Val,H1,3407,pv,2022-10-30,0.0,0.0
+Ordinary Val,H1,3407,pv,2022-10-31,0.0,0.0
+Ordinary Val,H1,3407,pv,2022-11-01,0.0,0.0
+Ordinary Val,H1,3407,pv,2022-11-02,0.0,0.0
+Ordinary Val,H1,3407,pv,2022-11-03,0.0,0.0
+Ordinary Val,H1,3407,pv,2022-11-04,0.0,0.0
+Ordinary Val,H1,3407,pv,2022-11-05,0.0,0.0
+Ordinary Val,H1,3407,pv,2022-11-06,0.0,0.0
+Ordinary Val,H1,3407,pv,2022-11-07,0.0,0.0
+Ordinary Val,H1,3407,pv,2022-11-08,0.0,0.0
+Ordinary Val,H1,3407,pv,2022-11-09,0.0,0.0
+Ordinary Val,H1,3407,pv,2022-11-10,0.0,0.0
+Ordinary Val,H1,3407,pv,2022-11-11,0.0,0.0
+Ordinary Val,H1,3407,pv,2022-11-12,0.0,0.0
+Ordinary Val,H1,3407,pv,2022-11-13,0.0,0.0
+Ordinary Val,H1,3407,pv,2022-11-14,0.0,0.0
+Ordinary Val,H1,3407,pv,2022-11-15,0.0,0.0
+Ordinary Val,H1,3407,pv,2022-11-16,0.0,0.0
+Ordinary Val,H1,3407,pv,2022-11-17,0.0,0.0
+Ordinary Val,H1,3407,pv,2022-11-18,0.0,0.0
+Ordinary Val,H1,3407,pv,2022-11-19,0.0,0.0
+Ordinary Val,H1,3407,pv,2022-11-20,0.0,0.0
+Ordinary Val,H1,3407,pv,2022-11-21,0.0,0.0
+Ordinary Val,H1,3407,pv,2022-11-22,0.0,0.0
+Ordinary Val,H1,3407,pv,2022-11-23,0.0,0.0
+Ordinary Val,H1,3407,pv,2022-11-24,0.0,0.0
+Ordinary Val,H1,3407,pv,2022-11-25,0.0,0.0
+Ordinary Val,H1,3407,pv,2022-11-26,0.0,0.0
+Ordinary Val,H1,3407,pv,2022-11-27,0.0,0.0
+Ordinary Val,H1,3407,wind,2022-09-21,0.0,0.0
+Ordinary Val,H1,3407,wind,2022-09-22,0.0,0.0
+Ordinary Val,H1,3407,wind,2022-09-23,0.0,0.0
+Ordinary Val,H1,3407,wind,2022-09-24,0.0,0.0
+Ordinary Val,H1,3407,wind,2022-09-25,0.0,0.0
+Ordinary Val,H1,3407,wind,2022-09-26,0.0,0.0
+Ordinary Val,H1,3407,wind,2022-09-27,0.0,0.0
+Ordinary Val,H1,3407,wind,2022-09-28,0.0,0.0
+Ordinary Val,H1,3407,wind,2022-09-29,0.0,0.0
+Ordinary Val,H1,3407,wind,2022-09-30,0.0,0.0
+Ordinary Val,H1,3407,wind,2022-10-01,0.0,0.0
+Ordinary Val,H1,3407,wind,2022-10-02,0.0,0.0
+Ordinary Val,H1,3407,wind,2022-10-03,0.0,0.0
+Ordinary Val,H1,3407,wind,2022-10-04,0.0,0.0
+Ordinary Val,H1,3407,wind,2022-10-05,0.0,0.0
+Ordinary Val,H1,3407,wind,2022-10-06,0.0,0.0
+Ordinary Val,H1,3407,wind,2022-10-07,0.0,0.0
+Ordinary Val,H1,3407,wind,2022-10-08,0.0,0.0
+Ordinary Val,H1,3407,wind,2022-10-09,0.0,0.0
+Ordinary Val,H1,3407,wind,2022-10-10,0.0,0.0
+Ordinary Val,H1,3407,wind,2022-10-11,0.0,0.0
+Ordinary Val,H1,3407,wind,2022-10-12,0.0,0.0
+Ordinary Val,H1,3407,wind,2022-10-13,0.0,0.0
+Ordinary Val,H1,3407,wind,2022-10-14,0.0,0.0
+Ordinary Val,H1,3407,wind,2022-10-15,0.0,0.0
+Ordinary Val,H1,3407,wind,2022-10-16,0.0,0.0
+Ordinary Val,H1,3407,wind,2022-10-17,0.0,0.0
+Ordinary Val,H1,3407,wind,2022-10-18,0.0,0.0
+Ordinary Val,H1,3407,wind,2022-10-19,0.0,0.0
+Ordinary Val,H1,3407,wind,2022-10-20,0.0,0.0
+Ordinary Val,H1,3407,wind,2022-10-21,0.0,0.0
+Ordinary Val,H1,3407,wind,2022-10-22,0.0,0.0
+Ordinary Val,H1,3407,wind,2022-10-23,0.0,0.0
+Ordinary Val,H1,3407,wind,2022-10-24,0.0,0.0
+Ordinary Val,H1,3407,wind,2022-10-25,0.0,0.0
+Ordinary Val,H1,3407,wind,2022-10-26,0.0,0.0
+Ordinary Val,H1,3407,wind,2022-10-27,0.0,0.0
+Ordinary Val,H1,3407,wind,2022-10-28,0.0,0.0
+Ordinary Val,H1,3407,wind,2022-10-29,0.0,0.0
+Ordinary Val,H1,3407,wind,2022-10-30,0.0,0.0
+Ordinary Val,H1,3407,wind,2022-10-31,0.0,0.0
+Ordinary Val,H1,3407,wind,2022-11-01,0.0,0.0
+Ordinary Val,H1,3407,wind,2022-11-02,0.0,0.0
+Ordinary Val,H1,3407,wind,2022-11-03,0.0,0.0
+Ordinary Val,H1,3407,wind,2022-11-04,0.0,0.0
+Ordinary Val,H1,3407,wind,2022-11-05,0.0,0.0
+Ordinary Val,H1,3407,wind,2022-11-06,0.0,0.0
+Ordinary Val,H1,3407,wind,2022-11-07,0.0,0.0
+Ordinary Val,H1,3407,wind,2022-11-08,0.0,0.0
+Ordinary Val,H1,3407,wind,2022-11-09,0.0,0.0
+Ordinary Val,H1,3407,wind,2022-11-10,0.0,0.0
+Ordinary Val,H1,3407,wind,2022-11-11,0.0,0.0
+Ordinary Val,H1,3407,wind,2022-11-12,0.0,0.0
+Ordinary Val,H1,3407,wind,2022-11-13,0.0,0.0
+Ordinary Val,H1,3407,wind,2022-11-14,0.0,0.0
+Ordinary Val,H1,3407,wind,2022-11-15,0.0,0.0
+Ordinary Val,H1,3407,wind,2022-11-16,0.0,0.0
+Ordinary Val,H1,3407,wind,2022-11-17,0.0,0.0
+Ordinary Val,H1,3407,wind,2022-11-18,0.0,0.0
+Ordinary Val,H1,3407,wind,2022-11-19,0.0,0.0
+Ordinary Val,H1,3407,wind,2022-11-20,0.0,0.0
+Ordinary Val,H1,3407,wind,2022-11-21,0.0,0.0
+Ordinary Val,H1,3407,wind,2022-11-22,0.0,0.0
+Ordinary Val,H1,3407,wind,2022-11-23,0.0,0.0
+Ordinary Val,H1,3407,wind,2022-11-24,0.0,0.0
+Ordinary Val,H1,3407,wind,2022-11-25,0.0,0.0
+Ordinary Val,H1,3407,wind,2022-11-26,0.0,0.0
+Ordinary Val,H1,3407,wind,2022-11-27,0.0,0.0
+Ordinary Val,H2,42,load,2022-09-21,0.0,0.0
+Ordinary Val,H2,42,load,2022-09-22,0.0,0.0
+Ordinary Val,H2,42,load,2022-09-23,0.0,0.0
+Ordinary Val,H2,42,load,2022-09-24,0.0,0.0
+Ordinary Val,H2,42,load,2022-09-25,0.0,0.0
+Ordinary Val,H2,42,load,2022-09-26,0.0,0.0
+Ordinary Val,H2,42,load,2022-09-27,0.0,0.0
+Ordinary Val,H2,42,load,2022-09-28,0.0,0.0
+Ordinary Val,H2,42,load,2022-09-29,0.0,0.0
+Ordinary Val,H2,42,load,2022-09-30,0.0,0.0
+Ordinary Val,H2,42,load,2022-10-01,0.0,0.0
+Ordinary Val,H2,42,load,2022-10-02,0.0,0.0
+Ordinary Val,H2,42,load,2022-10-03,0.0,0.0
+Ordinary Val,H2,42,load,2022-10-04,0.0,0.0
+Ordinary Val,H2,42,load,2022-10-05,0.0,0.0
+Ordinary Val,H2,42,load,2022-10-06,0.0,0.0
+Ordinary Val,H2,42,load,2022-10-07,0.0,0.0
+Ordinary Val,H2,42,load,2022-10-08,0.0,0.0
+Ordinary Val,H2,42,load,2022-10-09,0.0,0.0
+Ordinary Val,H2,42,load,2022-10-10,0.0,0.0
+Ordinary Val,H2,42,load,2022-10-11,0.0,0.0
+Ordinary Val,H2,42,load,2022-10-12,0.0,0.0
+Ordinary Val,H2,42,load,2022-10-13,0.0,0.0
+Ordinary Val,H2,42,load,2022-10-14,0.0,0.0
+Ordinary Val,H2,42,load,2022-10-15,0.0,0.0
+Ordinary Val,H2,42,load,2022-10-16,0.0,0.0
+Ordinary Val,H2,42,load,2022-10-17,0.0,0.0
+Ordinary Val,H2,42,load,2022-10-18,0.0,0.0
+Ordinary Val,H2,42,load,2022-10-19,0.0,0.0
+Ordinary Val,H2,42,load,2022-10-20,0.0,0.0
+Ordinary Val,H2,42,load,2022-10-21,0.0,0.0
+Ordinary Val,H2,42,load,2022-10-22,0.0,0.0
+Ordinary Val,H2,42,load,2022-10-23,0.0,0.0
+Ordinary Val,H2,42,load,2022-10-24,0.0,0.0
+Ordinary Val,H2,42,load,2022-10-25,0.0,0.0
+Ordinary Val,H2,42,load,2022-10-26,0.0,0.0
+Ordinary Val,H2,42,load,2022-10-27,0.0,0.0
+Ordinary Val,H2,42,load,2022-10-28,0.0,0.0
+Ordinary Val,H2,42,load,2022-10-29,0.0,0.0
+Ordinary Val,H2,42,load,2022-10-30,0.0,0.0
+Ordinary Val,H2,42,load,2022-10-31,0.0,0.0
+Ordinary Val,H2,42,load,2022-11-01,0.0,0.0
+Ordinary Val,H2,42,load,2022-11-02,0.0,0.0
+Ordinary Val,H2,42,load,2022-11-03,0.0,0.0
+Ordinary Val,H2,42,load,2022-11-04,0.0,0.0
+Ordinary Val,H2,42,load,2022-11-05,0.0,0.0
+Ordinary Val,H2,42,load,2022-11-06,0.0,0.0
+Ordinary Val,H2,42,load,2022-11-07,0.0,0.0
+Ordinary Val,H2,42,load,2022-11-08,0.0,0.0
+Ordinary Val,H2,42,load,2022-11-09,0.0,0.0
+Ordinary Val,H2,42,load,2022-11-10,0.0,0.0
+Ordinary Val,H2,42,load,2022-11-11,0.0,0.0
+Ordinary Val,H2,42,load,2022-11-12,0.0,0.0
+Ordinary Val,H2,42,load,2022-11-13,0.0,0.0
+Ordinary Val,H2,42,load,2022-11-14,0.0,0.0
+Ordinary Val,H2,42,load,2022-11-15,0.0,0.0
+Ordinary Val,H2,42,load,2022-11-16,0.0,0.0
+Ordinary Val,H2,42,load,2022-11-17,0.0,0.0
+Ordinary Val,H2,42,load,2022-11-18,0.0,0.0
+Ordinary Val,H2,42,load,2022-11-19,0.0,0.0
+Ordinary Val,H2,42,load,2022-11-20,0.0,0.0
+Ordinary Val,H2,42,load,2022-11-21,0.0,0.0
+Ordinary Val,H2,42,load,2022-11-22,0.0,0.0
+Ordinary Val,H2,42,load,2022-11-23,0.0,0.0
+Ordinary Val,H2,42,load,2022-11-24,0.0,0.0
+Ordinary Val,H2,42,load,2022-11-25,0.0,0.0
+Ordinary Val,H2,42,load,2022-11-26,0.0,0.0
+Ordinary Val,H2,42,load,2022-11-27,0.0,0.0
+Ordinary Val,H2,42,pv,2022-09-21,0.0,0.0
+Ordinary Val,H2,42,pv,2022-09-22,0.0,0.0
+Ordinary Val,H2,42,pv,2022-09-23,0.0,0.0
+Ordinary Val,H2,42,pv,2022-09-24,0.0,0.0
+Ordinary Val,H2,42,pv,2022-09-25,0.0,0.0
+Ordinary Val,H2,42,pv,2022-09-26,0.0,0.0
+Ordinary Val,H2,42,pv,2022-09-27,0.0,0.0
+Ordinary Val,H2,42,pv,2022-09-28,0.0,0.0
+Ordinary Val,H2,42,pv,2022-09-29,0.0,0.0
+Ordinary Val,H2,42,pv,2022-09-30,0.0,0.0
+Ordinary Val,H2,42,pv,2022-10-01,0.0,0.0
+Ordinary Val,H2,42,pv,2022-10-02,0.0,0.0
+Ordinary Val,H2,42,pv,2022-10-03,0.0,0.0
+Ordinary Val,H2,42,pv,2022-10-04,0.0,0.0
+Ordinary Val,H2,42,pv,2022-10-05,0.0,0.0
+Ordinary Val,H2,42,pv,2022-10-06,0.0,0.0
+Ordinary Val,H2,42,pv,2022-10-07,0.0,0.0
+Ordinary Val,H2,42,pv,2022-10-08,0.0,0.0
+Ordinary Val,H2,42,pv,2022-10-09,0.0,0.0
+Ordinary Val,H2,42,pv,2022-10-10,0.0,0.0
+Ordinary Val,H2,42,pv,2022-10-11,0.0,0.0
+Ordinary Val,H2,42,pv,2022-10-12,0.0,0.0
+Ordinary Val,H2,42,pv,2022-10-13,0.0,0.0
+Ordinary Val,H2,42,pv,2022-10-14,0.0,0.0
+Ordinary Val,H2,42,pv,2022-10-15,0.0,0.0
+Ordinary Val,H2,42,pv,2022-10-16,0.0,0.0
+Ordinary Val,H2,42,pv,2022-10-17,0.0,0.0
+Ordinary Val,H2,42,pv,2022-10-18,0.0,0.0
+Ordinary Val,H2,42,pv,2022-10-19,0.0,0.0
+Ordinary Val,H2,42,pv,2022-10-20,0.0,0.0
+Ordinary Val,H2,42,pv,2022-10-21,0.0,0.0
+Ordinary Val,H2,42,pv,2022-10-22,0.0,0.0
+Ordinary Val,H2,42,pv,2022-10-23,0.0,0.0
+Ordinary Val,H2,42,pv,2022-10-24,0.0,0.0
+Ordinary Val,H2,42,pv,2022-10-25,0.0,0.0
+Ordinary Val,H2,42,pv,2022-10-26,0.0,0.0
+Ordinary Val,H2,42,pv,2022-10-27,0.0,0.0
+Ordinary Val,H2,42,pv,2022-10-28,0.0,0.0
+Ordinary Val,H2,42,pv,2022-10-29,0.0,0.0
+Ordinary Val,H2,42,pv,2022-10-30,0.0,0.0
+Ordinary Val,H2,42,pv,2022-10-31,0.0,0.0
+Ordinary Val,H2,42,pv,2022-11-01,0.0,0.0
+Ordinary Val,H2,42,pv,2022-11-02,0.0,0.0
+Ordinary Val,H2,42,pv,2022-11-03,0.0,0.0
+Ordinary Val,H2,42,pv,2022-11-04,0.0,0.0
+Ordinary Val,H2,42,pv,2022-11-05,0.0,0.0
+Ordinary Val,H2,42,pv,2022-11-06,0.0,0.0
+Ordinary Val,H2,42,pv,2022-11-07,0.0,0.0
+Ordinary Val,H2,42,pv,2022-11-08,0.0,0.0
+Ordinary Val,H2,42,pv,2022-11-09,0.0,0.0
+Ordinary Val,H2,42,pv,2022-11-10,0.0,0.0
+Ordinary Val,H2,42,pv,2022-11-11,0.0,0.0
+Ordinary Val,H2,42,pv,2022-11-12,0.0,0.0
+Ordinary Val,H2,42,pv,2022-11-13,0.0,0.0
+Ordinary Val,H2,42,pv,2022-11-14,0.0,0.0
+Ordinary Val,H2,42,pv,2022-11-15,0.0,0.0
+Ordinary Val,H2,42,pv,2022-11-16,0.0,0.0
+Ordinary Val,H2,42,pv,2022-11-17,0.0,0.0
+Ordinary Val,H2,42,pv,2022-11-18,0.0,0.0
+Ordinary Val,H2,42,pv,2022-11-19,0.0,0.0
+Ordinary Val,H2,42,pv,2022-11-20,0.0,0.0
+Ordinary Val,H2,42,pv,2022-11-21,0.0,0.0
+Ordinary Val,H2,42,pv,2022-11-22,0.0,0.0
+Ordinary Val,H2,42,pv,2022-11-23,0.0,0.0
+Ordinary Val,H2,42,pv,2022-11-24,0.0,0.0
+Ordinary Val,H2,42,pv,2022-11-25,0.0,0.0
+Ordinary Val,H2,42,pv,2022-11-26,0.0,0.0
+Ordinary Val,H2,42,pv,2022-11-27,0.0,0.0
+Ordinary Val,H2,42,wind,2022-09-21,0.0,0.0
+Ordinary Val,H2,42,wind,2022-09-22,0.0,0.0
+Ordinary Val,H2,42,wind,2022-09-23,0.0,0.0
+Ordinary Val,H2,42,wind,2022-09-24,0.0,0.0
+Ordinary Val,H2,42,wind,2022-09-25,0.0,0.0
+Ordinary Val,H2,42,wind,2022-09-26,0.0,0.0
+Ordinary Val,H2,42,wind,2022-09-27,0.0,0.0
+Ordinary Val,H2,42,wind,2022-09-28,0.0,0.0
+Ordinary Val,H2,42,wind,2022-09-29,0.0,0.0
+Ordinary Val,H2,42,wind,2022-09-30,0.0,0.0
+Ordinary Val,H2,42,wind,2022-10-01,0.0,0.0
+Ordinary Val,H2,42,wind,2022-10-02,0.0,0.0
+Ordinary Val,H2,42,wind,2022-10-03,0.0,0.0
+Ordinary Val,H2,42,wind,2022-10-04,0.0,0.0
+Ordinary Val,H2,42,wind,2022-10-05,0.0,0.0
+Ordinary Val,H2,42,wind,2022-10-06,0.0,0.0
+Ordinary Val,H2,42,wind,2022-10-07,0.0,0.0
+Ordinary Val,H2,42,wind,2022-10-08,0.0,0.0
+Ordinary Val,H2,42,wind,2022-10-09,0.0,0.0
+Ordinary Val,H2,42,wind,2022-10-10,0.0,0.0
+Ordinary Val,H2,42,wind,2022-10-11,0.0,0.0
+Ordinary Val,H2,42,wind,2022-10-12,0.0,0.0
+Ordinary Val,H2,42,wind,2022-10-13,0.0,0.0
+Ordinary Val,H2,42,wind,2022-10-14,0.0,0.0
+Ordinary Val,H2,42,wind,2022-10-15,0.0,0.0
+Ordinary Val,H2,42,wind,2022-10-16,0.0,0.0
+Ordinary Val,H2,42,wind,2022-10-17,0.0,0.0
+Ordinary Val,H2,42,wind,2022-10-18,0.0,0.0
+Ordinary Val,H2,42,wind,2022-10-19,0.0,0.0
+Ordinary Val,H2,42,wind,2022-10-20,0.0,0.0
+Ordinary Val,H2,42,wind,2022-10-21,0.0,0.0
+Ordinary Val,H2,42,wind,2022-10-22,0.0,0.0
+Ordinary Val,H2,42,wind,2022-10-23,0.0,0.0
+Ordinary Val,H2,42,wind,2022-10-24,0.0,0.0
+Ordinary Val,H2,42,wind,2022-10-25,0.0,0.0
+Ordinary Val,H2,42,wind,2022-10-26,0.0,0.0
+Ordinary Val,H2,42,wind,2022-10-27,0.0,0.0
+Ordinary Val,H2,42,wind,2022-10-28,0.0,0.0
+Ordinary Val,H2,42,wind,2022-10-29,0.0,0.0
+Ordinary Val,H2,42,wind,2022-10-30,0.0,0.0
+Ordinary Val,H2,42,wind,2022-10-31,0.0,0.0
+Ordinary Val,H2,42,wind,2022-11-01,0.0,0.0
+Ordinary Val,H2,42,wind,2022-11-02,0.0,0.0
+Ordinary Val,H2,42,wind,2022-11-03,0.0,0.0
+Ordinary Val,H2,42,wind,2022-11-04,0.0,0.0
+Ordinary Val,H2,42,wind,2022-11-05,0.0,0.0
+Ordinary Val,H2,42,wind,2022-11-06,0.0,0.0
+Ordinary Val,H2,42,wind,2022-11-07,0.0,0.0
+Ordinary Val,H2,42,wind,2022-11-08,0.0,0.0
+Ordinary Val,H2,42,wind,2022-11-09,0.0,0.0
+Ordinary Val,H2,42,wind,2022-11-10,0.0,0.0
+Ordinary Val,H2,42,wind,2022-11-11,0.0,0.0
+Ordinary Val,H2,42,wind,2022-11-12,0.0,0.0
+Ordinary Val,H2,42,wind,2022-11-13,0.0,0.0
+Ordinary Val,H2,42,wind,2022-11-14,0.0,0.0
+Ordinary Val,H2,42,wind,2022-11-15,0.0,0.0
+Ordinary Val,H2,42,wind,2022-11-16,0.0,0.0
+Ordinary Val,H2,42,wind,2022-11-17,0.0,0.0
+Ordinary Val,H2,42,wind,2022-11-18,0.0,0.0
+Ordinary Val,H2,42,wind,2022-11-19,0.0,0.0
+Ordinary Val,H2,42,wind,2022-11-20,0.0,0.0
+Ordinary Val,H2,42,wind,2022-11-21,0.0,0.0
+Ordinary Val,H2,42,wind,2022-11-22,0.0,0.0
+Ordinary Val,H2,42,wind,2022-11-23,0.0,0.0
+Ordinary Val,H2,42,wind,2022-11-24,0.0,0.0
+Ordinary Val,H2,42,wind,2022-11-25,0.0,0.0
+Ordinary Val,H2,42,wind,2022-11-26,0.0,0.0
+Ordinary Val,H2,42,wind,2022-11-27,0.0,0.0
+Ordinary Val,H2,3407,load,2022-09-21,0.0,0.0
+Ordinary Val,H2,3407,load,2022-09-22,0.0,0.0
+Ordinary Val,H2,3407,load,2022-09-23,0.0,0.0
+Ordinary Val,H2,3407,load,2022-09-24,0.0,0.0
+Ordinary Val,H2,3407,load,2022-09-25,0.0,0.0
+Ordinary Val,H2,3407,load,2022-09-26,0.0,0.0
+Ordinary Val,H2,3407,load,2022-09-27,0.0,0.0
+Ordinary Val,H2,3407,load,2022-09-28,0.0,0.0
+Ordinary Val,H2,3407,load,2022-09-29,0.0,0.0
+Ordinary Val,H2,3407,load,2022-09-30,0.0,0.0
+Ordinary Val,H2,3407,load,2022-10-01,0.0,0.0
+Ordinary Val,H2,3407,load,2022-10-02,0.0,0.0
+Ordinary Val,H2,3407,load,2022-10-03,0.0,0.0
+Ordinary Val,H2,3407,load,2022-10-04,0.0,0.0
+Ordinary Val,H2,3407,load,2022-10-05,0.0,0.0
+Ordinary Val,H2,3407,load,2022-10-06,0.0,0.0
+Ordinary Val,H2,3407,load,2022-10-07,0.0,0.0
+Ordinary Val,H2,3407,load,2022-10-08,0.0,0.0
+Ordinary Val,H2,3407,load,2022-10-09,0.0,0.0
+Ordinary Val,H2,3407,load,2022-10-10,0.0,0.0
+Ordinary Val,H2,3407,load,2022-10-11,0.0,0.0
+Ordinary Val,H2,3407,load,2022-10-12,0.0,0.0
+Ordinary Val,H2,3407,load,2022-10-13,0.0,0.0
+Ordinary Val,H2,3407,load,2022-10-14,0.0,0.0
+Ordinary Val,H2,3407,load,2022-10-15,0.0,0.0
+Ordinary Val,H2,3407,load,2022-10-16,0.0,0.0
+Ordinary Val,H2,3407,load,2022-10-17,0.0,0.0
+Ordinary Val,H2,3407,load,2022-10-18,0.0,0.0
+Ordinary Val,H2,3407,load,2022-10-19,0.0,0.0
+Ordinary Val,H2,3407,load,2022-10-20,0.0,0.0
+Ordinary Val,H2,3407,load,2022-10-21,0.0,0.0
+Ordinary Val,H2,3407,load,2022-10-22,0.0,0.0
+Ordinary Val,H2,3407,load,2022-10-23,0.0,0.0
+Ordinary Val,H2,3407,load,2022-10-24,0.0,0.0
+Ordinary Val,H2,3407,load,2022-10-25,0.0,0.0
+Ordinary Val,H2,3407,load,2022-10-26,0.0,0.0
+Ordinary Val,H2,3407,load,2022-10-27,0.0,0.0
+Ordinary Val,H2,3407,load,2022-10-28,0.0,0.0
+Ordinary Val,H2,3407,load,2022-10-29,0.0,0.0
+Ordinary Val,H2,3407,load,2022-10-30,0.0,0.0
+Ordinary Val,H2,3407,load,2022-10-31,0.0,0.0
+Ordinary Val,H2,3407,load,2022-11-01,0.0,0.0
+Ordinary Val,H2,3407,load,2022-11-02,0.0,0.0
+Ordinary Val,H2,3407,load,2022-11-03,0.0,0.0
+Ordinary Val,H2,3407,load,2022-11-04,0.0,0.0
+Ordinary Val,H2,3407,load,2022-11-05,0.0,0.0
+Ordinary Val,H2,3407,load,2022-11-06,0.0,0.0
+Ordinary Val,H2,3407,load,2022-11-07,0.0,0.0
+Ordinary Val,H2,3407,load,2022-11-08,0.0,0.0
+Ordinary Val,H2,3407,load,2022-11-09,0.0,0.0
+Ordinary Val,H2,3407,load,2022-11-10,0.0,0.0
+Ordinary Val,H2,3407,load,2022-11-11,0.0,0.0
+Ordinary Val,H2,3407,load,2022-11-12,0.0,0.0
+Ordinary Val,H2,3407,load,2022-11-13,0.0,0.0
+Ordinary Val,H2,3407,load,2022-11-14,0.0,0.0
+Ordinary Val,H2,3407,load,2022-11-15,0.0,0.0
+Ordinary Val,H2,3407,load,2022-11-16,0.0,0.0
+Ordinary Val,H2,3407,load,2022-11-17,0.0,0.0
+Ordinary Val,H2,3407,load,2022-11-18,0.0,0.0
+Ordinary Val,H2,3407,load,2022-11-19,0.0,0.0
+Ordinary Val,H2,3407,load,2022-11-20,0.0,0.0
+Ordinary Val,H2,3407,load,2022-11-21,0.0,0.0
+Ordinary Val,H2,3407,load,2022-11-22,0.0,0.0
+Ordinary Val,H2,3407,load,2022-11-23,0.0,0.0
+Ordinary Val,H2,3407,load,2022-11-24,0.0,0.0
+Ordinary Val,H2,3407,load,2022-11-25,0.0,0.0
+Ordinary Val,H2,3407,load,2022-11-26,0.0,0.0
+Ordinary Val,H2,3407,load,2022-11-27,0.0,0.0
+Ordinary Val,H2,3407,pv,2022-09-21,0.0,0.0
+Ordinary Val,H2,3407,pv,2022-09-22,0.0,0.0
+Ordinary Val,H2,3407,pv,2022-09-23,0.0,0.0
+Ordinary Val,H2,3407,pv,2022-09-24,0.0,0.0
+Ordinary Val,H2,3407,pv,2022-09-25,0.0,0.0
+Ordinary Val,H2,3407,pv,2022-09-26,0.0,0.0
+Ordinary Val,H2,3407,pv,2022-09-27,0.0,0.0
+Ordinary Val,H2,3407,pv,2022-09-28,0.0,0.0
+Ordinary Val,H2,3407,pv,2022-09-29,0.0,0.0
+Ordinary Val,H2,3407,pv,2022-09-30,0.0,0.0
+Ordinary Val,H2,3407,pv,2022-10-01,0.0,0.0
+Ordinary Val,H2,3407,pv,2022-10-02,0.0,0.0
+Ordinary Val,H2,3407,pv,2022-10-03,0.0,0.0
+Ordinary Val,H2,3407,pv,2022-10-04,0.0,0.0
+Ordinary Val,H2,3407,pv,2022-10-05,0.0,0.0
+Ordinary Val,H2,3407,pv,2022-10-06,0.0,0.0
+Ordinary Val,H2,3407,pv,2022-10-07,0.0,0.0
+Ordinary Val,H2,3407,pv,2022-10-08,0.0,0.0
+Ordinary Val,H2,3407,pv,2022-10-09,0.0,0.0
+Ordinary Val,H2,3407,pv,2022-10-10,0.0,0.0
+Ordinary Val,H2,3407,pv,2022-10-11,0.0,0.0
+Ordinary Val,H2,3407,pv,2022-10-12,0.0,0.0
+Ordinary Val,H2,3407,pv,2022-10-13,0.0,0.0
+Ordinary Val,H2,3407,pv,2022-10-14,0.0,0.0
+Ordinary Val,H2,3407,pv,2022-10-15,0.0,0.0
+Ordinary Val,H2,3407,pv,2022-10-16,0.0,0.0
+Ordinary Val,H2,3407,pv,2022-10-17,0.0,0.0
+Ordinary Val,H2,3407,pv,2022-10-18,0.0,0.0
+Ordinary Val,H2,3407,pv,2022-10-19,0.0,0.0
+Ordinary Val,H2,3407,pv,2022-10-20,0.0,0.0
+Ordinary Val,H2,3407,pv,2022-10-21,0.0,0.0
+Ordinary Val,H2,3407,pv,2022-10-22,0.0,0.0
+Ordinary Val,H2,3407,pv,2022-10-23,0.0,0.0
+Ordinary Val,H2,3407,pv,2022-10-24,0.0,0.0
+Ordinary Val,H2,3407,pv,2022-10-25,0.0,0.0
+Ordinary Val,H2,3407,pv,2022-10-26,0.0,0.0
+Ordinary Val,H2,3407,pv,2022-10-27,0.0,0.0
+Ordinary Val,H2,3407,pv,2022-10-28,0.0,0.0
+Ordinary Val,H2,3407,pv,2022-10-29,0.0,0.0
+Ordinary Val,H2,3407,pv,2022-10-30,0.0,0.0
+Ordinary Val,H2,3407,pv,2022-10-31,0.0,0.0
+Ordinary Val,H2,3407,pv,2022-11-01,0.0,0.0
+Ordinary Val,H2,3407,pv,2022-11-02,0.0,0.0
+Ordinary Val,H2,3407,pv,2022-11-03,0.0,0.0
+Ordinary Val,H2,3407,pv,2022-11-04,0.0,0.0
+Ordinary Val,H2,3407,pv,2022-11-05,0.0,0.0
+Ordinary Val,H2,3407,pv,2022-11-06,0.0,0.0
+Ordinary Val,H2,3407,pv,2022-11-07,0.0,0.0
+Ordinary Val,H2,3407,pv,2022-11-08,0.0,0.0
+Ordinary Val,H2,3407,pv,2022-11-09,0.0,0.0
+Ordinary Val,H2,3407,pv,2022-11-10,0.0,0.0
+Ordinary Val,H2,3407,pv,2022-11-11,0.0,0.0
+Ordinary Val,H2,3407,pv,2022-11-12,0.0,0.0
+Ordinary Val,H2,3407,pv,2022-11-13,0.0,0.0
+Ordinary Val,H2,3407,pv,2022-11-14,0.0,0.0
+Ordinary Val,H2,3407,pv,2022-11-15,0.0,0.0
+Ordinary Val,H2,3407,pv,2022-11-16,0.0,0.0
+Ordinary Val,H2,3407,pv,2022-11-17,0.0,0.0
+Ordinary Val,H2,3407,pv,2022-11-18,0.0,0.0
+Ordinary Val,H2,3407,pv,2022-11-19,0.0,0.0
+Ordinary Val,H2,3407,pv,2022-11-20,0.0,0.0
+Ordinary Val,H2,3407,pv,2022-11-21,0.0,0.0
+Ordinary Val,H2,3407,pv,2022-11-22,0.0,0.0
+Ordinary Val,H2,3407,pv,2022-11-23,0.0,0.0
+Ordinary Val,H2,3407,pv,2022-11-24,0.0,0.0
+Ordinary Val,H2,3407,pv,2022-11-25,0.0,0.0
+Ordinary Val,H2,3407,pv,2022-11-26,0.0,0.0
+Ordinary Val,H2,3407,pv,2022-11-27,0.0,0.0
+Ordinary Val,H2,3407,wind,2022-09-21,0.0,0.0
+Ordinary Val,H2,3407,wind,2022-09-22,0.0,0.0
+Ordinary Val,H2,3407,wind,2022-09-23,0.0,0.0
+Ordinary Val,H2,3407,wind,2022-09-24,0.0,0.0
+Ordinary Val,H2,3407,wind,2022-09-25,0.0,0.0
+Ordinary Val,H2,3407,wind,2022-09-26,0.0,0.0
+Ordinary Val,H2,3407,wind,2022-09-27,0.0,0.0
+Ordinary Val,H2,3407,wind,2022-09-28,0.0,0.0
+Ordinary Val,H2,3407,wind,2022-09-29,0.0,0.0
+Ordinary Val,H2,3407,wind,2022-09-30,0.0,0.0
+Ordinary Val,H2,3407,wind,2022-10-01,0.0,0.0
+Ordinary Val,H2,3407,wind,2022-10-02,0.0,0.0
+Ordinary Val,H2,3407,wind,2022-10-03,0.0,0.0
+Ordinary Val,H2,3407,wind,2022-10-04,0.0,0.0
+Ordinary Val,H2,3407,wind,2022-10-05,0.0,0.0
+Ordinary Val,H2,3407,wind,2022-10-06,0.0,0.0
+Ordinary Val,H2,3407,wind,2022-10-07,0.0,0.0
+Ordinary Val,H2,3407,wind,2022-10-08,0.0,0.0
+Ordinary Val,H2,3407,wind,2022-10-09,0.0,0.0
+Ordinary Val,H2,3407,wind,2022-10-10,0.0,0.0
+Ordinary Val,H2,3407,wind,2022-10-11,0.0,0.0
+Ordinary Val,H2,3407,wind,2022-10-12,0.0,0.0
+Ordinary Val,H2,3407,wind,2022-10-13,0.0,0.0
+Ordinary Val,H2,3407,wind,2022-10-14,0.0,0.0
+Ordinary Val,H2,3407,wind,2022-10-15,0.0,0.0
+Ordinary Val,H2,3407,wind,2022-10-16,0.0,0.0
+Ordinary Val,H2,3407,wind,2022-10-17,0.0,0.0
+Ordinary Val,H2,3407,wind,2022-10-18,0.0,0.0
+Ordinary Val,H2,3407,wind,2022-10-19,0.0,0.0
+Ordinary Val,H2,3407,wind,2022-10-20,0.0,0.0
+Ordinary Val,H2,3407,wind,2022-10-21,0.0,0.0
+Ordinary Val,H2,3407,wind,2022-10-22,0.0,0.0
+Ordinary Val,H2,3407,wind,2022-10-23,0.0,0.0
+Ordinary Val,H2,3407,wind,2022-10-24,0.0,0.0
+Ordinary Val,H2,3407,wind,2022-10-25,0.0,0.0
+Ordinary Val,H2,3407,wind,2022-10-26,0.0,0.0
+Ordinary Val,H2,3407,wind,2022-10-27,0.0,0.0
+Ordinary Val,H2,3407,wind,2022-10-28,0.0,0.0
+Ordinary Val,H2,3407,wind,2022-10-29,0.0,0.0
+Ordinary Val,H2,3407,wind,2022-10-30,0.0,0.0
+Ordinary Val,H2,3407,wind,2022-10-31,0.0,0.0
+Ordinary Val,H2,3407,wind,2022-11-01,0.0,0.0
+Ordinary Val,H2,3407,wind,2022-11-02,0.0,0.0
+Ordinary Val,H2,3407,wind,2022-11-03,0.0,0.0
+Ordinary Val,H2,3407,wind,2022-11-04,0.0,0.0
+Ordinary Val,H2,3407,wind,2022-11-05,0.0,0.0
+Ordinary Val,H2,3407,wind,2022-11-06,0.0,0.0
+Ordinary Val,H2,3407,wind,2022-11-07,0.0,0.0
+Ordinary Val,H2,3407,wind,2022-11-08,0.0,0.0
+Ordinary Val,H2,3407,wind,2022-11-09,0.0,0.0
+Ordinary Val,H2,3407,wind,2022-11-10,0.0,0.0
+Ordinary Val,H2,3407,wind,2022-11-11,0.0,0.0
+Ordinary Val,H2,3407,wind,2022-11-12,0.0,0.0
+Ordinary Val,H2,3407,wind,2022-11-13,0.0,0.0
+Ordinary Val,H2,3407,wind,2022-11-14,0.0,0.0
+Ordinary Val,H2,3407,wind,2022-11-15,0.0,0.0
+Ordinary Val,H2,3407,wind,2022-11-16,0.0,0.0
+Ordinary Val,H2,3407,wind,2022-11-17,0.0,0.0
+Ordinary Val,H2,3407,wind,2022-11-18,0.0,0.0
+Ordinary Val,H2,3407,wind,2022-11-19,0.0,0.0
+Ordinary Val,H2,3407,wind,2022-11-20,0.0,0.0
+Ordinary Val,H2,3407,wind,2022-11-21,0.0,0.0
+Ordinary Val,H2,3407,wind,2022-11-22,0.0,0.0
+Ordinary Val,H2,3407,wind,2022-11-23,0.0,0.0
+Ordinary Val,H2,3407,wind,2022-11-24,0.0,0.0
+Ordinary Val,H2,3407,wind,2022-11-25,0.0,0.0
+Ordinary Val,H2,3407,wind,2022-11-26,0.0,0.0
+Ordinary Val,H2,3407,wind,2022-11-27,0.0,0.0
+Ordinary Val,H3-Dynamic,42,load,2022-09-21,0.035756121667390624,0.14203149171564597
+Ordinary Val,H3-Dynamic,42,load,2022-09-22,0.021294067096471424,0.12832060067625667
+Ordinary Val,H3-Dynamic,42,load,2022-09-23,0.02457142355910825,0.12251618423504289
+Ordinary Val,H3-Dynamic,42,load,2022-09-24,0.053844205957700814,0.20563483003581134
+Ordinary Val,H3-Dynamic,42,load,2022-09-25,0.05585562635656568,0.22099923278426112
+Ordinary Val,H3-Dynamic,42,load,2022-09-26,0.054786285623003805,0.21941943756793728
+Ordinary Val,H3-Dynamic,42,load,2022-09-27,0.056532144951074705,0.2086357298812259
+Ordinary Val,H3-Dynamic,42,load,2022-09-28,0.05671164752020501,0.2065407510921542
+Ordinary Val,H3-Dynamic,42,load,2022-09-29,0.05955057186164686,0.2008531994176613
+Ordinary Val,H3-Dynamic,42,load,2022-09-30,0.062035847710485745,0.22825373523898473
+Ordinary Val,H3-Dynamic,42,load,2022-10-01,0.06540210069393508,0.20924333652153862
+Ordinary Val,H3-Dynamic,42,load,2022-10-02,0.03757677902658943,0.15137400499745118
+Ordinary Val,H3-Dynamic,42,load,2022-10-03,0.03390726786737009,0.10515345727792488
+Ordinary Val,H3-Dynamic,42,load,2022-10-04,0.022280334850974838,0.12941624063213375
+Ordinary Val,H3-Dynamic,42,load,2022-10-05,0.03580547236423596,0.174739018927882
+Ordinary Val,H3-Dynamic,42,load,2022-10-06,0.03488617092955601,0.1666247582556684
+Ordinary Val,H3-Dynamic,42,load,2022-10-07,0.019705718774244287,0.12565767286866286
+Ordinary Val,H3-Dynamic,42,load,2022-10-08,0.006717169820627187,0.06124292363896391
+Ordinary Val,H3-Dynamic,42,load,2022-10-09,0.003493643407997712,0.021900074097007564
+Ordinary Val,H3-Dynamic,42,load,2022-10-10,0.017574427540439325,0.10554964083801942
+Ordinary Val,H3-Dynamic,42,load,2022-10-11,0.048923039357974415,0.18172897554538917
+Ordinary Val,H3-Dynamic,42,load,2022-10-12,0.04561832900277631,0.2061679053081211
+Ordinary Val,H3-Dynamic,42,load,2022-10-13,0.05318116340824041,0.21262382541174066
+Ordinary Val,H3-Dynamic,42,load,2022-10-14,0.053597822159972476,0.21728310883467866
+Ordinary Val,H3-Dynamic,42,load,2022-10-15,0.04380924661582287,0.20557366454754572
+Ordinary Val,H3-Dynamic,42,load,2022-10-16,0.019097242751807453,0.08961386373411322
+Ordinary Val,H3-Dynamic,42,load,2022-10-17,0.013531585706993188,0.09622227275247966
+Ordinary Val,H3-Dynamic,42,load,2022-10-18,0.043799181004749596,0.18346222516014526
+Ordinary Val,H3-Dynamic,42,load,2022-10-19,0.053163381406930166,0.20821059491334196
+Ordinary Val,H3-Dynamic,42,load,2022-10-20,0.025285573800923385,0.12498404090447715
+Ordinary Val,H3-Dynamic,42,load,2022-10-21,0.014582830212538932,0.10907046258035852
+Ordinary Val,H3-Dynamic,42,load,2022-10-22,0.010622549066966273,0.07585158378914791
+Ordinary Val,H3-Dynamic,42,load,2022-10-23,0.03865546892340488,0.18154194189694134
+Ordinary Val,H3-Dynamic,42,load,2022-10-24,0.039910070381518545,0.1837689979363249
+Ordinary Val,H3-Dynamic,42,load,2022-10-25,0.03368406465641185,0.1527901022005547
+Ordinary Val,H3-Dynamic,42,load,2022-10-26,0.016457697749445895,0.07282827203436923
+Ordinary Val,H3-Dynamic,42,load,2022-10-27,0.029398227567753496,0.1535990021429736
+Ordinary Val,H3-Dynamic,42,load,2022-10-28,0.03657701255057639,0.17421380537478492
+Ordinary Val,H3-Dynamic,42,load,2022-10-29,0.022619542721211902,0.13454371797041154
+Ordinary Val,H3-Dynamic,42,load,2022-10-30,0.0071281481660238856,0.05119863695962108
+Ordinary Val,H3-Dynamic,42,load,2022-10-31,0.0041729442248905945,0.05437275085175764
+Ordinary Val,H3-Dynamic,42,load,2022-11-01,0.006785265353806766,0.06216614289292713
+Ordinary Val,H3-Dynamic,42,load,2022-11-02,0.006512591861043536,0.06174397165352051
+Ordinary Val,H3-Dynamic,42,load,2022-11-03,0.004788650345038463,0.04062075066167413
+Ordinary Val,H3-Dynamic,42,load,2022-11-04,0.017907890215447773,0.0968912569333479
+Ordinary Val,H3-Dynamic,42,load,2022-11-05,0.04391486198067178,0.16891770822559116
+Ordinary Val,H3-Dynamic,42,load,2022-11-06,0.03697562579312638,0.16927161985951542
+Ordinary Val,H3-Dynamic,42,load,2022-11-07,0.02758056389692792,0.1538909532883223
+Ordinary Val,H3-Dynamic,42,load,2022-11-08,0.032715860928859454,0.15913069941470162
+Ordinary Val,H3-Dynamic,42,load,2022-11-09,0.022929823005675812,0.1336537133205696
+Ordinary Val,H3-Dynamic,42,load,2022-11-10,0.01657916463467911,0.11199646214046205
+Ordinary Val,H3-Dynamic,42,load,2022-11-11,0.04586730171823154,0.19076951863372038
+Ordinary Val,H3-Dynamic,42,load,2022-11-12,0.04124027027577935,0.14830506270336324
+Ordinary Val,H3-Dynamic,42,load,2022-11-13,0.004131456054386141,0.02518588004987284
+Ordinary Val,H3-Dynamic,42,load,2022-11-14,0.00971486925545405,0.06520740802716496
+Ordinary Val,H3-Dynamic,42,load,2022-11-15,0.005488050168869905,0.04265581668963142
+Ordinary Val,H3-Dynamic,42,load,2022-11-16,0.015140904121449755,0.08908286443586606
+Ordinary Val,H3-Dynamic,42,load,2022-11-17,0.029774499910190426,0.14129378212004365
+Ordinary Val,H3-Dynamic,42,load,2022-11-18,0.012370706884509908,0.07951458922314328
+Ordinary Val,H3-Dynamic,42,load,2022-11-19,0.015721041545532416,0.11019313541454677
+Ordinary Val,H3-Dynamic,42,load,2022-11-20,0.006372522130282709,0.04569885345333999
+Ordinary Val,H3-Dynamic,42,load,2022-11-21,0.027015439751065493,0.1387820673696122
+Ordinary Val,H3-Dynamic,42,load,2022-11-22,0.01058705059517744,0.07165845963464135
+Ordinary Val,H3-Dynamic,42,load,2022-11-23,0.011141959526547743,0.07771501235570594
+Ordinary Val,H3-Dynamic,42,load,2022-11-24,0.0046039503196351585,0.028550897063132023
+Ordinary Val,H3-Dynamic,42,load,2022-11-25,0.0075224238023129195,0.07109638207246077
+Ordinary Val,H3-Dynamic,42,load,2022-11-26,0.0027248156004323347,0.02650588865210217
+Ordinary Val,H3-Dynamic,42,load,2022-11-27,0.004863726207038042,0.032466602071627076
+Ordinary Val,H3-Dynamic,42,pv,2022-09-21,0.11330578723991779,0.0005415044691117199
+Ordinary Val,H3-Dynamic,42,pv,2022-09-22,0.0704337491098088,0.0005129687665401699
+Ordinary Val,H3-Dynamic,42,pv,2022-09-23,0.0542736098482425,0.0006226899936534277
+Ordinary Val,H3-Dynamic,42,pv,2022-09-24,0.11845612139792497,0.0007044327583610721
+Ordinary Val,H3-Dynamic,42,pv,2022-09-25,0.13811981727959746,0.0005256404952394553
+Ordinary Val,H3-Dynamic,42,pv,2022-09-26,0.14843675807073753,0.00043001989004443455
+Ordinary Val,H3-Dynamic,42,pv,2022-09-27,0.1515831131613925,0.00033140742270504597
+Ordinary Val,H3-Dynamic,42,pv,2022-09-28,0.15396626786578835,0.0003565589141619013
+Ordinary Val,H3-Dynamic,42,pv,2022-09-29,0.1531663151190656,0.00035055313241210735
+Ordinary Val,H3-Dynamic,42,pv,2022-09-30,0.17567615897525887,0.0003710012890454124
+Ordinary Val,H3-Dynamic,42,pv,2022-10-01,0.10661063142843229,0.0006241125007640634
+Ordinary Val,H3-Dynamic,42,pv,2022-10-02,0.10716904954864007,0.0006986595716061403
+Ordinary Val,H3-Dynamic,42,pv,2022-10-03,0.01914916428713173,0.0014575951010403828
+Ordinary Val,H3-Dynamic,42,pv,2022-10-04,0.015458334400271565,0.0010690012839656537
+Ordinary Val,H3-Dynamic,42,pv,2022-10-05,0.019982343066273466,0.001315138889183583
+Ordinary Val,H3-Dynamic,42,pv,2022-10-06,0.020094847377116764,0.0011872958962826606
+Ordinary Val,H3-Dynamic,42,pv,2022-10-07,0.0308434634066958,0.0008877581716312559
+Ordinary Val,H3-Dynamic,42,pv,2022-10-08,0.014565649986039446,0.0005001229118362056
+Ordinary Val,H3-Dynamic,42,pv,2022-10-09,0.0023589389467590085,0.00047853385801693377
+Ordinary Val,H3-Dynamic,42,pv,2022-10-10,0.01285999930076232,0.0010008821512440807
+Ordinary Val,H3-Dynamic,42,pv,2022-10-11,0.03637931528907664,0.0013088790448926241
+Ordinary Val,H3-Dynamic,42,pv,2022-10-12,0.07440092753055408,0.0007020093620920992
+Ordinary Val,H3-Dynamic,42,pv,2022-10-13,0.07912661483027576,0.0008617561566054725
+Ordinary Val,H3-Dynamic,42,pv,2022-10-14,0.10481641913717867,0.0008219344371776337
+Ordinary Val,H3-Dynamic,42,pv,2022-10-15,0.06490275291071834,0.0006740176847133774
+Ordinary Val,H3-Dynamic,42,pv,2022-10-16,0.013275951196723632,0.0010407789326153083
+Ordinary Val,H3-Dynamic,42,pv,2022-10-17,0.01318173875504879,0.0005828981138381223
+Ordinary Val,H3-Dynamic,42,pv,2022-10-18,0.0225534961160062,0.0012678419417393404
+Ordinary Val,H3-Dynamic,42,pv,2022-10-19,0.05939249294851816,0.001198755816312245
+Ordinary Val,H3-Dynamic,42,pv,2022-10-20,0.07172175971129051,0.0006691027155908907
+Ordinary Val,H3-Dynamic,42,pv,2022-10-21,0.0396049448263969,0.0004663359033208338
+Ordinary Val,H3-Dynamic,42,pv,2022-10-22,0.01818508270930267,0.0006041918553386142
+Ordinary Val,H3-Dynamic,42,pv,2022-10-23,0.024314618812872408,0.0011872694755065045
+Ordinary Val,H3-Dynamic,42,pv,2022-10-24,0.03544848357451384,0.001230630512033866
+Ordinary Val,H3-Dynamic,42,pv,2022-10-25,0.06801236927041913,0.000935040374219339
+Ordinary Val,H3-Dynamic,42,pv,2022-10-26,0.019785454221865166,0.0009286664196734311
+Ordinary Val,H3-Dynamic,42,pv,2022-10-27,0.01649638285667824,0.0012773755048571425
+Ordinary Val,H3-Dynamic,42,pv,2022-10-28,0.019041161968864403,0.0013650575863138666
+Ordinary Val,H3-Dynamic,42,pv,2022-10-29,0.01651310430422071,0.0011192083835610107
+Ordinary Val,H3-Dynamic,42,pv,2022-10-30,0.01054695795743649,0.0005505258825770402
+Ordinary Val,H3-Dynamic,42,pv,2022-10-31,0.010458756404179256,0.000271872183657272
+Ordinary Val,H3-Dynamic,42,pv,2022-11-01,0.009364767719006295,0.00045033363845853645
+Ordinary Val,H3-Dynamic,42,pv,2022-11-02,0.007184513900944995,0.00047347488465494895
+Ordinary Val,H3-Dynamic,42,pv,2022-11-03,0.0029092329965261965,0.0005967822420718806
+Ordinary Val,H3-Dynamic,42,pv,2022-11-04,0.008975759877893485,0.001351727346742874
+Ordinary Val,H3-Dynamic,42,pv,2022-11-05,0.015763774351224356,0.0015747131455248354
+Ordinary Val,H3-Dynamic,42,pv,2022-11-06,0.017518117146420025,0.001392594408562298
+Ordinary Val,H3-Dynamic,42,pv,2022-11-07,0.016131376998865028,0.0011776843239576598
+Ordinary Val,H3-Dynamic,42,pv,2022-11-08,0.023205026064123717,0.0013323679577414132
+Ordinary Val,H3-Dynamic,42,pv,2022-11-09,0.023482944584287232,0.0008646418568726417
+Ordinary Val,H3-Dynamic,42,pv,2022-11-10,0.01579964707095869,0.0008324830680051825
+Ordinary Val,H3-Dynamic,42,pv,2022-11-11,0.024710416605337147,0.0012729966495689995
+Ordinary Val,H3-Dynamic,42,pv,2022-11-12,0.00636425687726209,0.0020115091606983473
+Ordinary Val,H3-Dynamic,42,pv,2022-11-13,0.002607782742919416,0.0005227175570584758
+Ordinary Val,H3-Dynamic,42,pv,2022-11-14,0.0048591885175138785,0.0007682743472523187
+Ordinary Val,H3-Dynamic,42,pv,2022-11-15,0.00429379507205783,0.0005479321132842457
+Ordinary Val,H3-Dynamic,42,pv,2022-11-16,0.0073802416890190875,0.0011192843941310706
+Ordinary Val,H3-Dynamic,42,pv,2022-11-17,0.012030556342131779,0.0014599720144572118
+Ordinary Val,H3-Dynamic,42,pv,2022-11-18,0.005589189099313726,0.0010100173772356479
+Ordinary Val,H3-Dynamic,42,pv,2022-11-19,0.010012177786850408,0.001053918784279327
+Ordinary Val,H3-Dynamic,42,pv,2022-11-20,0.002500009383029072,0.0008224925663743178
+Ordinary Val,H3-Dynamic,42,pv,2022-11-21,0.008426476587240965,0.0017786969603833165
+Ordinary Val,H3-Dynamic,42,pv,2022-11-22,0.00522493495746483,0.0009342731346142013
+Ordinary Val,H3-Dynamic,42,pv,2022-11-23,0.0062464205056365655,0.0009222240964734176
+Ordinary Val,H3-Dynamic,42,pv,2022-11-24,0.0032405548758373147,0.0005312948786066898
+Ordinary Val,H3-Dynamic,42,pv,2022-11-25,0.005990018744988167,0.0007060807030839446
+Ordinary Val,H3-Dynamic,42,pv,2022-11-26,0.001377071709933768,0.0004141022839983173
+Ordinary Val,H3-Dynamic,42,pv,2022-11-27,0.002681754002426053,0.0005923223626187077
+Ordinary Val,H3-Dynamic,42,wind,2022-09-21,0.14751971021153212,0.06504342413202316
+Ordinary Val,H3-Dynamic,42,wind,2022-09-22,0.11172954017221766,0.050630746830203445
+Ordinary Val,H3-Dynamic,42,wind,2022-09-23,0.09621723803281394,0.05502534464821057
+Ordinary Val,H3-Dynamic,42,wind,2022-09-24,0.162569762839322,0.09673440283070403
+Ordinary Val,H3-Dynamic,42,wind,2022-09-25,0.17029945776145947,0.09201949000820284
+Ordinary Val,H3-Dynamic,42,wind,2022-09-26,0.17681269572334563,0.08190017281139485
+Ordinary Val,H3-Dynamic,42,wind,2022-09-27,0.18187301143505494,0.07082195371241734
+Ordinary Val,H3-Dynamic,42,wind,2022-09-28,0.18486529042437563,0.06698909938723072
+Ordinary Val,H3-Dynamic,42,wind,2022-09-29,0.18654237713630534,0.06873518981982069
+Ordinary Val,H3-Dynamic,42,wind,2022-09-30,0.19962976664477086,0.07124096543541951
+Ordinary Val,H3-Dynamic,42,wind,2022-10-01,0.13131377312681955,0.0677756473710236
+Ordinary Val,H3-Dynamic,42,wind,2022-10-02,0.14807268038022484,0.06890877935098023
+Ordinary Val,H3-Dynamic,42,wind,2022-10-03,0.04120853783405818,0.07766692921381516
+Ordinary Val,H3-Dynamic,42,wind,2022-10-04,0.043617243005766373,0.044124147200939934
+Ordinary Val,H3-Dynamic,42,wind,2022-10-05,0.050606315351374005,0.06288915611818481
+Ordinary Val,H3-Dynamic,42,wind,2022-10-06,0.047750696150526954,0.06947663218011704
+Ordinary Val,H3-Dynamic,42,wind,2022-10-07,0.06827857466936452,0.02494481101470566
+Ordinary Val,H3-Dynamic,42,wind,2022-10-08,0.038906931728024605,0.005529535069556603
+Ordinary Val,H3-Dynamic,42,wind,2022-10-09,0.008494628670311814,0.005143295988191839
+Ordinary Val,H3-Dynamic,42,wind,2022-10-10,0.037400004162207436,0.0266837762333972
+Ordinary Val,H3-Dynamic,42,wind,2022-10-11,0.07871638402752044,0.09684896620410575
+Ordinary Val,H3-Dynamic,42,wind,2022-10-12,0.11925046894882062,0.08814742661233735
+Ordinary Val,H3-Dynamic,42,wind,2022-10-13,0.12398033402190604,0.1056493852871325
+Ordinary Val,H3-Dynamic,42,wind,2022-10-14,0.14510651734631758,0.09605787421927095
+Ordinary Val,H3-Dynamic,42,wind,2022-10-15,0.11044322763981515,0.07561272672164135
+Ordinary Val,H3-Dynamic,42,wind,2022-10-16,0.03671288911592502,0.03539813264738135
+Ordinary Val,H3-Dynamic,42,wind,2022-10-17,0.037378290968197565,0.024520627000048614
+Ordinary Val,H3-Dynamic,42,wind,2022-10-18,0.05541184901914175,0.08404784306220009
+Ordinary Val,H3-Dynamic,42,wind,2022-10-19,0.10439562410932392,0.10556265795759359
+Ordinary Val,H3-Dynamic,42,wind,2022-10-20,0.10576690741749033,0.03993408500486657
+Ordinary Val,H3-Dynamic,42,wind,2022-10-21,0.08085645492648556,0.033971349237297846
+Ordinary Val,H3-Dynamic,42,wind,2022-10-22,0.04899278111344324,0.013479549385829096
+Ordinary Val,H3-Dynamic,42,wind,2022-10-23,0.060078057493648786,0.07504428697394327
+Ordinary Val,H3-Dynamic,42,wind,2022-10-24,0.075771872094071,0.07438352478944539
+Ordinary Val,H3-Dynamic,42,wind,2022-10-25,0.11291446109735535,0.06729936238806718
+Ordinary Val,H3-Dynamic,42,wind,2022-10-26,0.03924008679321414,0.020193614222613458
+Ordinary Val,H3-Dynamic,42,wind,2022-10-27,0.04484866415194696,0.0498322584157124
+Ordinary Val,H3-Dynamic,42,wind,2022-10-28,0.04696516421418304,0.06553000894169149
+Ordinary Val,H3-Dynamic,42,wind,2022-10-29,0.04254166799501776,0.02957425561725216
+Ordinary Val,H3-Dynamic,42,wind,2022-10-30,0.028525695721228084,0.005895968278025604
+Ordinary Val,H3-Dynamic,42,wind,2022-10-31,0.03017834983196105,0.00471521175204972
+Ordinary Val,H3-Dynamic,42,wind,2022-11-01,0.03023543316279897,0.006546621397976528
+Ordinary Val,H3-Dynamic,42,wind,2022-11-02,0.021707989901758606,0.008762419945914885
+Ordinary Val,H3-Dynamic,42,wind,2022-11-03,0.011310159681339148,0.005446856834397049
+Ordinary Val,H3-Dynamic,42,wind,2022-11-04,0.027055948751361393,0.020054396008265356
+Ordinary Val,H3-Dynamic,42,wind,2022-11-05,0.03792587543513299,0.07964814770169462
+Ordinary Val,H3-Dynamic,42,wind,2022-11-06,0.041146190724281745,0.06995308372451478
+Ordinary Val,H3-Dynamic,42,wind,2022-11-07,0.039878371181419264,0.04528279989284856
+Ordinary Val,H3-Dynamic,42,wind,2022-11-08,0.056205264654764844,0.05342916289531094
+Ordinary Val,H3-Dynamic,42,wind,2022-11-09,0.05703122876502016,0.03376284584137633
+Ordinary Val,H3-Dynamic,42,wind,2022-11-10,0.04363102161909862,0.022632614344659206
+Ordinary Val,H3-Dynamic,42,wind,2022-11-11,0.05840112682005734,0.08507280995062501
+Ordinary Val,H3-Dynamic,42,wind,2022-11-12,0.01329119047988824,0.056209286325026885
+Ordinary Val,H3-Dynamic,42,wind,2022-11-13,0.00900826068583552,0.003926567106716366
+Ordinary Val,H3-Dynamic,42,wind,2022-11-14,0.015865858178210072,0.009286454596927627
+Ordinary Val,H3-Dynamic,42,wind,2022-11-15,0.01435274448101537,0.007583535656684093
+Ordinary Val,H3-Dynamic,42,wind,2022-11-16,0.022065450798884768,0.019059530883480936
+Ordinary Val,H3-Dynamic,42,wind,2022-11-17,0.030950899980478737,0.04641114057500344
+Ordinary Val,H3-Dynamic,42,wind,2022-11-18,0.01733824337698811,0.007016117646814543
+Ordinary Val,H3-Dynamic,42,wind,2022-11-19,0.029382373407208465,0.018292666069920503
+Ordinary Val,H3-Dynamic,42,wind,2022-11-20,0.009982214184876001,0.008746656380684274
+Ordinary Val,H3-Dynamic,42,wind,2022-11-21,0.02206493473813141,0.04030487115067627
+Ordinary Val,H3-Dynamic,42,wind,2022-11-22,0.01599174286444,0.009325570428810563
+Ordinary Val,H3-Dynamic,42,wind,2022-11-23,0.0189611381944147,0.015087839301900153
+Ordinary Val,H3-Dynamic,42,wind,2022-11-24,0.01057156275989286,0.004385738732216629
+Ordinary Val,H3-Dynamic,42,wind,2022-11-25,0.01818338029075073,0.010408189672856805
+Ordinary Val,H3-Dynamic,42,wind,2022-11-26,0.005641820039556185,0.0066876523308432734
+Ordinary Val,H3-Dynamic,42,wind,2022-11-27,0.009028117329433535,0.006883479842007707
+Ordinary Val,H3-Dynamic,3407,load,2022-09-21,0.0008405151291295128,0.09754450994491747
+Ordinary Val,H3-Dynamic,3407,load,2022-09-22,0.0004709953795700606,0.0884277593333031
+Ordinary Val,H3-Dynamic,3407,load,2022-09-23,0.00043675359729266277,0.07143854005087645
+Ordinary Val,H3-Dynamic,3407,load,2022-09-24,0.0008732392299206623,0.11731394430638932
+Ordinary Val,H3-Dynamic,3407,load,2022-09-25,0.0008912295156786295,0.12292174740296516
+Ordinary Val,H3-Dynamic,3407,load,2022-09-26,0.0009433252005505401,0.11890438001485895
+Ordinary Val,H3-Dynamic,3407,load,2022-09-27,0.0010140684485484951,0.1147226575190778
+Ordinary Val,H3-Dynamic,3407,load,2022-09-28,0.0010058864974719682,0.10866598292698118
+Ordinary Val,H3-Dynamic,3407,load,2022-09-29,0.0010003625742354204,0.10565405120401784
+Ordinary Val,H3-Dynamic,3407,load,2022-09-30,0.0010761198864403343,0.11779905262834489
+Ordinary Val,H3-Dynamic,3407,load,2022-10-01,0.0007186771713529762,0.10756686776510513
+Ordinary Val,H3-Dynamic,3407,load,2022-10-02,0.0007553765807918003,0.08431482614305806
+Ordinary Val,H3-Dynamic,3407,load,2022-10-03,0.0001773150841799899,0.04918065680177805
+Ordinary Val,H3-Dynamic,3407,load,2022-10-04,0.0002033108459747584,0.050539311002923595
+Ordinary Val,H3-Dynamic,3407,load,2022-10-05,0.0002864042457835109,0.06891283257824661
+Ordinary Val,H3-Dynamic,3407,load,2022-10-06,0.0002729208221291716,0.06661212738968052
+Ordinary Val,H3-Dynamic,3407,load,2022-10-07,0.0003779436433271905,0.07730606421669356
+Ordinary Val,H3-Dynamic,3407,load,2022-10-08,0.00017391889819971272,0.040397326693115805
+Ordinary Val,H3-Dynamic,3407,load,2022-10-09,6.236150436833805e-05,0.014433049913985524
+Ordinary Val,H3-Dynamic,3407,load,2022-10-10,0.00017220600339484143,0.042006826092527864
+Ordinary Val,H3-Dynamic,3407,load,2022-10-11,0.00041643746765136416,0.08842843029489031
+Ordinary Val,H3-Dynamic,3407,load,2022-10-12,0.00062590352298378,0.11206496784400992
+Ordinary Val,H3-Dynamic,3407,load,2022-10-13,0.0006249394593352899,0.11055949454169091
+Ordinary Val,H3-Dynamic,3407,load,2022-10-14,0.0007656322817946504,0.11457554531435278
+Ordinary Val,H3-Dynamic,3407,load,2022-10-15,0.0005266728354494104,0.10310226785933484
+Ordinary Val,H3-Dynamic,3407,load,2022-10-16,0.00021442955163007563,0.05145425503058018
+Ordinary Val,H3-Dynamic,3407,load,2022-10-17,0.00016579097515982463,0.04113858025488214
+Ordinary Val,H3-Dynamic,3407,load,2022-10-18,0.00031350612896792127,0.07408060864538328
+Ordinary Val,H3-Dynamic,3407,load,2022-10-19,0.0005651455343506531,0.10684160537552394
+Ordinary Val,H3-Dynamic,3407,load,2022-10-20,0.0006006074217082893,0.0893696994893053
+Ordinary Val,H3-Dynamic,3407,load,2022-10-21,0.0003263457033140645,0.0694396948684938
+Ordinary Val,H3-Dynamic,3407,load,2022-10-22,0.00021600762400181365,0.04791807491805877
+Ordinary Val,H3-Dynamic,3407,load,2022-10-23,0.0002926081143736482,0.07026939948454874
+Ordinary Val,H3-Dynamic,3407,load,2022-10-24,0.0004006633511684219,0.08600229765460587
+Ordinary Val,H3-Dynamic,3407,load,2022-10-25,0.0005915770095556125,0.09458463634301267
+Ordinary Val,H3-Dynamic,3407,load,2022-10-26,0.0001428864263768612,0.03588468927999321
+Ordinary Val,H3-Dynamic,3407,load,2022-10-27,0.00023985818128436807,0.05886320502175466
+Ordinary Val,H3-Dynamic,3407,load,2022-10-28,0.00026560063616235387,0.06605851173813053
+Ordinary Val,H3-Dynamic,3407,load,2022-10-29,0.00024805204798425027,0.05927708748052356
+Ordinary Val,H3-Dynamic,3407,load,2022-10-30,0.0001708271666158437,0.03734963217396952
+Ordinary Val,H3-Dynamic,3407,load,2022-10-31,0.00012970962964361068,0.030857183020299595
+Ordinary Val,H3-Dynamic,3407,load,2022-11-01,0.00015066061334416492,0.0342058028210584
+Ordinary Val,H3-Dynamic,3407,load,2022-11-02,0.00010163635234265791,0.026011934114102565
+Ordinary Val,H3-Dynamic,3407,load,2022-11-03,8.852045427450201e-05,0.021757485372641706
+Ordinary Val,H3-Dynamic,3407,load,2022-11-04,0.00015390451791875596,0.037019530955987236
+Ordinary Val,H3-Dynamic,3407,load,2022-11-05,0.0002360382534890643,0.06056785393822586
+Ordinary Val,H3-Dynamic,3407,load,2022-11-06,0.00025169366895222303,0.06300490606733095
+Ordinary Val,H3-Dynamic,3407,load,2022-11-07,0.00023768685338560852,0.05955974177700056
+Ordinary Val,H3-Dynamic,3407,load,2022-11-08,0.0003196494554450155,0.07222539547852282
+Ordinary Val,H3-Dynamic,3407,load,2022-11-09,0.000289358193931523,0.06525081740025487
+Ordinary Val,H3-Dynamic,3407,load,2022-11-10,0.0002179956549880774,0.05220783051455266
+Ordinary Val,H3-Dynamic,3407,load,2022-11-11,0.00031525835434653265,0.07602146923428423
+Ordinary Val,H3-Dynamic,3407,load,2022-11-12,0.00015480629006529045,0.04352828259161528
+Ordinary Val,H3-Dynamic,3407,load,2022-11-13,5.2723018524055604e-05,0.013214780356452018
+Ordinary Val,H3-Dynamic,3407,load,2022-11-14,9.307275799553482e-05,0.02343768513941041
+Ordinary Val,H3-Dynamic,3407,load,2022-11-15,8.8103382466057e-05,0.02105134381629532
+Ordinary Val,H3-Dynamic,3407,load,2022-11-16,0.0001338836783413264,0.033515162428150454
+Ordinary Val,H3-Dynamic,3407,load,2022-11-17,0.00019378700697109775,0.04953043243448611
+Ordinary Val,H3-Dynamic,3407,load,2022-11-18,0.00014818924072220493,0.03570155204783047
+Ordinary Val,H3-Dynamic,3407,load,2022-11-19,0.00017451123333653968,0.04433956787346536
+Ordinary Val,H3-Dynamic,3407,load,2022-11-20,7.926269988729229e-05,0.020249437893994623
+Ordinary Val,H3-Dynamic,3407,load,2022-11-21,0.00015849073915104843,0.04298722416813399
+Ordinary Val,H3-Dynamic,3407,load,2022-11-22,0.0001179913136566208,0.029496681356544156
+Ordinary Val,H3-Dynamic,3407,load,2022-11-23,0.00011420012787523477,0.02959730784709458
+Ordinary Val,H3-Dynamic,3407,load,2022-11-24,7.926502150358816e-05,0.01799828038102592
+Ordinary Val,H3-Dynamic,3407,load,2022-11-25,0.00012184725265676395,0.03134162217328332
+Ordinary Val,H3-Dynamic,3407,load,2022-11-26,4.842868151598621e-05,0.011807298579948703
+Ordinary Val,H3-Dynamic,3407,load,2022-11-27,5.5963161872883396e-05,0.013459867259983499
+Ordinary Val,H3-Dynamic,3407,pv,2022-09-21,0.02588799256993542,0.001212650241487883
+Ordinary Val,H3-Dynamic,3407,pv,2022-09-22,0.021389845726755802,0.0011471198977676222
+Ordinary Val,H3-Dynamic,3407,pv,2022-09-23,0.01771619971807706,0.000895165158239012
+Ordinary Val,H3-Dynamic,3407,pv,2022-09-24,0.04025014781062634,0.0011380329568327905
+Ordinary Val,H3-Dynamic,3407,pv,2022-09-25,0.04894348382861648,0.0013345876848574717
+Ordinary Val,H3-Dynamic,3407,pv,2022-09-26,0.04474297275833557,0.0012762189316147105
+Ordinary Val,H3-Dynamic,3407,pv,2022-09-27,0.03750329866818374,0.0011567357372624203
+Ordinary Val,H3-Dynamic,3407,pv,2022-09-28,0.03658832110343282,0.0013449968946720623
+Ordinary Val,H3-Dynamic,3407,pv,2022-09-29,0.03321488497999062,0.0013906833472502507
+Ordinary Val,H3-Dynamic,3407,pv,2022-09-30,0.048144811242996625,0.001427485599858934
+Ordinary Val,H3-Dynamic,3407,pv,2022-10-01,0.045886462907004384,0.0012594286890598638
+Ordinary Val,H3-Dynamic,3407,pv,2022-10-02,0.021579855582895463,0.0008533212627752213
+Ordinary Val,H3-Dynamic,3407,pv,2022-10-03,0.01679926912016805,0.001848152881608181
+Ordinary Val,H3-Dynamic,3407,pv,2022-10-04,0.022254609343226855,0.0005996471069699458
+Ordinary Val,H3-Dynamic,3407,pv,2022-10-05,0.0358683783316664,0.0009430246154873793
+Ordinary Val,H3-Dynamic,3407,pv,2022-10-06,0.03651626351862926,0.0011332172122091716
+Ordinary Val,H3-Dynamic,3407,pv,2022-10-07,0.02403696989951806,0.0009372320898446834
+Ordinary Val,H3-Dynamic,3407,pv,2022-10-08,0.00842189140456725,0.00045692497261505945
+Ordinary Val,H3-Dynamic,3407,pv,2022-10-09,0.003441653971877898,0.0003698709451374303
+Ordinary Val,H3-Dynamic,3407,pv,2022-10-10,0.015698557747680014,0.0004639604999262708
+Ordinary Val,H3-Dynamic,3407,pv,2022-10-11,0.044783590979217656,0.0010623352529011648
+Ordinary Val,H3-Dynamic,3407,pv,2022-10-12,0.04429639297685123,0.0012603736257452596
+Ordinary Val,H3-Dynamic,3407,pv,2022-10-13,0.04960927328393394,0.0013112962168624685
+Ordinary Val,H3-Dynamic,3407,pv,2022-10-14,0.04701967507315427,0.0013623460279026014
+Ordinary Val,H3-Dynamic,3407,pv,2022-10-15,0.04029520283566646,0.0011228163579188677
+Ordinary Val,H3-Dynamic,3407,pv,2022-10-16,0.017934649588092575,0.0009997009592604043
+Ordinary Val,H3-Dynamic,3407,pv,2022-10-17,0.01310240085554217,0.0006003885377501639
+Ordinary Val,H3-Dynamic,3407,pv,2022-10-18,0.04372816061078484,0.0009252608652149686
+Ordinary Val,H3-Dynamic,3407,pv,2022-10-19,0.04844393020007996,0.0014511922962607189
+Ordinary Val,H3-Dynamic,3407,pv,2022-10-20,0.027267144558684106,0.001248725109234815
+Ordinary Val,H3-Dynamic,3407,pv,2022-10-21,0.015920060670211372,0.0005362277167883923
+Ordinary Val,H3-Dynamic,3407,pv,2022-10-22,0.010756376379044778,0.0006381526271705716
+Ordinary Val,H3-Dynamic,3407,pv,2022-10-23,0.039798100062306385,0.0008037043823618654
+Ordinary Val,H3-Dynamic,3407,pv,2022-10-24,0.03584885427348099,0.0011916502577152773
+Ordinary Val,H3-Dynamic,3407,pv,2022-10-25,0.02447428614077486,0.0014006355172641537
+Ordinary Val,H3-Dynamic,3407,pv,2022-10-26,0.009626334341732193,0.0009570700781221916
+Ordinary Val,H3-Dynamic,3407,pv,2022-10-27,0.02847042037063362,0.0007489523574889997
+Ordinary Val,H3-Dynamic,3407,pv,2022-10-28,0.03687584253028233,0.0010035093271253534
+Ordinary Val,H3-Dynamic,3407,pv,2022-10-29,0.02506388494058942,0.0010854475250299583
+Ordinary Val,H3-Dynamic,3407,pv,2022-10-30,0.009251625895359399,0.00046384637901884795
+Ordinary Val,H3-Dynamic,3407,pv,2022-10-31,0.007202043313638085,0.00021521114357570586
+Ordinary Val,H3-Dynamic,3407,pv,2022-11-01,0.008866511688658154,0.00030064592251502205
+Ordinary Val,H3-Dynamic,3407,pv,2022-11-02,0.008921237108365954,0.00033143361443475834
+Ordinary Val,H3-Dynamic,3407,pv,2022-11-03,0.007862639750462091,0.0004040751491278263
+Ordinary Val,H3-Dynamic,3407,pv,2022-11-04,0.014505537952180646,0.000670287206917727
+Ordinary Val,H3-Dynamic,3407,pv,2022-11-05,0.04496321899375026,0.0009586473064901791
+Ordinary Val,H3-Dynamic,3407,pv,2022-11-06,0.0385466987360716,0.001247284336825802
+Ordinary Val,H3-Dynamic,3407,pv,2022-11-07,0.029413098679516723,0.0010011527677848365
+Ordinary Val,H3-Dynamic,3407,pv,2022-11-08,0.027337954750881695,0.0010972753398384063
+Ordinary Val,H3-Dynamic,3407,pv,2022-11-09,0.021012711799297427,0.0008102084203719766
+Ordinary Val,H3-Dynamic,3407,pv,2022-11-10,0.0166414639142402,0.0007783360967781813
+Ordinary Val,H3-Dynamic,3407,pv,2022-11-11,0.04352089992941386,0.0007311481917181841
+Ordinary Val,H3-Dynamic,3407,pv,2022-11-12,0.035110655284307735,0.0012573694081491444
+Ordinary Val,H3-Dynamic,3407,pv,2022-11-13,0.00389097417333096,0.00011410986729164856
+Ordinary Val,H3-Dynamic,3407,pv,2022-11-14,0.008345811490220912,0.0002035183813357676
+Ordinary Val,H3-Dynamic,3407,pv,2022-11-15,0.007138620735882197,0.0003976281967476858
+Ordinary Val,H3-Dynamic,3407,pv,2022-11-16,0.014481651095891354,0.0006904217316926531
+Ordinary Val,H3-Dynamic,3407,pv,2022-11-17,0.03022796114244953,0.0009165098979512309
+Ordinary Val,H3-Dynamic,3407,pv,2022-11-18,0.017178552299767225,0.0006645121502697887
+Ordinary Val,H3-Dynamic,3407,pv,2022-11-19,0.018151007876260408,0.0005734577067208758
+Ordinary Val,H3-Dynamic,3407,pv,2022-11-20,0.007786789466706004,0.000465660965525481
+Ordinary Val,H3-Dynamic,3407,pv,2022-11-21,0.030643307482113732,0.0008461387069082315
+Ordinary Val,H3-Dynamic,3407,pv,2022-11-22,0.014210964354217913,0.0006702311301276936
+Ordinary Val,H3-Dynamic,3407,pv,2022-11-23,0.01240933732448667,0.0005781084428108592
+Ordinary Val,H3-Dynamic,3407,pv,2022-11-24,0.00567554280971193,0.00030039480473340453
+Ordinary Val,H3-Dynamic,3407,pv,2022-11-25,0.012737196002906702,0.00041674241570748
+Ordinary Val,H3-Dynamic,3407,pv,2022-11-26,0.004485671030267951,0.0002449791804426722
+Ordinary Val,H3-Dynamic,3407,pv,2022-11-27,0.004443806902994915,0.00022850393631320586
+Ordinary Val,H3-Dynamic,3407,wind,2022-09-21,0.03410758039275058,0.010313960287269119
+Ordinary Val,H3-Dynamic,3407,wind,2022-09-22,0.030775465880037406,0.008742786186547795
+Ordinary Val,H3-Dynamic,3407,wind,2022-09-23,0.033932131551167886,0.008168869442124665
+Ordinary Val,H3-Dynamic,3407,wind,2022-09-24,0.04808014694444008,0.013486895910268753
+Ordinary Val,H3-Dynamic,3407,wind,2022-09-25,0.050509708779094775,0.014066933215049968
+Ordinary Val,H3-Dynamic,3407,wind,2022-09-26,0.05331748827657965,0.013964248911725851
+Ordinary Val,H3-Dynamic,3407,wind,2022-09-27,0.051926189185186246,0.013390414374331382
+Ordinary Val,H3-Dynamic,3407,wind,2022-09-28,0.04394195107034377,0.011872197413062247
+Ordinary Val,H3-Dynamic,3407,wind,2022-09-29,0.04289546053838236,0.011278158503513217
+Ordinary Val,H3-Dynamic,3407,wind,2022-09-30,0.05560692014519925,0.014240967816748488
+Ordinary Val,H3-Dynamic,3407,wind,2022-10-01,0.04543918488010778,0.011086694337321797
+Ordinary Val,H3-Dynamic,3407,wind,2022-10-02,0.03974680586704265,0.010045387143271677
+Ordinary Val,H3-Dynamic,3407,wind,2022-10-03,0.02229942712180808,0.003596809783940079
+Ordinary Val,H3-Dynamic,3407,wind,2022-10-04,0.020682352016473893,0.006184402922061704
+Ordinary Val,H3-Dynamic,3407,wind,2022-10-05,0.02524196723771976,0.008084288080803578
+Ordinary Val,H3-Dynamic,3407,wind,2022-10-06,0.020627609750074462,0.007449835020781488
+Ordinary Val,H3-Dynamic,3407,wind,2022-10-07,0.023304540444450753,0.00760097078755118
+Ordinary Val,H3-Dynamic,3407,wind,2022-10-08,0.01219794577075686,0.0036557556316562144
+Ordinary Val,H3-Dynamic,3407,wind,2022-10-09,0.005707564170878558,0.0010615893905589324
+Ordinary Val,H3-Dynamic,3407,wind,2022-10-10,0.013476880270473612,0.004675544981718583
+Ordinary Val,H3-Dynamic,3407,wind,2022-10-11,0.028187643019226744,0.010146549184892887
+Ordinary Val,H3-Dynamic,3407,wind,2022-10-12,0.04286202231807081,0.012828716236704642
+Ordinary Val,H3-Dynamic,3407,wind,2022-10-13,0.04370743607962359,0.012671640062232389
+Ordinary Val,H3-Dynamic,3407,wind,2022-10-14,0.05348173658693433,0.013788737456562348
+Ordinary Val,H3-Dynamic,3407,wind,2022-10-15,0.042632301921010744,0.011212611246460835
+Ordinary Val,H3-Dynamic,3407,wind,2022-10-16,0.016703723936935647,0.0037994158635828827
+Ordinary Val,H3-Dynamic,3407,wind,2022-10-17,0.02133327305929692,0.005461354206693022
+Ordinary Val,H3-Dynamic,3407,wind,2022-10-18,0.026747920508695438,0.009209315626922574
+Ordinary Val,H3-Dynamic,3407,wind,2022-10-19,0.03919680875931712,0.012265393461907395
+Ordinary Val,H3-Dynamic,3407,wind,2022-10-20,0.03257025396230046,0.009675579045865001
+Ordinary Val,H3-Dynamic,3407,wind,2022-10-21,0.022611636291495985,0.006642459141416086
+Ordinary Val,H3-Dynamic,3407,wind,2022-10-22,0.018547442505159085,0.004483093550585248
+Ordinary Val,H3-Dynamic,3407,wind,2022-10-23,0.027272876602312663,0.008915809532804847
+Ordinary Val,H3-Dynamic,3407,wind,2022-10-24,0.02920143500325724,0.009058857647690408
+Ordinary Val,H3-Dynamic,3407,wind,2022-10-25,0.032053785680446076,0.0095294145955462
+Ordinary Val,H3-Dynamic,3407,wind,2022-10-26,0.017369025517908348,0.00434270196053232
+Ordinary Val,H3-Dynamic,3407,wind,2022-10-27,0.02218295095131974,0.006924953875128614
+Ordinary Val,H3-Dynamic,3407,wind,2022-10-28,0.025795434372267962,0.008063278040406444
+Ordinary Val,H3-Dynamic,3407,wind,2022-10-29,0.015440083484974413,0.005497232923705753
+Ordinary Val,H3-Dynamic,3407,wind,2022-10-30,0.009348067601177025,0.0031789830872100897
+Ordinary Val,H3-Dynamic,3407,wind,2022-10-31,0.011147613962019859,0.0034978993721696714
+Ordinary Val,H3-Dynamic,3407,wind,2022-11-01,0.010214603799204318,0.0034917744770098114
+Ordinary Val,H3-Dynamic,3407,wind,2022-11-02,0.008886035478657493,0.003046576138060517
+Ordinary Val,H3-Dynamic,3407,wind,2022-11-03,0.0038635546122597437,0.0017411904599993005
+Ordinary Val,H3-Dynamic,3407,wind,2022-11-04,0.009527385912794941,0.003789881987172688
+Ordinary Val,H3-Dynamic,3407,wind,2022-11-05,0.01777008175054591,0.007637358405069802
+Ordinary Val,H3-Dynamic,3407,wind,2022-11-06,0.01963005526913904,0.007207324376605362
+Ordinary Val,H3-Dynamic,3407,wind,2022-11-07,0.01897155483172869,0.0064108747299518485
+Ordinary Val,H3-Dynamic,3407,wind,2022-11-08,0.02355697499085964,0.007355445681491364
+Ordinary Val,H3-Dynamic,3407,wind,2022-11-09,0.020531550072335116,0.006406607936534624
+Ordinary Val,H3-Dynamic,3407,wind,2022-11-10,0.014908325929292131,0.004837468970351155
+Ordinary Val,H3-Dynamic,3407,wind,2022-11-11,0.027577664829225915,0.009449442969769592
+Ordinary Val,H3-Dynamic,3407,wind,2022-11-12,0.013515669475183978,0.004302422141769252
+Ordinary Val,H3-Dynamic,3407,wind,2022-11-13,0.005691886797325807,0.0015735139474548651
+Ordinary Val,H3-Dynamic,3407,wind,2022-11-14,0.009568825723357646,0.0028975846556614946
+Ordinary Val,H3-Dynamic,3407,wind,2022-11-15,0.004735790985386767,0.0020692270269017004
+Ordinary Val,H3-Dynamic,3407,wind,2022-11-16,0.00831789030151472,0.0033982600139502673
+Ordinary Val,H3-Dynamic,3407,wind,2022-11-17,0.01383631717460319,0.005764320479675131
+Ordinary Val,H3-Dynamic,3407,wind,2022-11-18,0.006522470935907062,0.0031807609027161765
+Ordinary Val,H3-Dynamic,3407,wind,2022-11-19,0.010685949788326012,0.00451669738743551
+Ordinary Val,H3-Dynamic,3407,wind,2022-11-20,0.005918751158225057,0.001622392517124629
+Ordinary Val,H3-Dynamic,3407,wind,2022-11-21,0.010102550381064558,0.005173083669271785
+Ordinary Val,H3-Dynamic,3407,wind,2022-11-22,0.0074727083600419335,0.00273415042706206
+Ordinary Val,H3-Dynamic,3407,wind,2022-11-23,0.007117394260561825,0.0029392319409057427
+Ordinary Val,H3-Dynamic,3407,wind,2022-11-24,0.005020985099718425,0.0017553962214365017
+Ordinary Val,H3-Dynamic,3407,wind,2022-11-25,0.006334624754381765,0.0032775055664665182
+Ordinary Val,H3-Dynamic,3407,wind,2022-11-26,0.0027954154618998342,0.0009757423815014202
+Ordinary Val,H3-Dynamic,3407,wind,2022-11-27,0.0035694042674216156,0.0014858068310320631
+Ordinary Val,H3-Static,42,load,2022-09-21,0.0,0.0
+Ordinary Val,H3-Static,42,load,2022-09-22,0.0,0.0
+Ordinary Val,H3-Static,42,load,2022-09-23,0.0,0.0
+Ordinary Val,H3-Static,42,load,2022-09-24,0.0,0.0
+Ordinary Val,H3-Static,42,load,2022-09-25,0.0,0.0
+Ordinary Val,H3-Static,42,load,2022-09-26,0.0,0.0
+Ordinary Val,H3-Static,42,load,2022-09-27,0.0,0.0
+Ordinary Val,H3-Static,42,load,2022-09-28,0.0,0.0
+Ordinary Val,H3-Static,42,load,2022-09-29,0.0,0.0
+Ordinary Val,H3-Static,42,load,2022-09-30,0.0,0.0
+Ordinary Val,H3-Static,42,load,2022-10-01,0.0,0.0
+Ordinary Val,H3-Static,42,load,2022-10-02,0.0,0.0
+Ordinary Val,H3-Static,42,load,2022-10-03,0.0,0.0
+Ordinary Val,H3-Static,42,load,2022-10-04,0.0,0.0
+Ordinary Val,H3-Static,42,load,2022-10-05,0.0,0.0
+Ordinary Val,H3-Static,42,load,2022-10-06,0.0,0.0
+Ordinary Val,H3-Static,42,load,2022-10-07,0.0,0.0
+Ordinary Val,H3-Static,42,load,2022-10-08,0.0,0.0
+Ordinary Val,H3-Static,42,load,2022-10-09,0.0,0.0
+Ordinary Val,H3-Static,42,load,2022-10-10,0.0,0.0
+Ordinary Val,H3-Static,42,load,2022-10-11,0.0,0.0
+Ordinary Val,H3-Static,42,load,2022-10-12,0.0,0.0
+Ordinary Val,H3-Static,42,load,2022-10-13,0.0,0.0
+Ordinary Val,H3-Static,42,load,2022-10-14,0.0,0.0
+Ordinary Val,H3-Static,42,load,2022-10-15,0.0,0.0
+Ordinary Val,H3-Static,42,load,2022-10-16,0.0,0.0
+Ordinary Val,H3-Static,42,load,2022-10-17,0.0,0.0
+Ordinary Val,H3-Static,42,load,2022-10-18,0.0,0.0
+Ordinary Val,H3-Static,42,load,2022-10-19,0.0,0.0
+Ordinary Val,H3-Static,42,load,2022-10-20,0.0,0.0
+Ordinary Val,H3-Static,42,load,2022-10-21,0.0,0.0
+Ordinary Val,H3-Static,42,load,2022-10-22,0.0,0.0
+Ordinary Val,H3-Static,42,load,2022-10-23,0.0,0.0
+Ordinary Val,H3-Static,42,load,2022-10-24,0.0,0.0
+Ordinary Val,H3-Static,42,load,2022-10-25,0.0,0.0
+Ordinary Val,H3-Static,42,load,2022-10-26,0.0,0.0
+Ordinary Val,H3-Static,42,load,2022-10-27,0.0,0.0
+Ordinary Val,H3-Static,42,load,2022-10-28,0.0,0.0
+Ordinary Val,H3-Static,42,load,2022-10-29,0.0,0.0
+Ordinary Val,H3-Static,42,load,2022-10-30,0.0,0.0
+Ordinary Val,H3-Static,42,load,2022-10-31,0.0,0.0
+Ordinary Val,H3-Static,42,load,2022-11-01,0.0,0.0
+Ordinary Val,H3-Static,42,load,2022-11-02,0.0,0.0
+Ordinary Val,H3-Static,42,load,2022-11-03,0.0,0.0
+Ordinary Val,H3-Static,42,load,2022-11-04,0.0,0.0
+Ordinary Val,H3-Static,42,load,2022-11-05,0.0,0.0
+Ordinary Val,H3-Static,42,load,2022-11-06,0.0,0.0
+Ordinary Val,H3-Static,42,load,2022-11-07,0.0,0.0
+Ordinary Val,H3-Static,42,load,2022-11-08,0.0,0.0
+Ordinary Val,H3-Static,42,load,2022-11-09,0.0,0.0
+Ordinary Val,H3-Static,42,load,2022-11-10,0.0,0.0
+Ordinary Val,H3-Static,42,load,2022-11-11,0.0,0.0
+Ordinary Val,H3-Static,42,load,2022-11-12,0.0,0.0
+Ordinary Val,H3-Static,42,load,2022-11-13,0.0,0.0
+Ordinary Val,H3-Static,42,load,2022-11-14,0.0,0.0
+Ordinary Val,H3-Static,42,load,2022-11-15,0.0,0.0
+Ordinary Val,H3-Static,42,load,2022-11-16,0.0,0.0
+Ordinary Val,H3-Static,42,load,2022-11-17,0.0,0.0
+Ordinary Val,H3-Static,42,load,2022-11-18,0.0,0.0
+Ordinary Val,H3-Static,42,load,2022-11-19,0.0,0.0
+Ordinary Val,H3-Static,42,load,2022-11-20,0.0,0.0
+Ordinary Val,H3-Static,42,load,2022-11-21,0.0,0.0
+Ordinary Val,H3-Static,42,load,2022-11-22,0.0,0.0
+Ordinary Val,H3-Static,42,load,2022-11-23,0.0,0.0
+Ordinary Val,H3-Static,42,load,2022-11-24,0.0,0.0
+Ordinary Val,H3-Static,42,load,2022-11-25,0.0,0.0
+Ordinary Val,H3-Static,42,load,2022-11-26,0.0,0.0
+Ordinary Val,H3-Static,42,load,2022-11-27,0.0,0.0
+Ordinary Val,H3-Static,42,pv,2022-09-21,0.0,0.0
+Ordinary Val,H3-Static,42,pv,2022-09-22,0.0,0.0
+Ordinary Val,H3-Static,42,pv,2022-09-23,0.0,0.0
+Ordinary Val,H3-Static,42,pv,2022-09-24,0.0,0.0
+Ordinary Val,H3-Static,42,pv,2022-09-25,0.0,0.0
+Ordinary Val,H3-Static,42,pv,2022-09-26,0.0,0.0
+Ordinary Val,H3-Static,42,pv,2022-09-27,0.0,0.0
+Ordinary Val,H3-Static,42,pv,2022-09-28,0.0,0.0
+Ordinary Val,H3-Static,42,pv,2022-09-29,0.0,0.0
+Ordinary Val,H3-Static,42,pv,2022-09-30,0.0,0.0
+Ordinary Val,H3-Static,42,pv,2022-10-01,0.0,0.0
+Ordinary Val,H3-Static,42,pv,2022-10-02,0.0,0.0
+Ordinary Val,H3-Static,42,pv,2022-10-03,0.0,0.0
+Ordinary Val,H3-Static,42,pv,2022-10-04,0.0,0.0
+Ordinary Val,H3-Static,42,pv,2022-10-05,0.0,0.0
+Ordinary Val,H3-Static,42,pv,2022-10-06,0.0,0.0
+Ordinary Val,H3-Static,42,pv,2022-10-07,0.0,0.0
+Ordinary Val,H3-Static,42,pv,2022-10-08,0.0,0.0
+Ordinary Val,H3-Static,42,pv,2022-10-09,0.0,0.0
+Ordinary Val,H3-Static,42,pv,2022-10-10,0.0,0.0
+Ordinary Val,H3-Static,42,pv,2022-10-11,0.0,0.0
+Ordinary Val,H3-Static,42,pv,2022-10-12,0.0,0.0
+Ordinary Val,H3-Static,42,pv,2022-10-13,0.0,0.0
+Ordinary Val,H3-Static,42,pv,2022-10-14,0.0,0.0
+Ordinary Val,H3-Static,42,pv,2022-10-15,0.0,0.0
+Ordinary Val,H3-Static,42,pv,2022-10-16,0.0,0.0
+Ordinary Val,H3-Static,42,pv,2022-10-17,0.0,0.0
+Ordinary Val,H3-Static,42,pv,2022-10-18,0.0,0.0
+Ordinary Val,H3-Static,42,pv,2022-10-19,0.0,0.0
+Ordinary Val,H3-Static,42,pv,2022-10-20,0.0,0.0
+Ordinary Val,H3-Static,42,pv,2022-10-21,0.0,0.0
+Ordinary Val,H3-Static,42,pv,2022-10-22,0.0,0.0
+Ordinary Val,H3-Static,42,pv,2022-10-23,0.0,0.0
+Ordinary Val,H3-Static,42,pv,2022-10-24,0.0,0.0
+Ordinary Val,H3-Static,42,pv,2022-10-25,0.0,0.0
+Ordinary Val,H3-Static,42,pv,2022-10-26,0.0,0.0
+Ordinary Val,H3-Static,42,pv,2022-10-27,0.0,0.0
+Ordinary Val,H3-Static,42,pv,2022-10-28,0.0,0.0
+Ordinary Val,H3-Static,42,pv,2022-10-29,0.0,0.0
+Ordinary Val,H3-Static,42,pv,2022-10-30,0.0,0.0
+Ordinary Val,H3-Static,42,pv,2022-10-31,0.0,0.0
+Ordinary Val,H3-Static,42,pv,2022-11-01,0.0,0.0
+Ordinary Val,H3-Static,42,pv,2022-11-02,0.0,0.0
+Ordinary Val,H3-Static,42,pv,2022-11-03,0.0,0.0
+Ordinary Val,H3-Static,42,pv,2022-11-04,0.0,0.0
+Ordinary Val,H3-Static,42,pv,2022-11-05,0.0,0.0
+Ordinary Val,H3-Static,42,pv,2022-11-06,0.0,0.0
+Ordinary Val,H3-Static,42,pv,2022-11-07,0.0,0.0
+Ordinary Val,H3-Static,42,pv,2022-11-08,0.0,0.0
+Ordinary Val,H3-Static,42,pv,2022-11-09,0.0,0.0
+Ordinary Val,H3-Static,42,pv,2022-11-10,0.0,0.0
+Ordinary Val,H3-Static,42,pv,2022-11-11,0.0,0.0
+Ordinary Val,H3-Static,42,pv,2022-11-12,0.0,0.0
+Ordinary Val,H3-Static,42,pv,2022-11-13,0.0,0.0
+Ordinary Val,H3-Static,42,pv,2022-11-14,0.0,0.0
+Ordinary Val,H3-Static,42,pv,2022-11-15,0.0,0.0
+Ordinary Val,H3-Static,42,pv,2022-11-16,0.0,0.0
+Ordinary Val,H3-Static,42,pv,2022-11-17,0.0,0.0
+Ordinary Val,H3-Static,42,pv,2022-11-18,0.0,0.0
+Ordinary Val,H3-Static,42,pv,2022-11-19,0.0,0.0
+Ordinary Val,H3-Static,42,pv,2022-11-20,0.0,0.0
+Ordinary Val,H3-Static,42,pv,2022-11-21,0.0,0.0
+Ordinary Val,H3-Static,42,pv,2022-11-22,0.0,0.0
+Ordinary Val,H3-Static,42,pv,2022-11-23,0.0,0.0
+Ordinary Val,H3-Static,42,pv,2022-11-24,0.0,0.0
+Ordinary Val,H3-Static,42,pv,2022-11-25,0.0,0.0
+Ordinary Val,H3-Static,42,pv,2022-11-26,0.0,0.0
+Ordinary Val,H3-Static,42,pv,2022-11-27,0.0,0.0
+Ordinary Val,H3-Static,42,wind,2022-09-21,0.0,0.0
+Ordinary Val,H3-Static,42,wind,2022-09-22,0.0,0.0
+Ordinary Val,H3-Static,42,wind,2022-09-23,0.0,0.0
+Ordinary Val,H3-Static,42,wind,2022-09-24,0.0,0.0
+Ordinary Val,H3-Static,42,wind,2022-09-25,0.0,0.0
+Ordinary Val,H3-Static,42,wind,2022-09-26,0.0,0.0
+Ordinary Val,H3-Static,42,wind,2022-09-27,0.0,0.0
+Ordinary Val,H3-Static,42,wind,2022-09-28,0.0,0.0
+Ordinary Val,H3-Static,42,wind,2022-09-29,0.0,0.0
+Ordinary Val,H3-Static,42,wind,2022-09-30,0.0,0.0
+Ordinary Val,H3-Static,42,wind,2022-10-01,0.0,0.0
+Ordinary Val,H3-Static,42,wind,2022-10-02,0.0,0.0
+Ordinary Val,H3-Static,42,wind,2022-10-03,0.0,0.0
+Ordinary Val,H3-Static,42,wind,2022-10-04,0.0,0.0
+Ordinary Val,H3-Static,42,wind,2022-10-05,0.0,0.0
+Ordinary Val,H3-Static,42,wind,2022-10-06,0.0,0.0
+Ordinary Val,H3-Static,42,wind,2022-10-07,0.0,0.0
+Ordinary Val,H3-Static,42,wind,2022-10-08,0.0,0.0
+Ordinary Val,H3-Static,42,wind,2022-10-09,0.0,0.0
+Ordinary Val,H3-Static,42,wind,2022-10-10,0.0,0.0
+Ordinary Val,H3-Static,42,wind,2022-10-11,0.0,0.0
+Ordinary Val,H3-Static,42,wind,2022-10-12,0.0,0.0
+Ordinary Val,H3-Static,42,wind,2022-10-13,0.0,0.0
+Ordinary Val,H3-Static,42,wind,2022-10-14,0.0,0.0
+Ordinary Val,H3-Static,42,wind,2022-10-15,0.0,0.0
+Ordinary Val,H3-Static,42,wind,2022-10-16,0.0,0.0
+Ordinary Val,H3-Static,42,wind,2022-10-17,0.0,0.0
+Ordinary Val,H3-Static,42,wind,2022-10-18,0.0,0.0
+Ordinary Val,H3-Static,42,wind,2022-10-19,0.0,0.0
+Ordinary Val,H3-Static,42,wind,2022-10-20,0.0,0.0
+Ordinary Val,H3-Static,42,wind,2022-10-21,0.0,0.0
+Ordinary Val,H3-Static,42,wind,2022-10-22,0.0,0.0
+Ordinary Val,H3-Static,42,wind,2022-10-23,0.0,0.0
+Ordinary Val,H3-Static,42,wind,2022-10-24,0.0,0.0
+Ordinary Val,H3-Static,42,wind,2022-10-25,0.0,0.0
+Ordinary Val,H3-Static,42,wind,2022-10-26,0.0,0.0
+Ordinary Val,H3-Static,42,wind,2022-10-27,0.0,0.0
+Ordinary Val,H3-Static,42,wind,2022-10-28,0.0,0.0
+Ordinary Val,H3-Static,42,wind,2022-10-29,0.0,0.0
+Ordinary Val,H3-Static,42,wind,2022-10-30,0.0,0.0
+Ordinary Val,H3-Static,42,wind,2022-10-31,0.0,0.0
+Ordinary Val,H3-Static,42,wind,2022-11-01,0.0,0.0
+Ordinary Val,H3-Static,42,wind,2022-11-02,0.0,0.0
+Ordinary Val,H3-Static,42,wind,2022-11-03,0.0,0.0
+Ordinary Val,H3-Static,42,wind,2022-11-04,0.0,0.0
+Ordinary Val,H3-Static,42,wind,2022-11-05,0.0,0.0
+Ordinary Val,H3-Static,42,wind,2022-11-06,0.0,0.0
+Ordinary Val,H3-Static,42,wind,2022-11-07,0.0,0.0
+Ordinary Val,H3-Static,42,wind,2022-11-08,0.0,0.0
+Ordinary Val,H3-Static,42,wind,2022-11-09,0.0,0.0
+Ordinary Val,H3-Static,42,wind,2022-11-10,0.0,0.0
+Ordinary Val,H3-Static,42,wind,2022-11-11,0.0,0.0
+Ordinary Val,H3-Static,42,wind,2022-11-12,0.0,0.0
+Ordinary Val,H3-Static,42,wind,2022-11-13,0.0,0.0
+Ordinary Val,H3-Static,42,wind,2022-11-14,0.0,0.0
+Ordinary Val,H3-Static,42,wind,2022-11-15,0.0,0.0
+Ordinary Val,H3-Static,42,wind,2022-11-16,0.0,0.0
+Ordinary Val,H3-Static,42,wind,2022-11-17,0.0,0.0
+Ordinary Val,H3-Static,42,wind,2022-11-18,0.0,0.0
+Ordinary Val,H3-Static,42,wind,2022-11-19,0.0,0.0
+Ordinary Val,H3-Static,42,wind,2022-11-20,0.0,0.0
+Ordinary Val,H3-Static,42,wind,2022-11-21,0.0,0.0
+Ordinary Val,H3-Static,42,wind,2022-11-22,0.0,0.0
+Ordinary Val,H3-Static,42,wind,2022-11-23,0.0,0.0
+Ordinary Val,H3-Static,42,wind,2022-11-24,0.0,0.0
+Ordinary Val,H3-Static,42,wind,2022-11-25,0.0,0.0
+Ordinary Val,H3-Static,42,wind,2022-11-26,0.0,0.0
+Ordinary Val,H3-Static,42,wind,2022-11-27,0.0,0.0
+Ordinary Val,H3-Static,3407,load,2022-09-21,0.0,0.0
+Ordinary Val,H3-Static,3407,load,2022-09-22,0.0,0.0
+Ordinary Val,H3-Static,3407,load,2022-09-23,0.0,0.0
+Ordinary Val,H3-Static,3407,load,2022-09-24,0.0,0.0
+Ordinary Val,H3-Static,3407,load,2022-09-25,0.0,0.0
+Ordinary Val,H3-Static,3407,load,2022-09-26,0.0,0.0
+Ordinary Val,H3-Static,3407,load,2022-09-27,0.0,0.0
+Ordinary Val,H3-Static,3407,load,2022-09-28,0.0,0.0
+Ordinary Val,H3-Static,3407,load,2022-09-29,0.0,0.0
+Ordinary Val,H3-Static,3407,load,2022-09-30,0.0,0.0
+Ordinary Val,H3-Static,3407,load,2022-10-01,0.0,0.0
+Ordinary Val,H3-Static,3407,load,2022-10-02,0.0,0.0
+Ordinary Val,H3-Static,3407,load,2022-10-03,0.0,0.0
+Ordinary Val,H3-Static,3407,load,2022-10-04,0.0,0.0
+Ordinary Val,H3-Static,3407,load,2022-10-05,0.0,0.0
+Ordinary Val,H3-Static,3407,load,2022-10-06,0.0,0.0
+Ordinary Val,H3-Static,3407,load,2022-10-07,0.0,0.0
+Ordinary Val,H3-Static,3407,load,2022-10-08,0.0,0.0
+Ordinary Val,H3-Static,3407,load,2022-10-09,0.0,0.0
+Ordinary Val,H3-Static,3407,load,2022-10-10,0.0,0.0
+Ordinary Val,H3-Static,3407,load,2022-10-11,0.0,0.0
+Ordinary Val,H3-Static,3407,load,2022-10-12,0.0,0.0
+Ordinary Val,H3-Static,3407,load,2022-10-13,0.0,0.0
+Ordinary Val,H3-Static,3407,load,2022-10-14,0.0,0.0
+Ordinary Val,H3-Static,3407,load,2022-10-15,0.0,0.0
+Ordinary Val,H3-Static,3407,load,2022-10-16,0.0,0.0
+Ordinary Val,H3-Static,3407,load,2022-10-17,0.0,0.0
+Ordinary Val,H3-Static,3407,load,2022-10-18,0.0,0.0
+Ordinary Val,H3-Static,3407,load,2022-10-19,0.0,0.0
+Ordinary Val,H3-Static,3407,load,2022-10-20,0.0,0.0
+Ordinary Val,H3-Static,3407,load,2022-10-21,0.0,0.0
+Ordinary Val,H3-Static,3407,load,2022-10-22,0.0,0.0
+Ordinary Val,H3-Static,3407,load,2022-10-23,0.0,0.0
+Ordinary Val,H3-Static,3407,load,2022-10-24,0.0,0.0
+Ordinary Val,H3-Static,3407,load,2022-10-25,0.0,0.0
+Ordinary Val,H3-Static,3407,load,2022-10-26,0.0,0.0
+Ordinary Val,H3-Static,3407,load,2022-10-27,0.0,0.0
+Ordinary Val,H3-Static,3407,load,2022-10-28,0.0,0.0
+Ordinary Val,H3-Static,3407,load,2022-10-29,0.0,0.0
+Ordinary Val,H3-Static,3407,load,2022-10-30,0.0,0.0
+Ordinary Val,H3-Static,3407,load,2022-10-31,0.0,0.0
+Ordinary Val,H3-Static,3407,load,2022-11-01,0.0,0.0
+Ordinary Val,H3-Static,3407,load,2022-11-02,0.0,0.0
+Ordinary Val,H3-Static,3407,load,2022-11-03,0.0,0.0
+Ordinary Val,H3-Static,3407,load,2022-11-04,0.0,0.0
+Ordinary Val,H3-Static,3407,load,2022-11-05,0.0,0.0
+Ordinary Val,H3-Static,3407,load,2022-11-06,0.0,0.0
+Ordinary Val,H3-Static,3407,load,2022-11-07,0.0,0.0
+Ordinary Val,H3-Static,3407,load,2022-11-08,0.0,0.0
+Ordinary Val,H3-Static,3407,load,2022-11-09,0.0,0.0
+Ordinary Val,H3-Static,3407,load,2022-11-10,0.0,0.0
+Ordinary Val,H3-Static,3407,load,2022-11-11,0.0,0.0
+Ordinary Val,H3-Static,3407,load,2022-11-12,0.0,0.0
+Ordinary Val,H3-Static,3407,load,2022-11-13,0.0,0.0
+Ordinary Val,H3-Static,3407,load,2022-11-14,0.0,0.0
+Ordinary Val,H3-Static,3407,load,2022-11-15,0.0,0.0
+Ordinary Val,H3-Static,3407,load,2022-11-16,0.0,0.0
+Ordinary Val,H3-Static,3407,load,2022-11-17,0.0,0.0
+Ordinary Val,H3-Static,3407,load,2022-11-18,0.0,0.0
+Ordinary Val,H3-Static,3407,load,2022-11-19,0.0,0.0
+Ordinary Val,H3-Static,3407,load,2022-11-20,0.0,0.0
+Ordinary Val,H3-Static,3407,load,2022-11-21,0.0,0.0
+Ordinary Val,H3-Static,3407,load,2022-11-22,0.0,0.0
+Ordinary Val,H3-Static,3407,load,2022-11-23,0.0,0.0
+Ordinary Val,H3-Static,3407,load,2022-11-24,0.0,0.0
+Ordinary Val,H3-Static,3407,load,2022-11-25,0.0,0.0
+Ordinary Val,H3-Static,3407,load,2022-11-26,0.0,0.0
+Ordinary Val,H3-Static,3407,load,2022-11-27,0.0,0.0
+Ordinary Val,H3-Static,3407,pv,2022-09-21,0.0,0.0
+Ordinary Val,H3-Static,3407,pv,2022-09-22,0.0,0.0
+Ordinary Val,H3-Static,3407,pv,2022-09-23,0.0,0.0
+Ordinary Val,H3-Static,3407,pv,2022-09-24,0.0,0.0
+Ordinary Val,H3-Static,3407,pv,2022-09-25,0.0,0.0
+Ordinary Val,H3-Static,3407,pv,2022-09-26,0.0,0.0
+Ordinary Val,H3-Static,3407,pv,2022-09-27,0.0,0.0
+Ordinary Val,H3-Static,3407,pv,2022-09-28,0.0,0.0
+Ordinary Val,H3-Static,3407,pv,2022-09-29,0.0,0.0
+Ordinary Val,H3-Static,3407,pv,2022-09-30,0.0,0.0
+Ordinary Val,H3-Static,3407,pv,2022-10-01,0.0,0.0
+Ordinary Val,H3-Static,3407,pv,2022-10-02,0.0,0.0
+Ordinary Val,H3-Static,3407,pv,2022-10-03,0.0,0.0
+Ordinary Val,H3-Static,3407,pv,2022-10-04,0.0,0.0
+Ordinary Val,H3-Static,3407,pv,2022-10-05,0.0,0.0
+Ordinary Val,H3-Static,3407,pv,2022-10-06,0.0,0.0
+Ordinary Val,H3-Static,3407,pv,2022-10-07,0.0,0.0
+Ordinary Val,H3-Static,3407,pv,2022-10-08,0.0,0.0
+Ordinary Val,H3-Static,3407,pv,2022-10-09,0.0,0.0
+Ordinary Val,H3-Static,3407,pv,2022-10-10,0.0,0.0
+Ordinary Val,H3-Static,3407,pv,2022-10-11,0.0,0.0
+Ordinary Val,H3-Static,3407,pv,2022-10-12,0.0,0.0
+Ordinary Val,H3-Static,3407,pv,2022-10-13,0.0,0.0
+Ordinary Val,H3-Static,3407,pv,2022-10-14,0.0,0.0
+Ordinary Val,H3-Static,3407,pv,2022-10-15,0.0,0.0
+Ordinary Val,H3-Static,3407,pv,2022-10-16,0.0,0.0
+Ordinary Val,H3-Static,3407,pv,2022-10-17,0.0,0.0
+Ordinary Val,H3-Static,3407,pv,2022-10-18,0.0,0.0
+Ordinary Val,H3-Static,3407,pv,2022-10-19,0.0,0.0
+Ordinary Val,H3-Static,3407,pv,2022-10-20,0.0,0.0
+Ordinary Val,H3-Static,3407,pv,2022-10-21,0.0,0.0
+Ordinary Val,H3-Static,3407,pv,2022-10-22,0.0,0.0
+Ordinary Val,H3-Static,3407,pv,2022-10-23,0.0,0.0
+Ordinary Val,H3-Static,3407,pv,2022-10-24,0.0,0.0
+Ordinary Val,H3-Static,3407,pv,2022-10-25,0.0,0.0
+Ordinary Val,H3-Static,3407,pv,2022-10-26,0.0,0.0
+Ordinary Val,H3-Static,3407,pv,2022-10-27,0.0,0.0
+Ordinary Val,H3-Static,3407,pv,2022-10-28,0.0,0.0
+Ordinary Val,H3-Static,3407,pv,2022-10-29,0.0,0.0
+Ordinary Val,H3-Static,3407,pv,2022-10-30,0.0,0.0
+Ordinary Val,H3-Static,3407,pv,2022-10-31,0.0,0.0
+Ordinary Val,H3-Static,3407,pv,2022-11-01,0.0,0.0
+Ordinary Val,H3-Static,3407,pv,2022-11-02,0.0,0.0
+Ordinary Val,H3-Static,3407,pv,2022-11-03,0.0,0.0
+Ordinary Val,H3-Static,3407,pv,2022-11-04,0.0,0.0
+Ordinary Val,H3-Static,3407,pv,2022-11-05,0.0,0.0
+Ordinary Val,H3-Static,3407,pv,2022-11-06,0.0,0.0
+Ordinary Val,H3-Static,3407,pv,2022-11-07,0.0,0.0
+Ordinary Val,H3-Static,3407,pv,2022-11-08,0.0,0.0
+Ordinary Val,H3-Static,3407,pv,2022-11-09,0.0,0.0
+Ordinary Val,H3-Static,3407,pv,2022-11-10,0.0,0.0
+Ordinary Val,H3-Static,3407,pv,2022-11-11,0.0,0.0
+Ordinary Val,H3-Static,3407,pv,2022-11-12,0.0,0.0
+Ordinary Val,H3-Static,3407,pv,2022-11-13,0.0,0.0
+Ordinary Val,H3-Static,3407,pv,2022-11-14,0.0,0.0
+Ordinary Val,H3-Static,3407,pv,2022-11-15,0.0,0.0
+Ordinary Val,H3-Static,3407,pv,2022-11-16,0.0,0.0
+Ordinary Val,H3-Static,3407,pv,2022-11-17,0.0,0.0
+Ordinary Val,H3-Static,3407,pv,2022-11-18,0.0,0.0
+Ordinary Val,H3-Static,3407,pv,2022-11-19,0.0,0.0
+Ordinary Val,H3-Static,3407,pv,2022-11-20,0.0,0.0
+Ordinary Val,H3-Static,3407,pv,2022-11-21,0.0,0.0
+Ordinary Val,H3-Static,3407,pv,2022-11-22,0.0,0.0
+Ordinary Val,H3-Static,3407,pv,2022-11-23,0.0,0.0
+Ordinary Val,H3-Static,3407,pv,2022-11-24,0.0,0.0
+Ordinary Val,H3-Static,3407,pv,2022-11-25,0.0,0.0
+Ordinary Val,H3-Static,3407,pv,2022-11-26,0.0,0.0
+Ordinary Val,H3-Static,3407,pv,2022-11-27,0.0,0.0
+Ordinary Val,H3-Static,3407,wind,2022-09-21,0.0,0.0
+Ordinary Val,H3-Static,3407,wind,2022-09-22,0.0,0.0
+Ordinary Val,H3-Static,3407,wind,2022-09-23,0.0,0.0
+Ordinary Val,H3-Static,3407,wind,2022-09-24,0.0,0.0
+Ordinary Val,H3-Static,3407,wind,2022-09-25,0.0,0.0
+Ordinary Val,H3-Static,3407,wind,2022-09-26,0.0,0.0
+Ordinary Val,H3-Static,3407,wind,2022-09-27,0.0,0.0
+Ordinary Val,H3-Static,3407,wind,2022-09-28,0.0,0.0
+Ordinary Val,H3-Static,3407,wind,2022-09-29,0.0,0.0
+Ordinary Val,H3-Static,3407,wind,2022-09-30,0.0,0.0
+Ordinary Val,H3-Static,3407,wind,2022-10-01,0.0,0.0
+Ordinary Val,H3-Static,3407,wind,2022-10-02,0.0,0.0
+Ordinary Val,H3-Static,3407,wind,2022-10-03,0.0,0.0
+Ordinary Val,H3-Static,3407,wind,2022-10-04,0.0,0.0
+Ordinary Val,H3-Static,3407,wind,2022-10-05,0.0,0.0
+Ordinary Val,H3-Static,3407,wind,2022-10-06,0.0,0.0
+Ordinary Val,H3-Static,3407,wind,2022-10-07,0.0,0.0
+Ordinary Val,H3-Static,3407,wind,2022-10-08,0.0,0.0
+Ordinary Val,H3-Static,3407,wind,2022-10-09,0.0,0.0
+Ordinary Val,H3-Static,3407,wind,2022-10-10,0.0,0.0
+Ordinary Val,H3-Static,3407,wind,2022-10-11,0.0,0.0
+Ordinary Val,H3-Static,3407,wind,2022-10-12,0.0,0.0
+Ordinary Val,H3-Static,3407,wind,2022-10-13,0.0,0.0
+Ordinary Val,H3-Static,3407,wind,2022-10-14,0.0,0.0
+Ordinary Val,H3-Static,3407,wind,2022-10-15,0.0,0.0
+Ordinary Val,H3-Static,3407,wind,2022-10-16,0.0,0.0
+Ordinary Val,H3-Static,3407,wind,2022-10-17,0.0,0.0
+Ordinary Val,H3-Static,3407,wind,2022-10-18,0.0,0.0
+Ordinary Val,H3-Static,3407,wind,2022-10-19,0.0,0.0
+Ordinary Val,H3-Static,3407,wind,2022-10-20,0.0,0.0
+Ordinary Val,H3-Static,3407,wind,2022-10-21,0.0,0.0
+Ordinary Val,H3-Static,3407,wind,2022-10-22,0.0,0.0
+Ordinary Val,H3-Static,3407,wind,2022-10-23,0.0,0.0
+Ordinary Val,H3-Static,3407,wind,2022-10-24,0.0,0.0
+Ordinary Val,H3-Static,3407,wind,2022-10-25,0.0,0.0
+Ordinary Val,H3-Static,3407,wind,2022-10-26,0.0,0.0
+Ordinary Val,H3-Static,3407,wind,2022-10-27,0.0,0.0
+Ordinary Val,H3-Static,3407,wind,2022-10-28,0.0,0.0
+Ordinary Val,H3-Static,3407,wind,2022-10-29,0.0,0.0
+Ordinary Val,H3-Static,3407,wind,2022-10-30,0.0,0.0
+Ordinary Val,H3-Static,3407,wind,2022-10-31,0.0,0.0
+Ordinary Val,H3-Static,3407,wind,2022-11-01,0.0,0.0
+Ordinary Val,H3-Static,3407,wind,2022-11-02,0.0,0.0
+Ordinary Val,H3-Static,3407,wind,2022-11-03,0.0,0.0
+Ordinary Val,H3-Static,3407,wind,2022-11-04,0.0,0.0
+Ordinary Val,H3-Static,3407,wind,2022-11-05,0.0,0.0
+Ordinary Val,H3-Static,3407,wind,2022-11-06,0.0,0.0
+Ordinary Val,H3-Static,3407,wind,2022-11-07,0.0,0.0
+Ordinary Val,H3-Static,3407,wind,2022-11-08,0.0,0.0
+Ordinary Val,H3-Static,3407,wind,2022-11-09,0.0,0.0
+Ordinary Val,H3-Static,3407,wind,2022-11-10,0.0,0.0
+Ordinary Val,H3-Static,3407,wind,2022-11-11,0.0,0.0
+Ordinary Val,H3-Static,3407,wind,2022-11-12,0.0,0.0
+Ordinary Val,H3-Static,3407,wind,2022-11-13,0.0,0.0
+Ordinary Val,H3-Static,3407,wind,2022-11-14,0.0,0.0
+Ordinary Val,H3-Static,3407,wind,2022-11-15,0.0,0.0
+Ordinary Val,H3-Static,3407,wind,2022-11-16,0.0,0.0
+Ordinary Val,H3-Static,3407,wind,2022-11-17,0.0,0.0
+Ordinary Val,H3-Static,3407,wind,2022-11-18,0.0,0.0
+Ordinary Val,H3-Static,3407,wind,2022-11-19,0.0,0.0
+Ordinary Val,H3-Static,3407,wind,2022-11-20,0.0,0.0
+Ordinary Val,H3-Static,3407,wind,2022-11-21,0.0,0.0
+Ordinary Val,H3-Static,3407,wind,2022-11-22,0.0,0.0
+Ordinary Val,H3-Static,3407,wind,2022-11-23,0.0,0.0
+Ordinary Val,H3-Static,3407,wind,2022-11-24,0.0,0.0
+Ordinary Val,H3-Static,3407,wind,2022-11-25,0.0,0.0
+Ordinary Val,H3-Static,3407,wind,2022-11-26,0.0,0.0
+Ordinary Val,H3-Static,3407,wind,2022-11-27,0.0,0.0
+Ordinary Val,H4,42,load,2022-09-21,0.0,0.0
+Ordinary Val,H4,42,load,2022-09-22,0.0,0.0
+Ordinary Val,H4,42,load,2022-09-23,0.0,0.0
+Ordinary Val,H4,42,load,2022-09-24,0.0,0.0
+Ordinary Val,H4,42,load,2022-09-25,0.0,0.0
+Ordinary Val,H4,42,load,2022-09-26,0.0,0.0
+Ordinary Val,H4,42,load,2022-09-27,0.0,0.0
+Ordinary Val,H4,42,load,2022-09-28,0.0,0.0
+Ordinary Val,H4,42,load,2022-09-29,0.0,0.0
+Ordinary Val,H4,42,load,2022-09-30,0.0,0.0
+Ordinary Val,H4,42,load,2022-10-01,0.0,0.0
+Ordinary Val,H4,42,load,2022-10-02,0.0,0.0
+Ordinary Val,H4,42,load,2022-10-03,0.0,0.0
+Ordinary Val,H4,42,load,2022-10-04,0.0,0.0
+Ordinary Val,H4,42,load,2022-10-05,0.0,0.0
+Ordinary Val,H4,42,load,2022-10-06,0.0,0.0
+Ordinary Val,H4,42,load,2022-10-07,0.0,0.0
+Ordinary Val,H4,42,load,2022-10-08,0.0,0.0
+Ordinary Val,H4,42,load,2022-10-09,0.0,0.0
+Ordinary Val,H4,42,load,2022-10-10,0.0,0.0
+Ordinary Val,H4,42,load,2022-10-11,0.0,0.0
+Ordinary Val,H4,42,load,2022-10-12,0.0,0.0
+Ordinary Val,H4,42,load,2022-10-13,0.0,0.0
+Ordinary Val,H4,42,load,2022-10-14,0.0,0.0
+Ordinary Val,H4,42,load,2022-10-15,0.0,0.0
+Ordinary Val,H4,42,load,2022-10-16,0.0,0.0
+Ordinary Val,H4,42,load,2022-10-17,0.0,0.0
+Ordinary Val,H4,42,load,2022-10-18,0.0,0.0
+Ordinary Val,H4,42,load,2022-10-19,0.0,0.0
+Ordinary Val,H4,42,load,2022-10-20,0.0,0.0
+Ordinary Val,H4,42,load,2022-10-21,0.0,0.0
+Ordinary Val,H4,42,load,2022-10-22,0.0,0.0
+Ordinary Val,H4,42,load,2022-10-23,0.0,0.0
+Ordinary Val,H4,42,load,2022-10-24,0.0,0.0
+Ordinary Val,H4,42,load,2022-10-25,0.0,0.0
+Ordinary Val,H4,42,load,2022-10-26,0.0,0.0
+Ordinary Val,H4,42,load,2022-10-27,0.0,0.0
+Ordinary Val,H4,42,load,2022-10-28,0.0,0.0
+Ordinary Val,H4,42,load,2022-10-29,0.0,0.0
+Ordinary Val,H4,42,load,2022-10-30,0.0,0.0
+Ordinary Val,H4,42,load,2022-10-31,0.0,0.0
+Ordinary Val,H4,42,load,2022-11-01,0.0,0.0
+Ordinary Val,H4,42,load,2022-11-02,0.0,0.0
+Ordinary Val,H4,42,load,2022-11-03,0.0,0.0
+Ordinary Val,H4,42,load,2022-11-04,0.0,0.0
+Ordinary Val,H4,42,load,2022-11-05,0.0,0.0
+Ordinary Val,H4,42,load,2022-11-06,0.0,0.0
+Ordinary Val,H4,42,load,2022-11-07,0.0,0.0
+Ordinary Val,H4,42,load,2022-11-08,0.0,0.0
+Ordinary Val,H4,42,load,2022-11-09,0.0,0.0
+Ordinary Val,H4,42,load,2022-11-10,0.0,0.0
+Ordinary Val,H4,42,load,2022-11-11,0.0,0.0
+Ordinary Val,H4,42,load,2022-11-12,0.0,0.0
+Ordinary Val,H4,42,load,2022-11-13,0.0,0.0
+Ordinary Val,H4,42,load,2022-11-14,0.0,0.0
+Ordinary Val,H4,42,load,2022-11-15,0.0,0.0
+Ordinary Val,H4,42,load,2022-11-16,0.0,0.0
+Ordinary Val,H4,42,load,2022-11-17,0.0,0.0
+Ordinary Val,H4,42,load,2022-11-18,0.0,0.0
+Ordinary Val,H4,42,load,2022-11-19,0.0,0.0
+Ordinary Val,H4,42,load,2022-11-20,0.0,0.0
+Ordinary Val,H4,42,load,2022-11-21,0.0,0.0
+Ordinary Val,H4,42,load,2022-11-22,0.0,0.0
+Ordinary Val,H4,42,load,2022-11-23,0.0,0.0
+Ordinary Val,H4,42,load,2022-11-24,0.0,0.0
+Ordinary Val,H4,42,load,2022-11-25,0.0,0.0
+Ordinary Val,H4,42,load,2022-11-26,0.0,0.0
+Ordinary Val,H4,42,load,2022-11-27,0.0,0.0
+Ordinary Val,H4,42,pv,2022-09-21,0.0,0.0
+Ordinary Val,H4,42,pv,2022-09-22,0.0,0.0
+Ordinary Val,H4,42,pv,2022-09-23,0.0,0.0
+Ordinary Val,H4,42,pv,2022-09-24,0.0,0.0
+Ordinary Val,H4,42,pv,2022-09-25,0.0,0.0
+Ordinary Val,H4,42,pv,2022-09-26,0.0,0.0
+Ordinary Val,H4,42,pv,2022-09-27,0.0,0.0
+Ordinary Val,H4,42,pv,2022-09-28,0.0,0.0
+Ordinary Val,H4,42,pv,2022-09-29,0.0,0.0
+Ordinary Val,H4,42,pv,2022-09-30,0.0,0.0
+Ordinary Val,H4,42,pv,2022-10-01,0.0,0.0
+Ordinary Val,H4,42,pv,2022-10-02,0.0,0.0
+Ordinary Val,H4,42,pv,2022-10-03,0.0,0.0
+Ordinary Val,H4,42,pv,2022-10-04,0.0,0.0
+Ordinary Val,H4,42,pv,2022-10-05,0.0,0.0
+Ordinary Val,H4,42,pv,2022-10-06,0.0,0.0
+Ordinary Val,H4,42,pv,2022-10-07,0.0,0.0
+Ordinary Val,H4,42,pv,2022-10-08,0.0,0.0
+Ordinary Val,H4,42,pv,2022-10-09,0.0,0.0
+Ordinary Val,H4,42,pv,2022-10-10,0.0,0.0
+Ordinary Val,H4,42,pv,2022-10-11,0.0,0.0
+Ordinary Val,H4,42,pv,2022-10-12,0.0,0.0
+Ordinary Val,H4,42,pv,2022-10-13,0.0,0.0
+Ordinary Val,H4,42,pv,2022-10-14,0.0,0.0
+Ordinary Val,H4,42,pv,2022-10-15,0.0,0.0
+Ordinary Val,H4,42,pv,2022-10-16,0.0,0.0
+Ordinary Val,H4,42,pv,2022-10-17,0.0,0.0
+Ordinary Val,H4,42,pv,2022-10-18,0.0,0.0
+Ordinary Val,H4,42,pv,2022-10-19,0.0,0.0
+Ordinary Val,H4,42,pv,2022-10-20,0.0,0.0
+Ordinary Val,H4,42,pv,2022-10-21,0.0,0.0
+Ordinary Val,H4,42,pv,2022-10-22,0.0,0.0
+Ordinary Val,H4,42,pv,2022-10-23,0.0,0.0
+Ordinary Val,H4,42,pv,2022-10-24,0.0,0.0
+Ordinary Val,H4,42,pv,2022-10-25,0.0,0.0
+Ordinary Val,H4,42,pv,2022-10-26,0.0,0.0
+Ordinary Val,H4,42,pv,2022-10-27,0.0,0.0
+Ordinary Val,H4,42,pv,2022-10-28,0.0,0.0
+Ordinary Val,H4,42,pv,2022-10-29,0.0,0.0
+Ordinary Val,H4,42,pv,2022-10-30,0.0,0.0
+Ordinary Val,H4,42,pv,2022-10-31,0.0,0.0
+Ordinary Val,H4,42,pv,2022-11-01,0.0,0.0
+Ordinary Val,H4,42,pv,2022-11-02,0.0,0.0
+Ordinary Val,H4,42,pv,2022-11-03,0.0,0.0
+Ordinary Val,H4,42,pv,2022-11-04,0.0,0.0
+Ordinary Val,H4,42,pv,2022-11-05,0.0,0.0
+Ordinary Val,H4,42,pv,2022-11-06,0.0,0.0
+Ordinary Val,H4,42,pv,2022-11-07,0.0,0.0
+Ordinary Val,H4,42,pv,2022-11-08,0.0,0.0
+Ordinary Val,H4,42,pv,2022-11-09,0.0,0.0
+Ordinary Val,H4,42,pv,2022-11-10,0.0,0.0
+Ordinary Val,H4,42,pv,2022-11-11,0.0,0.0
+Ordinary Val,H4,42,pv,2022-11-12,0.0,0.0
+Ordinary Val,H4,42,pv,2022-11-13,0.0,0.0
+Ordinary Val,H4,42,pv,2022-11-14,0.0,0.0
+Ordinary Val,H4,42,pv,2022-11-15,0.0,0.0
+Ordinary Val,H4,42,pv,2022-11-16,0.0,0.0
+Ordinary Val,H4,42,pv,2022-11-17,0.0,0.0
+Ordinary Val,H4,42,pv,2022-11-18,0.0,0.0
+Ordinary Val,H4,42,pv,2022-11-19,0.0,0.0
+Ordinary Val,H4,42,pv,2022-11-20,0.0,0.0
+Ordinary Val,H4,42,pv,2022-11-21,0.0,0.0
+Ordinary Val,H4,42,pv,2022-11-22,0.0,0.0
+Ordinary Val,H4,42,pv,2022-11-23,0.0,0.0
+Ordinary Val,H4,42,pv,2022-11-24,0.0,0.0
+Ordinary Val,H4,42,pv,2022-11-25,0.0,0.0
+Ordinary Val,H4,42,pv,2022-11-26,0.0,0.0
+Ordinary Val,H4,42,pv,2022-11-27,0.0,0.0
+Ordinary Val,H4,42,wind,2022-09-21,0.0,0.0
+Ordinary Val,H4,42,wind,2022-09-22,0.0,0.0
+Ordinary Val,H4,42,wind,2022-09-23,0.0,0.0
+Ordinary Val,H4,42,wind,2022-09-24,0.0,0.0
+Ordinary Val,H4,42,wind,2022-09-25,0.0,0.0
+Ordinary Val,H4,42,wind,2022-09-26,0.0,0.0
+Ordinary Val,H4,42,wind,2022-09-27,0.0,0.0
+Ordinary Val,H4,42,wind,2022-09-28,0.0,0.0
+Ordinary Val,H4,42,wind,2022-09-29,0.0,0.0
+Ordinary Val,H4,42,wind,2022-09-30,0.0,0.0
+Ordinary Val,H4,42,wind,2022-10-01,0.0,0.0
+Ordinary Val,H4,42,wind,2022-10-02,0.0,0.0
+Ordinary Val,H4,42,wind,2022-10-03,0.0,0.0
+Ordinary Val,H4,42,wind,2022-10-04,0.0,0.0
+Ordinary Val,H4,42,wind,2022-10-05,0.0,0.0
+Ordinary Val,H4,42,wind,2022-10-06,0.0,0.0
+Ordinary Val,H4,42,wind,2022-10-07,0.0,0.0
+Ordinary Val,H4,42,wind,2022-10-08,0.0,0.0
+Ordinary Val,H4,42,wind,2022-10-09,0.0,0.0
+Ordinary Val,H4,42,wind,2022-10-10,0.0,0.0
+Ordinary Val,H4,42,wind,2022-10-11,0.0,0.0
+Ordinary Val,H4,42,wind,2022-10-12,0.0,0.0
+Ordinary Val,H4,42,wind,2022-10-13,0.0,0.0
+Ordinary Val,H4,42,wind,2022-10-14,0.0,0.0
+Ordinary Val,H4,42,wind,2022-10-15,0.0,0.0
+Ordinary Val,H4,42,wind,2022-10-16,0.0,0.0
+Ordinary Val,H4,42,wind,2022-10-17,0.0,0.0
+Ordinary Val,H4,42,wind,2022-10-18,0.0,0.0
+Ordinary Val,H4,42,wind,2022-10-19,0.0,0.0
+Ordinary Val,H4,42,wind,2022-10-20,0.0,0.0
+Ordinary Val,H4,42,wind,2022-10-21,0.0,0.0
+Ordinary Val,H4,42,wind,2022-10-22,0.0,0.0
+Ordinary Val,H4,42,wind,2022-10-23,0.0,0.0
+Ordinary Val,H4,42,wind,2022-10-24,0.0,0.0
+Ordinary Val,H4,42,wind,2022-10-25,0.0,0.0
+Ordinary Val,H4,42,wind,2022-10-26,0.0,0.0
+Ordinary Val,H4,42,wind,2022-10-27,0.0,0.0
+Ordinary Val,H4,42,wind,2022-10-28,0.0,0.0
+Ordinary Val,H4,42,wind,2022-10-29,0.0,0.0
+Ordinary Val,H4,42,wind,2022-10-30,0.0,0.0
+Ordinary Val,H4,42,wind,2022-10-31,0.0,0.0
+Ordinary Val,H4,42,wind,2022-11-01,0.0,0.0
+Ordinary Val,H4,42,wind,2022-11-02,0.0,0.0
+Ordinary Val,H4,42,wind,2022-11-03,0.0,0.0
+Ordinary Val,H4,42,wind,2022-11-04,0.0,0.0
+Ordinary Val,H4,42,wind,2022-11-05,0.0,0.0
+Ordinary Val,H4,42,wind,2022-11-06,0.0,0.0
+Ordinary Val,H4,42,wind,2022-11-07,0.0,0.0
+Ordinary Val,H4,42,wind,2022-11-08,0.0,0.0
+Ordinary Val,H4,42,wind,2022-11-09,0.0,0.0
+Ordinary Val,H4,42,wind,2022-11-10,0.0,0.0
+Ordinary Val,H4,42,wind,2022-11-11,0.0,0.0
+Ordinary Val,H4,42,wind,2022-11-12,0.0,0.0
+Ordinary Val,H4,42,wind,2022-11-13,0.0,0.0
+Ordinary Val,H4,42,wind,2022-11-14,0.0,0.0
+Ordinary Val,H4,42,wind,2022-11-15,0.0,0.0
+Ordinary Val,H4,42,wind,2022-11-16,0.0,0.0
+Ordinary Val,H4,42,wind,2022-11-17,0.0,0.0
+Ordinary Val,H4,42,wind,2022-11-18,0.0,0.0
+Ordinary Val,H4,42,wind,2022-11-19,0.0,0.0
+Ordinary Val,H4,42,wind,2022-11-20,0.0,0.0
+Ordinary Val,H4,42,wind,2022-11-21,0.0,0.0
+Ordinary Val,H4,42,wind,2022-11-22,0.0,0.0
+Ordinary Val,H4,42,wind,2022-11-23,0.0,0.0
+Ordinary Val,H4,42,wind,2022-11-24,0.0,0.0
+Ordinary Val,H4,42,wind,2022-11-25,0.0,0.0
+Ordinary Val,H4,42,wind,2022-11-26,0.0,0.0
+Ordinary Val,H4,42,wind,2022-11-27,0.0,0.0
+Ordinary Val,H4,3407,load,2022-09-21,0.0,0.0
+Ordinary Val,H4,3407,load,2022-09-22,0.0,0.0
+Ordinary Val,H4,3407,load,2022-09-23,0.0,0.0
+Ordinary Val,H4,3407,load,2022-09-24,0.0,0.0
+Ordinary Val,H4,3407,load,2022-09-25,0.0,0.0
+Ordinary Val,H4,3407,load,2022-09-26,0.0,0.0
+Ordinary Val,H4,3407,load,2022-09-27,0.0,0.0
+Ordinary Val,H4,3407,load,2022-09-28,0.0,0.0
+Ordinary Val,H4,3407,load,2022-09-29,0.0,0.0
+Ordinary Val,H4,3407,load,2022-09-30,0.0,0.0
+Ordinary Val,H4,3407,load,2022-10-01,0.0,0.0
+Ordinary Val,H4,3407,load,2022-10-02,0.0,0.0
+Ordinary Val,H4,3407,load,2022-10-03,0.0,0.0
+Ordinary Val,H4,3407,load,2022-10-04,0.0,0.0
+Ordinary Val,H4,3407,load,2022-10-05,0.0,0.0
+Ordinary Val,H4,3407,load,2022-10-06,0.0,0.0
+Ordinary Val,H4,3407,load,2022-10-07,0.0,0.0
+Ordinary Val,H4,3407,load,2022-10-08,0.0,0.0
+Ordinary Val,H4,3407,load,2022-10-09,0.0,0.0
+Ordinary Val,H4,3407,load,2022-10-10,0.0,0.0
+Ordinary Val,H4,3407,load,2022-10-11,0.0,0.0
+Ordinary Val,H4,3407,load,2022-10-12,0.0,0.0
+Ordinary Val,H4,3407,load,2022-10-13,0.0,0.0
+Ordinary Val,H4,3407,load,2022-10-14,0.0,0.0
+Ordinary Val,H4,3407,load,2022-10-15,0.0,0.0
+Ordinary Val,H4,3407,load,2022-10-16,0.0,0.0
+Ordinary Val,H4,3407,load,2022-10-17,0.0,0.0
+Ordinary Val,H4,3407,load,2022-10-18,0.0,0.0
+Ordinary Val,H4,3407,load,2022-10-19,0.0,0.0
+Ordinary Val,H4,3407,load,2022-10-20,0.0,0.0
+Ordinary Val,H4,3407,load,2022-10-21,0.0,0.0
+Ordinary Val,H4,3407,load,2022-10-22,0.0,0.0
+Ordinary Val,H4,3407,load,2022-10-23,0.0,0.0
+Ordinary Val,H4,3407,load,2022-10-24,0.0,0.0
+Ordinary Val,H4,3407,load,2022-10-25,0.0,0.0
+Ordinary Val,H4,3407,load,2022-10-26,0.0,0.0
+Ordinary Val,H4,3407,load,2022-10-27,0.0,0.0
+Ordinary Val,H4,3407,load,2022-10-28,0.0,0.0
+Ordinary Val,H4,3407,load,2022-10-29,0.0,0.0
+Ordinary Val,H4,3407,load,2022-10-30,0.0,0.0
+Ordinary Val,H4,3407,load,2022-10-31,0.0,0.0
+Ordinary Val,H4,3407,load,2022-11-01,0.0,0.0
+Ordinary Val,H4,3407,load,2022-11-02,0.0,0.0
+Ordinary Val,H4,3407,load,2022-11-03,0.0,0.0
+Ordinary Val,H4,3407,load,2022-11-04,0.0,0.0
+Ordinary Val,H4,3407,load,2022-11-05,0.0,0.0
+Ordinary Val,H4,3407,load,2022-11-06,0.0,0.0
+Ordinary Val,H4,3407,load,2022-11-07,0.0,0.0
+Ordinary Val,H4,3407,load,2022-11-08,0.0,0.0
+Ordinary Val,H4,3407,load,2022-11-09,0.0,0.0
+Ordinary Val,H4,3407,load,2022-11-10,0.0,0.0
+Ordinary Val,H4,3407,load,2022-11-11,0.0,0.0
+Ordinary Val,H4,3407,load,2022-11-12,0.0,0.0
+Ordinary Val,H4,3407,load,2022-11-13,0.0,0.0
+Ordinary Val,H4,3407,load,2022-11-14,0.0,0.0
+Ordinary Val,H4,3407,load,2022-11-15,0.0,0.0
+Ordinary Val,H4,3407,load,2022-11-16,0.0,0.0
+Ordinary Val,H4,3407,load,2022-11-17,0.0,0.0
+Ordinary Val,H4,3407,load,2022-11-18,0.0,0.0
+Ordinary Val,H4,3407,load,2022-11-19,0.0,0.0
+Ordinary Val,H4,3407,load,2022-11-20,0.0,0.0
+Ordinary Val,H4,3407,load,2022-11-21,0.0,0.0
+Ordinary Val,H4,3407,load,2022-11-22,0.0,0.0
+Ordinary Val,H4,3407,load,2022-11-23,0.0,0.0
+Ordinary Val,H4,3407,load,2022-11-24,0.0,0.0
+Ordinary Val,H4,3407,load,2022-11-25,0.0,0.0
+Ordinary Val,H4,3407,load,2022-11-26,0.0,0.0
+Ordinary Val,H4,3407,load,2022-11-27,0.0,0.0
+Ordinary Val,H4,3407,pv,2022-09-21,0.0,0.0
+Ordinary Val,H4,3407,pv,2022-09-22,0.0,0.0
+Ordinary Val,H4,3407,pv,2022-09-23,0.0,0.0
+Ordinary Val,H4,3407,pv,2022-09-24,0.0,0.0
+Ordinary Val,H4,3407,pv,2022-09-25,0.0,0.0
+Ordinary Val,H4,3407,pv,2022-09-26,0.0,0.0
+Ordinary Val,H4,3407,pv,2022-09-27,0.0,0.0
+Ordinary Val,H4,3407,pv,2022-09-28,0.0,0.0
+Ordinary Val,H4,3407,pv,2022-09-29,0.0,0.0
+Ordinary Val,H4,3407,pv,2022-09-30,0.0,0.0
+Ordinary Val,H4,3407,pv,2022-10-01,0.0,0.0
+Ordinary Val,H4,3407,pv,2022-10-02,0.0,0.0
+Ordinary Val,H4,3407,pv,2022-10-03,0.0,0.0
+Ordinary Val,H4,3407,pv,2022-10-04,0.0,0.0
+Ordinary Val,H4,3407,pv,2022-10-05,0.0,0.0
+Ordinary Val,H4,3407,pv,2022-10-06,0.0,0.0
+Ordinary Val,H4,3407,pv,2022-10-07,0.0,0.0
+Ordinary Val,H4,3407,pv,2022-10-08,0.0,0.0
+Ordinary Val,H4,3407,pv,2022-10-09,0.0,0.0
+Ordinary Val,H4,3407,pv,2022-10-10,0.0,0.0
+Ordinary Val,H4,3407,pv,2022-10-11,0.0,0.0
+Ordinary Val,H4,3407,pv,2022-10-12,0.0,0.0
+Ordinary Val,H4,3407,pv,2022-10-13,0.0,0.0
+Ordinary Val,H4,3407,pv,2022-10-14,0.0,0.0
+Ordinary Val,H4,3407,pv,2022-10-15,0.0,0.0
+Ordinary Val,H4,3407,pv,2022-10-16,0.0,0.0
+Ordinary Val,H4,3407,pv,2022-10-17,0.0,0.0
+Ordinary Val,H4,3407,pv,2022-10-18,0.0,0.0
+Ordinary Val,H4,3407,pv,2022-10-19,0.0,0.0
+Ordinary Val,H4,3407,pv,2022-10-20,0.0,0.0
+Ordinary Val,H4,3407,pv,2022-10-21,0.0,0.0
+Ordinary Val,H4,3407,pv,2022-10-22,0.0,0.0
+Ordinary Val,H4,3407,pv,2022-10-23,0.0,0.0
+Ordinary Val,H4,3407,pv,2022-10-24,0.0,0.0
+Ordinary Val,H4,3407,pv,2022-10-25,0.0,0.0
+Ordinary Val,H4,3407,pv,2022-10-26,0.0,0.0
+Ordinary Val,H4,3407,pv,2022-10-27,0.0,0.0
+Ordinary Val,H4,3407,pv,2022-10-28,0.0,0.0
+Ordinary Val,H4,3407,pv,2022-10-29,0.0,0.0
+Ordinary Val,H4,3407,pv,2022-10-30,0.0,0.0
+Ordinary Val,H4,3407,pv,2022-10-31,0.0,0.0
+Ordinary Val,H4,3407,pv,2022-11-01,0.0,0.0
+Ordinary Val,H4,3407,pv,2022-11-02,0.0,0.0
+Ordinary Val,H4,3407,pv,2022-11-03,0.0,0.0
+Ordinary Val,H4,3407,pv,2022-11-04,0.0,0.0
+Ordinary Val,H4,3407,pv,2022-11-05,0.0,0.0
+Ordinary Val,H4,3407,pv,2022-11-06,0.0,0.0
+Ordinary Val,H4,3407,pv,2022-11-07,0.0,0.0
+Ordinary Val,H4,3407,pv,2022-11-08,0.0,0.0
+Ordinary Val,H4,3407,pv,2022-11-09,0.0,0.0
+Ordinary Val,H4,3407,pv,2022-11-10,0.0,0.0
+Ordinary Val,H4,3407,pv,2022-11-11,0.0,0.0
+Ordinary Val,H4,3407,pv,2022-11-12,0.0,0.0
+Ordinary Val,H4,3407,pv,2022-11-13,0.0,0.0
+Ordinary Val,H4,3407,pv,2022-11-14,0.0,0.0
+Ordinary Val,H4,3407,pv,2022-11-15,0.0,0.0
+Ordinary Val,H4,3407,pv,2022-11-16,0.0,0.0
+Ordinary Val,H4,3407,pv,2022-11-17,0.0,0.0
+Ordinary Val,H4,3407,pv,2022-11-18,0.0,0.0
+Ordinary Val,H4,3407,pv,2022-11-19,0.0,0.0
+Ordinary Val,H4,3407,pv,2022-11-20,0.0,0.0
+Ordinary Val,H4,3407,pv,2022-11-21,0.0,0.0
+Ordinary Val,H4,3407,pv,2022-11-22,0.0,0.0
+Ordinary Val,H4,3407,pv,2022-11-23,0.0,0.0
+Ordinary Val,H4,3407,pv,2022-11-24,0.0,0.0
+Ordinary Val,H4,3407,pv,2022-11-25,0.0,0.0
+Ordinary Val,H4,3407,pv,2022-11-26,0.0,0.0
+Ordinary Val,H4,3407,pv,2022-11-27,0.0,0.0
+Ordinary Val,H4,3407,wind,2022-09-21,0.0,0.0
+Ordinary Val,H4,3407,wind,2022-09-22,0.0,0.0
+Ordinary Val,H4,3407,wind,2022-09-23,0.0,0.0
+Ordinary Val,H4,3407,wind,2022-09-24,0.0,0.0
+Ordinary Val,H4,3407,wind,2022-09-25,0.0,0.0
+Ordinary Val,H4,3407,wind,2022-09-26,0.0,0.0
+Ordinary Val,H4,3407,wind,2022-09-27,0.0,0.0
+Ordinary Val,H4,3407,wind,2022-09-28,0.0,0.0
+Ordinary Val,H4,3407,wind,2022-09-29,0.0,0.0
+Ordinary Val,H4,3407,wind,2022-09-30,0.0,0.0
+Ordinary Val,H4,3407,wind,2022-10-01,0.0,0.0
+Ordinary Val,H4,3407,wind,2022-10-02,0.0,0.0
+Ordinary Val,H4,3407,wind,2022-10-03,0.0,0.0
+Ordinary Val,H4,3407,wind,2022-10-04,0.0,0.0
+Ordinary Val,H4,3407,wind,2022-10-05,0.0,0.0
+Ordinary Val,H4,3407,wind,2022-10-06,0.0,0.0
+Ordinary Val,H4,3407,wind,2022-10-07,0.0,0.0
+Ordinary Val,H4,3407,wind,2022-10-08,0.0,0.0
+Ordinary Val,H4,3407,wind,2022-10-09,0.0,0.0
+Ordinary Val,H4,3407,wind,2022-10-10,0.0,0.0
+Ordinary Val,H4,3407,wind,2022-10-11,0.0,0.0
+Ordinary Val,H4,3407,wind,2022-10-12,0.0,0.0
+Ordinary Val,H4,3407,wind,2022-10-13,0.0,0.0
+Ordinary Val,H4,3407,wind,2022-10-14,0.0,0.0
+Ordinary Val,H4,3407,wind,2022-10-15,0.0,0.0
+Ordinary Val,H4,3407,wind,2022-10-16,0.0,0.0
+Ordinary Val,H4,3407,wind,2022-10-17,0.0,0.0
+Ordinary Val,H4,3407,wind,2022-10-18,0.0,0.0
+Ordinary Val,H4,3407,wind,2022-10-19,0.0,0.0
+Ordinary Val,H4,3407,wind,2022-10-20,0.0,0.0
+Ordinary Val,H4,3407,wind,2022-10-21,0.0,0.0
+Ordinary Val,H4,3407,wind,2022-10-22,0.0,0.0
+Ordinary Val,H4,3407,wind,2022-10-23,0.0,0.0
+Ordinary Val,H4,3407,wind,2022-10-24,0.0,0.0
+Ordinary Val,H4,3407,wind,2022-10-25,0.0,0.0
+Ordinary Val,H4,3407,wind,2022-10-26,0.0,0.0
+Ordinary Val,H4,3407,wind,2022-10-27,0.0,0.0
+Ordinary Val,H4,3407,wind,2022-10-28,0.0,0.0
+Ordinary Val,H4,3407,wind,2022-10-29,0.0,0.0
+Ordinary Val,H4,3407,wind,2022-10-30,0.0,0.0
+Ordinary Val,H4,3407,wind,2022-10-31,0.0,0.0
+Ordinary Val,H4,3407,wind,2022-11-01,0.0,0.0
+Ordinary Val,H4,3407,wind,2022-11-02,0.0,0.0
+Ordinary Val,H4,3407,wind,2022-11-03,0.0,0.0
+Ordinary Val,H4,3407,wind,2022-11-04,0.0,0.0
+Ordinary Val,H4,3407,wind,2022-11-05,0.0,0.0
+Ordinary Val,H4,3407,wind,2022-11-06,0.0,0.0
+Ordinary Val,H4,3407,wind,2022-11-07,0.0,0.0
+Ordinary Val,H4,3407,wind,2022-11-08,0.0,0.0
+Ordinary Val,H4,3407,wind,2022-11-09,0.0,0.0
+Ordinary Val,H4,3407,wind,2022-11-10,0.0,0.0
+Ordinary Val,H4,3407,wind,2022-11-11,0.0,0.0
+Ordinary Val,H4,3407,wind,2022-11-12,0.0,0.0
+Ordinary Val,H4,3407,wind,2022-11-13,0.0,0.0
+Ordinary Val,H4,3407,wind,2022-11-14,0.0,0.0
+Ordinary Val,H4,3407,wind,2022-11-15,0.0,0.0
+Ordinary Val,H4,3407,wind,2022-11-16,0.0,0.0
+Ordinary Val,H4,3407,wind,2022-11-17,0.0,0.0
+Ordinary Val,H4,3407,wind,2022-11-18,0.0,0.0
+Ordinary Val,H4,3407,wind,2022-11-19,0.0,0.0
+Ordinary Val,H4,3407,wind,2022-11-20,0.0,0.0
+Ordinary Val,H4,3407,wind,2022-11-21,0.0,0.0
+Ordinary Val,H4,3407,wind,2022-11-22,0.0,0.0
+Ordinary Val,H4,3407,wind,2022-11-23,0.0,0.0
+Ordinary Val,H4,3407,wind,2022-11-24,0.0,0.0
+Ordinary Val,H4,3407,wind,2022-11-25,0.0,0.0
+Ordinary Val,H4,3407,wind,2022-11-26,0.0,0.0
+Ordinary Val,H4,3407,wind,2022-11-27,0.0,0.0
+Train Cold,H1,42,load,2022-01-10,0.0,0.0
+Train Cold,H1,42,load,2022-02-02,0.0,0.0
+Train Cold,H1,42,load,2022-02-12,0.0,0.0
+Train Cold,H1,42,load,2022-02-13,0.0,0.0
+Train Cold,H1,42,load,2022-02-14,0.0,0.0
+Train Cold,H1,42,load,2022-02-15,0.0,0.0
+Train Cold,H1,42,load,2022-02-16,0.0,0.0
+Train Cold,H1,42,load,2022-02-17,0.0,0.0
+Train Cold,H1,42,load,2022-02-19,0.0,0.0
+Train Cold,H1,42,pv,2022-01-10,0.0,0.0
+Train Cold,H1,42,pv,2022-02-02,0.0,0.0
+Train Cold,H1,42,pv,2022-02-12,0.0,0.0
+Train Cold,H1,42,pv,2022-02-13,0.0,0.0
+Train Cold,H1,42,pv,2022-02-14,0.0,0.0
+Train Cold,H1,42,pv,2022-02-15,0.0,0.0
+Train Cold,H1,42,pv,2022-02-16,0.0,0.0
+Train Cold,H1,42,pv,2022-02-17,0.0,0.0
+Train Cold,H1,42,pv,2022-02-19,0.0,0.0
+Train Cold,H1,42,wind,2022-01-10,0.0,0.0
+Train Cold,H1,42,wind,2022-02-02,0.0,0.0
+Train Cold,H1,42,wind,2022-02-12,0.0,0.0
+Train Cold,H1,42,wind,2022-02-13,0.0,0.0
+Train Cold,H1,42,wind,2022-02-14,0.0,0.0
+Train Cold,H1,42,wind,2022-02-15,0.0,0.0
+Train Cold,H1,42,wind,2022-02-16,0.0,0.0
+Train Cold,H1,42,wind,2022-02-17,0.0,0.0
+Train Cold,H1,42,wind,2022-02-19,0.0,0.0
+Train Cold,H1,3407,load,2022-01-10,0.0,0.0
+Train Cold,H1,3407,load,2022-02-02,0.0,0.0
+Train Cold,H1,3407,load,2022-02-12,0.0,0.0
+Train Cold,H1,3407,load,2022-02-13,0.0,0.0
+Train Cold,H1,3407,load,2022-02-14,0.0,0.0
+Train Cold,H1,3407,load,2022-02-15,0.0,0.0
+Train Cold,H1,3407,load,2022-02-16,0.0,0.0
+Train Cold,H1,3407,load,2022-02-17,0.0,0.0
+Train Cold,H1,3407,load,2022-02-19,0.0,0.0
+Train Cold,H1,3407,pv,2022-01-10,0.0,0.0
+Train Cold,H1,3407,pv,2022-02-02,0.0,0.0
+Train Cold,H1,3407,pv,2022-02-12,0.0,0.0
+Train Cold,H1,3407,pv,2022-02-13,0.0,0.0
+Train Cold,H1,3407,pv,2022-02-14,0.0,0.0
+Train Cold,H1,3407,pv,2022-02-15,0.0,0.0
+Train Cold,H1,3407,pv,2022-02-16,0.0,0.0
+Train Cold,H1,3407,pv,2022-02-17,0.0,0.0
+Train Cold,H1,3407,pv,2022-02-19,0.0,0.0
+Train Cold,H1,3407,wind,2022-01-10,0.0,0.0
+Train Cold,H1,3407,wind,2022-02-02,0.0,0.0
+Train Cold,H1,3407,wind,2022-02-12,0.0,0.0
+Train Cold,H1,3407,wind,2022-02-13,0.0,0.0
+Train Cold,H1,3407,wind,2022-02-14,0.0,0.0
+Train Cold,H1,3407,wind,2022-02-15,0.0,0.0
+Train Cold,H1,3407,wind,2022-02-16,0.0,0.0
+Train Cold,H1,3407,wind,2022-02-17,0.0,0.0
+Train Cold,H1,3407,wind,2022-02-19,0.0,0.0
+Train Cold,H2,42,load,2022-01-10,0.0,0.0
+Train Cold,H2,42,load,2022-02-02,0.0,0.0
+Train Cold,H2,42,load,2022-02-12,0.0,0.0
+Train Cold,H2,42,load,2022-02-13,0.0,0.0
+Train Cold,H2,42,load,2022-02-14,0.0,0.0
+Train Cold,H2,42,load,2022-02-15,0.0,0.0
+Train Cold,H2,42,load,2022-02-16,0.0,0.0
+Train Cold,H2,42,load,2022-02-17,0.0,0.0
+Train Cold,H2,42,load,2022-02-19,0.0,0.0
+Train Cold,H2,42,pv,2022-01-10,0.0,0.0
+Train Cold,H2,42,pv,2022-02-02,0.0,0.0
+Train Cold,H2,42,pv,2022-02-12,0.0,0.0
+Train Cold,H2,42,pv,2022-02-13,0.0,0.0
+Train Cold,H2,42,pv,2022-02-14,0.0,0.0
+Train Cold,H2,42,pv,2022-02-15,0.0,0.0
+Train Cold,H2,42,pv,2022-02-16,0.0,0.0
+Train Cold,H2,42,pv,2022-02-17,0.0,0.0
+Train Cold,H2,42,pv,2022-02-19,0.0,0.0
+Train Cold,H2,42,wind,2022-01-10,0.0,0.0
+Train Cold,H2,42,wind,2022-02-02,0.0,0.0
+Train Cold,H2,42,wind,2022-02-12,0.0,0.0
+Train Cold,H2,42,wind,2022-02-13,0.0,0.0
+Train Cold,H2,42,wind,2022-02-14,0.0,0.0
+Train Cold,H2,42,wind,2022-02-15,0.0,0.0
+Train Cold,H2,42,wind,2022-02-16,0.0,0.0
+Train Cold,H2,42,wind,2022-02-17,0.0,0.0
+Train Cold,H2,42,wind,2022-02-19,0.0,0.0
+Train Cold,H2,3407,load,2022-01-10,0.0,0.0
+Train Cold,H2,3407,load,2022-02-02,0.0,0.0
+Train Cold,H2,3407,load,2022-02-12,0.0,0.0
+Train Cold,H2,3407,load,2022-02-13,0.0,0.0
+Train Cold,H2,3407,load,2022-02-14,0.0,0.0
+Train Cold,H2,3407,load,2022-02-15,0.0,0.0
+Train Cold,H2,3407,load,2022-02-16,0.0,0.0
+Train Cold,H2,3407,load,2022-02-17,0.0,0.0
+Train Cold,H2,3407,load,2022-02-19,0.0,0.0
+Train Cold,H2,3407,pv,2022-01-10,0.0,0.0
+Train Cold,H2,3407,pv,2022-02-02,0.0,0.0
+Train Cold,H2,3407,pv,2022-02-12,0.0,0.0
+Train Cold,H2,3407,pv,2022-02-13,0.0,0.0
+Train Cold,H2,3407,pv,2022-02-14,0.0,0.0
+Train Cold,H2,3407,pv,2022-02-15,0.0,0.0
+Train Cold,H2,3407,pv,2022-02-16,0.0,0.0
+Train Cold,H2,3407,pv,2022-02-17,0.0,0.0
+Train Cold,H2,3407,pv,2022-02-19,0.0,0.0
+Train Cold,H2,3407,wind,2022-01-10,0.0,0.0
+Train Cold,H2,3407,wind,2022-02-02,0.0,0.0
+Train Cold,H2,3407,wind,2022-02-12,0.0,0.0
+Train Cold,H2,3407,wind,2022-02-13,0.0,0.0
+Train Cold,H2,3407,wind,2022-02-14,0.0,0.0
+Train Cold,H2,3407,wind,2022-02-15,0.0,0.0
+Train Cold,H2,3407,wind,2022-02-16,0.0,0.0
+Train Cold,H2,3407,wind,2022-02-17,0.0,0.0
+Train Cold,H2,3407,wind,2022-02-19,0.0,0.0
+Train Cold,H3-Dynamic,42,load,2022-01-10,0.005207141180915698,0.004237412139279797
+Train Cold,H3-Dynamic,42,load,2022-02-02,0.005665704673005614,0.005497922526225351
+Train Cold,H3-Dynamic,42,load,2022-02-12,0.0156263342089337,0.024834371878783047
+Train Cold,H3-Dynamic,42,load,2022-02-13,0.0065028115480976175,0.01990694043233282
+Train Cold,H3-Dynamic,42,load,2022-02-14,0.0024186426230851914,0.0064279823602222345
+Train Cold,H3-Dynamic,42,load,2022-02-15,0.00341782353163193,0.006394391735870579
+Train Cold,H3-Dynamic,42,load,2022-02-16,0.00478465340820641,0.00527200822311152
+Train Cold,H3-Dynamic,42,load,2022-02-17,0.003556259767560622,0.007954496504572276
+Train Cold,H3-Dynamic,42,load,2022-02-19,0.002548844655358209,0.0036750918505196184
+Train Cold,H3-Dynamic,42,pv,2022-01-10,0.0009825635183663857,0.001098423205733627
+Train Cold,H3-Dynamic,42,pv,2022-02-02,0.0009890686335685013,0.0006394940033507246
+Train Cold,H3-Dynamic,42,pv,2022-02-12,0.0029792050819858825,0.0006075625031540048
+Train Cold,H3-Dynamic,42,pv,2022-02-13,0.0007935470167323689,0.0009860348879222598
+Train Cold,H3-Dynamic,42,pv,2022-02-14,0.0015792990886014466,0.0007711301092209758
+Train Cold,H3-Dynamic,42,pv,2022-02-15,0.0006940994322678917,0.000563107221684363
+Train Cold,H3-Dynamic,42,pv,2022-02-16,0.0008569860243276509,0.0008820676401511185
+Train Cold,H3-Dynamic,42,pv,2022-02-17,0.0012059989372856649,0.0006736545673911247
+Train Cold,H3-Dynamic,42,pv,2022-02-19,0.0006451447297897896,0.00047360476558735043
+Train Cold,H3-Dynamic,42,wind,2022-01-10,0.0027179388009790505,0.01452161161864036
+Train Cold,H3-Dynamic,42,wind,2022-02-02,0.0036068746989985205,0.031676263671427854
+Train Cold,H3-Dynamic,42,wind,2022-02-12,0.007458639121432504,0.058428499765944046
+Train Cold,H3-Dynamic,42,wind,2022-02-13,0.003230035289489133,0.016103350963356036
+Train Cold,H3-Dynamic,42,wind,2022-02-14,0.005552567271254034,0.03975185205158644
+Train Cold,H3-Dynamic,42,wind,2022-02-15,0.0026204454949694945,0.017000792884544823
+Train Cold,H3-Dynamic,42,wind,2022-02-16,0.003293636241535012,0.034877491046343745
+Train Cold,H3-Dynamic,42,wind,2022-02-17,0.00404002166160394,0.019317514120017344
+Train Cold,H3-Dynamic,42,wind,2022-02-19,0.0019467908175284437,0.013435155242772556
+Train Cold,H3-Dynamic,3407,load,2022-01-10,8.141859018727386e-05,0.023733638651828974
+Train Cold,H3-Dynamic,3407,load,2022-02-02,9.21992253975337e-05,0.031006486835856748
+Train Cold,H3-Dynamic,3407,load,2022-02-12,3.942051127248937e-05,0.009940271484284852
+Train Cold,H3-Dynamic,3407,load,2022-02-13,0.00016314098403970873,0.04575620563812385
+Train Cold,H3-Dynamic,3407,load,2022-02-14,8.573462841237828e-05,0.02707492069603067
+Train Cold,H3-Dynamic,3407,load,2022-02-15,0.00011912976554674633,0.0351193507610377
+Train Cold,H3-Dynamic,3407,load,2022-02-16,0.00010972775786418732,0.034682285939467074
+Train Cold,H3-Dynamic,3407,load,2022-02-17,0.0001859087546491576,0.054497813445163704
+Train Cold,H3-Dynamic,3407,load,2022-02-19,7.031866358140205e-05,0.018643575625225853
+Train Cold,H3-Dynamic,3407,pv,2022-01-10,0.0034681284152443875,0.0008974212546849263
+Train Cold,H3-Dynamic,3407,pv,2022-02-02,0.00277846752861873,0.000505146798179312
+Train Cold,H3-Dynamic,3407,pv,2022-02-12,0.003194721069363138,0.001191940579126805
+Train Cold,H3-Dynamic,3407,pv,2022-02-13,0.006853034621655556,0.00126003449450382
+Train Cold,H3-Dynamic,3407,pv,2022-02-14,0.002542801513859762,0.0005553562777070522
+Train Cold,H3-Dynamic,3407,pv,2022-02-15,0.002681419939188771,0.0007155061620448813
+Train Cold,H3-Dynamic,3407,pv,2022-02-16,0.002641959511496075,0.0005903204290189979
+Train Cold,H3-Dynamic,3407,pv,2022-02-17,0.0031699957907690307,0.0007538170002533172
+Train Cold,H3-Dynamic,3407,pv,2022-02-19,0.0006851515333363306,0.00034972625935655
+Train Cold,H3-Dynamic,3407,wind,2022-01-10,0.0012852721595151223,0.0012521449665176343
+Train Cold,H3-Dynamic,3407,wind,2022-02-02,0.0015132652197559365,0.001797053952925582
+Train Cold,H3-Dynamic,3407,wind,2022-02-12,0.006970757496832093,0.004288167046076982
+Train Cold,H3-Dynamic,3407,wind,2022-02-13,0.0020645791869529206,0.0008610757737181125
+Train Cold,H3-Dynamic,3407,wind,2022-02-14,0.0017716431724798967,0.002397514658951317
+Train Cold,H3-Dynamic,3407,wind,2022-02-15,0.0011628899343600542,0.0014298455763317624
+Train Cold,H3-Dynamic,3407,wind,2022-02-16,0.001144454853669522,0.0021726511576233803
+Train Cold,H3-Dynamic,3407,wind,2022-02-17,0.0017053645679865111,0.0033539133424036675
+Train Cold,H3-Dynamic,3407,wind,2022-02-19,0.0010576300778724875,0.00128658427797424
+Train Cold,H3-Static,42,load,2022-01-10,0.0,0.0
+Train Cold,H3-Static,42,load,2022-02-02,0.0,0.0
+Train Cold,H3-Static,42,load,2022-02-12,0.0,0.0
+Train Cold,H3-Static,42,load,2022-02-13,0.0,0.0
+Train Cold,H3-Static,42,load,2022-02-14,0.0,0.0
+Train Cold,H3-Static,42,load,2022-02-15,0.0,0.0
+Train Cold,H3-Static,42,load,2022-02-16,0.0,0.0
+Train Cold,H3-Static,42,load,2022-02-17,0.0,0.0
+Train Cold,H3-Static,42,load,2022-02-19,0.0,0.0
+Train Cold,H3-Static,42,pv,2022-01-10,0.0,0.0
+Train Cold,H3-Static,42,pv,2022-02-02,0.0,0.0
+Train Cold,H3-Static,42,pv,2022-02-12,0.0,0.0
+Train Cold,H3-Static,42,pv,2022-02-13,0.0,0.0
+Train Cold,H3-Static,42,pv,2022-02-14,0.0,0.0
+Train Cold,H3-Static,42,pv,2022-02-15,0.0,0.0
+Train Cold,H3-Static,42,pv,2022-02-16,0.0,0.0
+Train Cold,H3-Static,42,pv,2022-02-17,0.0,0.0
+Train Cold,H3-Static,42,pv,2022-02-19,0.0,0.0
+Train Cold,H3-Static,42,wind,2022-01-10,0.0,0.0
+Train Cold,H3-Static,42,wind,2022-02-02,0.0,0.0
+Train Cold,H3-Static,42,wind,2022-02-12,0.0,0.0
+Train Cold,H3-Static,42,wind,2022-02-13,0.0,0.0
+Train Cold,H3-Static,42,wind,2022-02-14,0.0,0.0
+Train Cold,H3-Static,42,wind,2022-02-15,0.0,0.0
+Train Cold,H3-Static,42,wind,2022-02-16,0.0,0.0
+Train Cold,H3-Static,42,wind,2022-02-17,0.0,0.0
+Train Cold,H3-Static,42,wind,2022-02-19,0.0,0.0
+Train Cold,H3-Static,3407,load,2022-01-10,0.0,0.0
+Train Cold,H3-Static,3407,load,2022-02-02,0.0,0.0
+Train Cold,H3-Static,3407,load,2022-02-12,0.0,0.0
+Train Cold,H3-Static,3407,load,2022-02-13,0.0,0.0
+Train Cold,H3-Static,3407,load,2022-02-14,0.0,0.0
+Train Cold,H3-Static,3407,load,2022-02-15,0.0,0.0
+Train Cold,H3-Static,3407,load,2022-02-16,0.0,0.0
+Train Cold,H3-Static,3407,load,2022-02-17,0.0,0.0
+Train Cold,H3-Static,3407,load,2022-02-19,0.0,0.0
+Train Cold,H3-Static,3407,pv,2022-01-10,0.0,0.0
+Train Cold,H3-Static,3407,pv,2022-02-02,0.0,0.0
+Train Cold,H3-Static,3407,pv,2022-02-12,0.0,0.0
+Train Cold,H3-Static,3407,pv,2022-02-13,0.0,0.0
+Train Cold,H3-Static,3407,pv,2022-02-14,0.0,0.0
+Train Cold,H3-Static,3407,pv,2022-02-15,0.0,0.0
+Train Cold,H3-Static,3407,pv,2022-02-16,0.0,0.0
+Train Cold,H3-Static,3407,pv,2022-02-17,0.0,0.0
+Train Cold,H3-Static,3407,pv,2022-02-19,0.0,0.0
+Train Cold,H3-Static,3407,wind,2022-01-10,0.0,0.0
+Train Cold,H3-Static,3407,wind,2022-02-02,0.0,0.0
+Train Cold,H3-Static,3407,wind,2022-02-12,0.0,0.0
+Train Cold,H3-Static,3407,wind,2022-02-13,0.0,0.0
+Train Cold,H3-Static,3407,wind,2022-02-14,0.0,0.0
+Train Cold,H3-Static,3407,wind,2022-02-15,0.0,0.0
+Train Cold,H3-Static,3407,wind,2022-02-16,0.0,0.0
+Train Cold,H3-Static,3407,wind,2022-02-17,0.0,0.0
+Train Cold,H3-Static,3407,wind,2022-02-19,0.0,0.0
+Train Cold,H4,42,load,2022-01-10,0.0,0.0
+Train Cold,H4,42,load,2022-02-02,0.0,0.0
+Train Cold,H4,42,load,2022-02-12,0.0,0.0
+Train Cold,H4,42,load,2022-02-13,0.0,0.0
+Train Cold,H4,42,load,2022-02-14,0.0,0.0
+Train Cold,H4,42,load,2022-02-15,0.0,0.0
+Train Cold,H4,42,load,2022-02-16,0.0,0.0
+Train Cold,H4,42,load,2022-02-17,0.0,0.0
+Train Cold,H4,42,load,2022-02-19,0.0,0.0
+Train Cold,H4,42,pv,2022-01-10,0.0,0.0
+Train Cold,H4,42,pv,2022-02-02,0.0,0.0
+Train Cold,H4,42,pv,2022-02-12,0.0,0.0
+Train Cold,H4,42,pv,2022-02-13,0.0,0.0
+Train Cold,H4,42,pv,2022-02-14,0.0,0.0
+Train Cold,H4,42,pv,2022-02-15,0.0,0.0
+Train Cold,H4,42,pv,2022-02-16,0.0,0.0
+Train Cold,H4,42,pv,2022-02-17,0.0,0.0
+Train Cold,H4,42,pv,2022-02-19,0.0,0.0
+Train Cold,H4,42,wind,2022-01-10,0.0,0.0
+Train Cold,H4,42,wind,2022-02-02,0.0,0.0
+Train Cold,H4,42,wind,2022-02-12,0.0,0.0
+Train Cold,H4,42,wind,2022-02-13,0.0,0.0
+Train Cold,H4,42,wind,2022-02-14,0.0,0.0
+Train Cold,H4,42,wind,2022-02-15,0.0,0.0
+Train Cold,H4,42,wind,2022-02-16,0.0,0.0
+Train Cold,H4,42,wind,2022-02-17,0.0,0.0
+Train Cold,H4,42,wind,2022-02-19,0.0,0.0
+Train Cold,H4,3407,load,2022-01-10,0.0,0.0
+Train Cold,H4,3407,load,2022-02-02,0.0,0.0
+Train Cold,H4,3407,load,2022-02-12,0.0,0.0
+Train Cold,H4,3407,load,2022-02-13,0.0,0.0
+Train Cold,H4,3407,load,2022-02-14,0.0,0.0
+Train Cold,H4,3407,load,2022-02-15,0.0,0.0
+Train Cold,H4,3407,load,2022-02-16,0.0,0.0
+Train Cold,H4,3407,load,2022-02-17,0.0,0.0
+Train Cold,H4,3407,load,2022-02-19,0.0,0.0
+Train Cold,H4,3407,pv,2022-01-10,0.0,0.0
+Train Cold,H4,3407,pv,2022-02-02,0.0,0.0
+Train Cold,H4,3407,pv,2022-02-12,0.0,0.0
+Train Cold,H4,3407,pv,2022-02-13,0.0,0.0
+Train Cold,H4,3407,pv,2022-02-14,0.0,0.0
+Train Cold,H4,3407,pv,2022-02-15,0.0,0.0
+Train Cold,H4,3407,pv,2022-02-16,0.0,0.0
+Train Cold,H4,3407,pv,2022-02-17,0.0,0.0
+Train Cold,H4,3407,pv,2022-02-19,0.0,0.0
+Train Cold,H4,3407,wind,2022-01-10,0.0,0.0
+Train Cold,H4,3407,wind,2022-02-02,0.0,0.0
+Train Cold,H4,3407,wind,2022-02-12,0.0,0.0
+Train Cold,H4,3407,wind,2022-02-13,0.0,0.0
+Train Cold,H4,3407,wind,2022-02-14,0.0,0.0
+Train Cold,H4,3407,wind,2022-02-15,0.0,0.0
+Train Cold,H4,3407,wind,2022-02-16,0.0,0.0
+Train Cold,H4,3407,wind,2022-02-17,0.0,0.0
+Train Cold,H4,3407,wind,2022-02-19,0.0,0.0
+Train high noncold,H1,42,load,2022-01-04,0.0,0.0
+Train high noncold,H1,42,load,2022-01-05,0.0,0.0
+Train high noncold,H1,42,load,2022-01-06,0.0,0.0
+Train high noncold,H1,42,load,2022-01-11,0.0,0.0
+Train high noncold,H1,42,load,2022-01-19,0.0,0.0
+Train high noncold,H1,42,load,2022-01-20,0.0,0.0
+Train high noncold,H1,42,load,2022-01-22,0.0,0.0
+Train high noncold,H1,42,load,2022-01-23,0.0,0.0
+Train high noncold,H1,42,load,2022-01-26,0.0,0.0
+Train high noncold,H1,42,load,2022-01-28,0.0,0.0
+Train high noncold,H1,42,load,2022-01-29,0.0,0.0
+Train high noncold,H1,42,load,2022-01-30,0.0,0.0
+Train high noncold,H1,42,load,2022-02-07,0.0,0.0
+Train high noncold,H1,42,load,2022-02-08,0.0,0.0
+Train high noncold,H1,42,load,2022-02-09,0.0,0.0
+Train high noncold,H1,42,load,2022-02-18,0.0,0.0
+Train high noncold,H1,42,load,2022-02-20,0.0,0.0
+Train high noncold,H1,42,load,2022-02-22,0.0,0.0
+Train high noncold,H1,42,load,2022-02-23,0.0,0.0
+Train high noncold,H1,42,load,2022-02-24,0.0,0.0
+Train high noncold,H1,42,load,2022-02-25,0.0,0.0
+Train high noncold,H1,42,pv,2022-01-04,0.0,0.0
+Train high noncold,H1,42,pv,2022-01-05,0.0,0.0
+Train high noncold,H1,42,pv,2022-01-06,0.0,0.0
+Train high noncold,H1,42,pv,2022-01-11,0.0,0.0
+Train high noncold,H1,42,pv,2022-01-19,0.0,0.0
+Train high noncold,H1,42,pv,2022-01-20,0.0,0.0
+Train high noncold,H1,42,pv,2022-01-22,0.0,0.0
+Train high noncold,H1,42,pv,2022-01-23,0.0,0.0
+Train high noncold,H1,42,pv,2022-01-26,0.0,0.0
+Train high noncold,H1,42,pv,2022-01-28,0.0,0.0
+Train high noncold,H1,42,pv,2022-01-29,0.0,0.0
+Train high noncold,H1,42,pv,2022-01-30,0.0,0.0
+Train high noncold,H1,42,pv,2022-02-07,0.0,0.0
+Train high noncold,H1,42,pv,2022-02-08,0.0,0.0
+Train high noncold,H1,42,pv,2022-02-09,0.0,0.0
+Train high noncold,H1,42,pv,2022-02-18,0.0,0.0
+Train high noncold,H1,42,pv,2022-02-20,0.0,0.0
+Train high noncold,H1,42,pv,2022-02-22,0.0,0.0
+Train high noncold,H1,42,pv,2022-02-23,0.0,0.0
+Train high noncold,H1,42,pv,2022-02-24,0.0,0.0
+Train high noncold,H1,42,pv,2022-02-25,0.0,0.0
+Train high noncold,H1,42,wind,2022-01-04,0.0,0.0
+Train high noncold,H1,42,wind,2022-01-05,0.0,0.0
+Train high noncold,H1,42,wind,2022-01-06,0.0,0.0
+Train high noncold,H1,42,wind,2022-01-11,0.0,0.0
+Train high noncold,H1,42,wind,2022-01-19,0.0,0.0
+Train high noncold,H1,42,wind,2022-01-20,0.0,0.0
+Train high noncold,H1,42,wind,2022-01-22,0.0,0.0
+Train high noncold,H1,42,wind,2022-01-23,0.0,0.0
+Train high noncold,H1,42,wind,2022-01-26,0.0,0.0
+Train high noncold,H1,42,wind,2022-01-28,0.0,0.0
+Train high noncold,H1,42,wind,2022-01-29,0.0,0.0
+Train high noncold,H1,42,wind,2022-01-30,0.0,0.0
+Train high noncold,H1,42,wind,2022-02-07,0.0,0.0
+Train high noncold,H1,42,wind,2022-02-08,0.0,0.0
+Train high noncold,H1,42,wind,2022-02-09,0.0,0.0
+Train high noncold,H1,42,wind,2022-02-18,0.0,0.0
+Train high noncold,H1,42,wind,2022-02-20,0.0,0.0
+Train high noncold,H1,42,wind,2022-02-22,0.0,0.0
+Train high noncold,H1,42,wind,2022-02-23,0.0,0.0
+Train high noncold,H1,42,wind,2022-02-24,0.0,0.0
+Train high noncold,H1,42,wind,2022-02-25,0.0,0.0
+Train high noncold,H1,3407,load,2022-01-04,0.0,0.0
+Train high noncold,H1,3407,load,2022-01-05,0.0,0.0
+Train high noncold,H1,3407,load,2022-01-06,0.0,0.0
+Train high noncold,H1,3407,load,2022-01-11,0.0,0.0
+Train high noncold,H1,3407,load,2022-01-19,0.0,0.0
+Train high noncold,H1,3407,load,2022-01-20,0.0,0.0
+Train high noncold,H1,3407,load,2022-01-22,0.0,0.0
+Train high noncold,H1,3407,load,2022-01-23,0.0,0.0
+Train high noncold,H1,3407,load,2022-01-26,0.0,0.0
+Train high noncold,H1,3407,load,2022-01-28,0.0,0.0
+Train high noncold,H1,3407,load,2022-01-29,0.0,0.0
+Train high noncold,H1,3407,load,2022-01-30,0.0,0.0
+Train high noncold,H1,3407,load,2022-02-07,0.0,0.0
+Train high noncold,H1,3407,load,2022-02-08,0.0,0.0
+Train high noncold,H1,3407,load,2022-02-09,0.0,0.0
+Train high noncold,H1,3407,load,2022-02-18,0.0,0.0
+Train high noncold,H1,3407,load,2022-02-20,0.0,0.0
+Train high noncold,H1,3407,load,2022-02-22,0.0,0.0
+Train high noncold,H1,3407,load,2022-02-23,0.0,0.0
+Train high noncold,H1,3407,load,2022-02-24,0.0,0.0
+Train high noncold,H1,3407,load,2022-02-25,0.0,0.0
+Train high noncold,H1,3407,pv,2022-01-04,0.0,0.0
+Train high noncold,H1,3407,pv,2022-01-05,0.0,0.0
+Train high noncold,H1,3407,pv,2022-01-06,0.0,0.0
+Train high noncold,H1,3407,pv,2022-01-11,0.0,0.0
+Train high noncold,H1,3407,pv,2022-01-19,0.0,0.0
+Train high noncold,H1,3407,pv,2022-01-20,0.0,0.0
+Train high noncold,H1,3407,pv,2022-01-22,0.0,0.0
+Train high noncold,H1,3407,pv,2022-01-23,0.0,0.0
+Train high noncold,H1,3407,pv,2022-01-26,0.0,0.0
+Train high noncold,H1,3407,pv,2022-01-28,0.0,0.0
+Train high noncold,H1,3407,pv,2022-01-29,0.0,0.0
+Train high noncold,H1,3407,pv,2022-01-30,0.0,0.0
+Train high noncold,H1,3407,pv,2022-02-07,0.0,0.0
+Train high noncold,H1,3407,pv,2022-02-08,0.0,0.0
+Train high noncold,H1,3407,pv,2022-02-09,0.0,0.0
+Train high noncold,H1,3407,pv,2022-02-18,0.0,0.0
+Train high noncold,H1,3407,pv,2022-02-20,0.0,0.0
+Train high noncold,H1,3407,pv,2022-02-22,0.0,0.0
+Train high noncold,H1,3407,pv,2022-02-23,0.0,0.0
+Train high noncold,H1,3407,pv,2022-02-24,0.0,0.0
+Train high noncold,H1,3407,pv,2022-02-25,0.0,0.0
+Train high noncold,H1,3407,wind,2022-01-04,0.0,0.0
+Train high noncold,H1,3407,wind,2022-01-05,0.0,0.0
+Train high noncold,H1,3407,wind,2022-01-06,0.0,0.0
+Train high noncold,H1,3407,wind,2022-01-11,0.0,0.0
+Train high noncold,H1,3407,wind,2022-01-19,0.0,0.0
+Train high noncold,H1,3407,wind,2022-01-20,0.0,0.0
+Train high noncold,H1,3407,wind,2022-01-22,0.0,0.0
+Train high noncold,H1,3407,wind,2022-01-23,0.0,0.0
+Train high noncold,H1,3407,wind,2022-01-26,0.0,0.0
+Train high noncold,H1,3407,wind,2022-01-28,0.0,0.0
+Train high noncold,H1,3407,wind,2022-01-29,0.0,0.0
+Train high noncold,H1,3407,wind,2022-01-30,0.0,0.0
+Train high noncold,H1,3407,wind,2022-02-07,0.0,0.0
+Train high noncold,H1,3407,wind,2022-02-08,0.0,0.0
+Train high noncold,H1,3407,wind,2022-02-09,0.0,0.0
+Train high noncold,H1,3407,wind,2022-02-18,0.0,0.0
+Train high noncold,H1,3407,wind,2022-02-20,0.0,0.0
+Train high noncold,H1,3407,wind,2022-02-22,0.0,0.0
+Train high noncold,H1,3407,wind,2022-02-23,0.0,0.0
+Train high noncold,H1,3407,wind,2022-02-24,0.0,0.0
+Train high noncold,H1,3407,wind,2022-02-25,0.0,0.0
+Train high noncold,H2,42,load,2022-01-04,0.0,0.0
+Train high noncold,H2,42,load,2022-01-05,0.0,0.0
+Train high noncold,H2,42,load,2022-01-06,0.0,0.0
+Train high noncold,H2,42,load,2022-01-11,0.0,0.0
+Train high noncold,H2,42,load,2022-01-19,0.0,0.0
+Train high noncold,H2,42,load,2022-01-20,0.0,0.0
+Train high noncold,H2,42,load,2022-01-22,0.0,0.0
+Train high noncold,H2,42,load,2022-01-23,0.0,0.0
+Train high noncold,H2,42,load,2022-01-26,0.0,0.0
+Train high noncold,H2,42,load,2022-01-28,0.0,0.0
+Train high noncold,H2,42,load,2022-01-29,0.0,0.0
+Train high noncold,H2,42,load,2022-01-30,0.0,0.0
+Train high noncold,H2,42,load,2022-02-07,0.0,0.0
+Train high noncold,H2,42,load,2022-02-08,0.0,0.0
+Train high noncold,H2,42,load,2022-02-09,0.0,0.0
+Train high noncold,H2,42,load,2022-02-18,0.0,0.0
+Train high noncold,H2,42,load,2022-02-20,0.0,0.0
+Train high noncold,H2,42,load,2022-02-22,0.0,0.0
+Train high noncold,H2,42,load,2022-02-23,0.0,0.0
+Train high noncold,H2,42,load,2022-02-24,0.0,0.0
+Train high noncold,H2,42,load,2022-02-25,0.0,0.0
+Train high noncold,H2,42,pv,2022-01-04,0.0,0.0
+Train high noncold,H2,42,pv,2022-01-05,0.0,0.0
+Train high noncold,H2,42,pv,2022-01-06,0.0,0.0
+Train high noncold,H2,42,pv,2022-01-11,0.0,0.0
+Train high noncold,H2,42,pv,2022-01-19,0.0,0.0
+Train high noncold,H2,42,pv,2022-01-20,0.0,0.0
+Train high noncold,H2,42,pv,2022-01-22,0.0,0.0
+Train high noncold,H2,42,pv,2022-01-23,0.0,0.0
+Train high noncold,H2,42,pv,2022-01-26,0.0,0.0
+Train high noncold,H2,42,pv,2022-01-28,0.0,0.0
+Train high noncold,H2,42,pv,2022-01-29,0.0,0.0
+Train high noncold,H2,42,pv,2022-01-30,0.0,0.0
+Train high noncold,H2,42,pv,2022-02-07,0.0,0.0
+Train high noncold,H2,42,pv,2022-02-08,0.0,0.0
+Train high noncold,H2,42,pv,2022-02-09,0.0,0.0
+Train high noncold,H2,42,pv,2022-02-18,0.0,0.0
+Train high noncold,H2,42,pv,2022-02-20,0.0,0.0
+Train high noncold,H2,42,pv,2022-02-22,0.0,0.0
+Train high noncold,H2,42,pv,2022-02-23,0.0,0.0
+Train high noncold,H2,42,pv,2022-02-24,0.0,0.0
+Train high noncold,H2,42,pv,2022-02-25,0.0,0.0
+Train high noncold,H2,42,wind,2022-01-04,0.0,0.0
+Train high noncold,H2,42,wind,2022-01-05,0.0,0.0
+Train high noncold,H2,42,wind,2022-01-06,0.0,0.0
+Train high noncold,H2,42,wind,2022-01-11,0.0,0.0
+Train high noncold,H2,42,wind,2022-01-19,0.0,0.0
+Train high noncold,H2,42,wind,2022-01-20,0.0,0.0
+Train high noncold,H2,42,wind,2022-01-22,0.0,0.0
+Train high noncold,H2,42,wind,2022-01-23,0.0,0.0
+Train high noncold,H2,42,wind,2022-01-26,0.0,0.0
+Train high noncold,H2,42,wind,2022-01-28,0.0,0.0
+Train high noncold,H2,42,wind,2022-01-29,0.0,0.0
+Train high noncold,H2,42,wind,2022-01-30,0.0,0.0
+Train high noncold,H2,42,wind,2022-02-07,0.0,0.0
+Train high noncold,H2,42,wind,2022-02-08,0.0,0.0
+Train high noncold,H2,42,wind,2022-02-09,0.0,0.0
+Train high noncold,H2,42,wind,2022-02-18,0.0,0.0
+Train high noncold,H2,42,wind,2022-02-20,0.0,0.0
+Train high noncold,H2,42,wind,2022-02-22,0.0,0.0
+Train high noncold,H2,42,wind,2022-02-23,0.0,0.0
+Train high noncold,H2,42,wind,2022-02-24,0.0,0.0
+Train high noncold,H2,42,wind,2022-02-25,0.0,0.0
+Train high noncold,H2,3407,load,2022-01-04,0.0,0.0
+Train high noncold,H2,3407,load,2022-01-05,0.0,0.0
+Train high noncold,H2,3407,load,2022-01-06,0.0,0.0
+Train high noncold,H2,3407,load,2022-01-11,0.0,0.0
+Train high noncold,H2,3407,load,2022-01-19,0.0,0.0
+Train high noncold,H2,3407,load,2022-01-20,0.0,0.0
+Train high noncold,H2,3407,load,2022-01-22,0.0,0.0
+Train high noncold,H2,3407,load,2022-01-23,0.0,0.0
+Train high noncold,H2,3407,load,2022-01-26,0.0,0.0
+Train high noncold,H2,3407,load,2022-01-28,0.0,0.0
+Train high noncold,H2,3407,load,2022-01-29,0.0,0.0
+Train high noncold,H2,3407,load,2022-01-30,0.0,0.0
+Train high noncold,H2,3407,load,2022-02-07,0.0,0.0
+Train high noncold,H2,3407,load,2022-02-08,0.0,0.0
+Train high noncold,H2,3407,load,2022-02-09,0.0,0.0
+Train high noncold,H2,3407,load,2022-02-18,0.0,0.0
+Train high noncold,H2,3407,load,2022-02-20,0.0,0.0
+Train high noncold,H2,3407,load,2022-02-22,0.0,0.0
+Train high noncold,H2,3407,load,2022-02-23,0.0,0.0
+Train high noncold,H2,3407,load,2022-02-24,0.0,0.0
+Train high noncold,H2,3407,load,2022-02-25,0.0,0.0
+Train high noncold,H2,3407,pv,2022-01-04,0.0,0.0
+Train high noncold,H2,3407,pv,2022-01-05,0.0,0.0
+Train high noncold,H2,3407,pv,2022-01-06,0.0,0.0
+Train high noncold,H2,3407,pv,2022-01-11,0.0,0.0
+Train high noncold,H2,3407,pv,2022-01-19,0.0,0.0
+Train high noncold,H2,3407,pv,2022-01-20,0.0,0.0
+Train high noncold,H2,3407,pv,2022-01-22,0.0,0.0
+Train high noncold,H2,3407,pv,2022-01-23,0.0,0.0
+Train high noncold,H2,3407,pv,2022-01-26,0.0,0.0
+Train high noncold,H2,3407,pv,2022-01-28,0.0,0.0
+Train high noncold,H2,3407,pv,2022-01-29,0.0,0.0
+Train high noncold,H2,3407,pv,2022-01-30,0.0,0.0
+Train high noncold,H2,3407,pv,2022-02-07,0.0,0.0
+Train high noncold,H2,3407,pv,2022-02-08,0.0,0.0
+Train high noncold,H2,3407,pv,2022-02-09,0.0,0.0
+Train high noncold,H2,3407,pv,2022-02-18,0.0,0.0
+Train high noncold,H2,3407,pv,2022-02-20,0.0,0.0
+Train high noncold,H2,3407,pv,2022-02-22,0.0,0.0
+Train high noncold,H2,3407,pv,2022-02-23,0.0,0.0
+Train high noncold,H2,3407,pv,2022-02-24,0.0,0.0
+Train high noncold,H2,3407,pv,2022-02-25,0.0,0.0
+Train high noncold,H2,3407,wind,2022-01-04,0.0,0.0
+Train high noncold,H2,3407,wind,2022-01-05,0.0,0.0
+Train high noncold,H2,3407,wind,2022-01-06,0.0,0.0
+Train high noncold,H2,3407,wind,2022-01-11,0.0,0.0
+Train high noncold,H2,3407,wind,2022-01-19,0.0,0.0
+Train high noncold,H2,3407,wind,2022-01-20,0.0,0.0
+Train high noncold,H2,3407,wind,2022-01-22,0.0,0.0
+Train high noncold,H2,3407,wind,2022-01-23,0.0,0.0
+Train high noncold,H2,3407,wind,2022-01-26,0.0,0.0
+Train high noncold,H2,3407,wind,2022-01-28,0.0,0.0
+Train high noncold,H2,3407,wind,2022-01-29,0.0,0.0
+Train high noncold,H2,3407,wind,2022-01-30,0.0,0.0
+Train high noncold,H2,3407,wind,2022-02-07,0.0,0.0
+Train high noncold,H2,3407,wind,2022-02-08,0.0,0.0
+Train high noncold,H2,3407,wind,2022-02-09,0.0,0.0
+Train high noncold,H2,3407,wind,2022-02-18,0.0,0.0
+Train high noncold,H2,3407,wind,2022-02-20,0.0,0.0
+Train high noncold,H2,3407,wind,2022-02-22,0.0,0.0
+Train high noncold,H2,3407,wind,2022-02-23,0.0,0.0
+Train high noncold,H2,3407,wind,2022-02-24,0.0,0.0
+Train high noncold,H2,3407,wind,2022-02-25,0.0,0.0
+Train high noncold,H3-Dynamic,42,load,2022-01-04,0.019070454768837872,0.04170793384274869
+Train high noncold,H3-Dynamic,42,load,2022-01-05,0.01175887410181905,0.013274840819247156
+Train high noncold,H3-Dynamic,42,load,2022-01-06,0.016150936324211287,0.029005773417435578
+Train high noncold,H3-Dynamic,42,load,2022-01-11,0.014286889477292774,0.023606892651061293
+Train high noncold,H3-Dynamic,42,load,2022-01-19,0.007035071990074929,0.007017043607876874
+Train high noncold,H3-Dynamic,42,load,2022-01-20,0.017364107343664757,0.026883607205669825
+Train high noncold,H3-Dynamic,42,load,2022-01-22,0.004357819300909425,0.004483087888012171
+Train high noncold,H3-Dynamic,42,load,2022-01-23,0.012678197545616214,0.011157155845460788
+Train high noncold,H3-Dynamic,42,load,2022-01-26,0.006850674798133077,0.010528644893515189
+Train high noncold,H3-Dynamic,42,load,2022-01-28,0.006375157089531662,0.006480878829605766
+Train high noncold,H3-Dynamic,42,load,2022-01-29,0.020031894067996957,0.042938019414719135
+Train high noncold,H3-Dynamic,42,load,2022-01-30,0.015704163468870595,0.022123795249036265
+Train high noncold,H3-Dynamic,42,load,2022-02-07,0.008128006124637871,0.009711049071734479
+Train high noncold,H3-Dynamic,42,load,2022-02-08,0.010809575237634286,0.017445800576263704
+Train high noncold,H3-Dynamic,42,load,2022-02-09,0.018011360415784106,0.04673714181382662
+Train high noncold,H3-Dynamic,42,load,2022-02-18,0.0038386947984087095,0.004371276697556715
+Train high noncold,H3-Dynamic,42,load,2022-02-20,0.004462371099209505,0.0041575880037365166
+Train high noncold,H3-Dynamic,42,load,2022-02-22,0.005696443546144532,0.004035521606536717
+Train high noncold,H3-Dynamic,42,load,2022-02-23,0.010139835875987808,0.009072244990199652
+Train high noncold,H3-Dynamic,42,load,2022-02-24,0.015161666368553844,0.02601758505334649
+Train high noncold,H3-Dynamic,42,load,2022-02-25,0.018809006527575903,0.042190618889310146
+Train high noncold,H3-Dynamic,42,pv,2022-01-04,0.0019084366083540567,0.001542388319317241
+Train high noncold,H3-Dynamic,42,pv,2022-01-05,0.001871382115991964,0.0010779270752414836
+Train high noncold,H3-Dynamic,42,pv,2022-01-06,0.0022123168814981607,0.001069379858047906
+Train high noncold,H3-Dynamic,42,pv,2022-01-11,0.001605746868427055,0.0016712664387436276
+Train high noncold,H3-Dynamic,42,pv,2022-01-19,0.0011574379595611151,0.0008111972810233698
+Train high noncold,H3-Dynamic,42,pv,2022-01-20,0.0016535959894338184,0.0014842037517822065
+Train high noncold,H3-Dynamic,42,pv,2022-01-22,0.0010122956803216919,0.0003885139971135054
+Train high noncold,H3-Dynamic,42,pv,2022-01-23,0.0013289259823540147,0.0011480199684731943
+Train high noncold,H3-Dynamic,42,pv,2022-01-26,0.0012411240379923906,0.0006701412668921176
+Train high noncold,H3-Dynamic,42,pv,2022-01-28,0.0013238770251247734,0.0007401554060677772
+Train high noncold,H3-Dynamic,42,pv,2022-01-29,0.0019411791889610156,0.0013006901780085252
+Train high noncold,H3-Dynamic,42,pv,2022-01-30,0.0019207917343043706,0.0013284997859823538
+Train high noncold,H3-Dynamic,42,pv,2022-02-07,0.0014508849320696916,0.0006558384966551768
+Train high noncold,H3-Dynamic,42,pv,2022-02-08,0.0021312971007689855,0.0007797979265741827
+Train high noncold,H3-Dynamic,42,pv,2022-02-09,0.0030869613148549026,0.0009483024615304985
+Train high noncold,H3-Dynamic,42,pv,2022-02-18,0.0009083189958022093,0.00040219414780503934
+Train high noncold,H3-Dynamic,42,pv,2022-02-20,0.000915014191683056,0.0007075078968899227
+Train high noncold,H3-Dynamic,42,pv,2022-02-22,0.0009784583116047442,0.0005885222699441282
+Train high noncold,H3-Dynamic,42,pv,2022-02-23,0.001547127322613971,0.0008711410588058487
+Train high noncold,H3-Dynamic,42,pv,2022-02-24,0.002439907694029303,0.0009382903363780463
+Train high noncold,H3-Dynamic,42,pv,2022-02-25,0.0038315365111230206,0.0009054107839620716
+Train high noncold,H3-Dynamic,42,wind,2022-01-04,0.006100838876147548,0.09252986606632332
+Train high noncold,H3-Dynamic,42,wind,2022-01-05,0.005337309253607257,0.05935269231610297
+Train high noncold,H3-Dynamic,42,wind,2022-01-06,0.006214210972268855,0.07537479798400136
+Train high noncold,H3-Dynamic,42,wind,2022-01-11,0.00587996826538317,0.08618746611535803
+Train high noncold,H3-Dynamic,42,wind,2022-01-19,0.004378882822314423,0.047837467760602985
+Train high noncold,H3-Dynamic,42,wind,2022-01-20,0.005274082560683281,0.08057879930667133
+Train high noncold,H3-Dynamic,42,wind,2022-01-22,0.003291438016898818,0.026237120623240837
+Train high noncold,H3-Dynamic,42,wind,2022-01-23,0.004510951680842623,0.060171702340735225
+Train high noncold,H3-Dynamic,42,wind,2022-01-26,0.004569801381736161,0.038209813554906574
+Train high noncold,H3-Dynamic,42,wind,2022-01-28,0.00420736453226164,0.04434893648702556
+Train high noncold,H3-Dynamic,42,wind,2022-01-29,0.005792679388941971,0.08533056353297315
+Train high noncold,H3-Dynamic,42,wind,2022-01-30,0.0055242304937651796,0.07025385361834306
+Train high noncold,H3-Dynamic,42,wind,2022-02-07,0.004467750219300793,0.04331107183956829
+Train high noncold,H3-Dynamic,42,wind,2022-02-08,0.00611300021076942,0.05673268395100431
+Train high noncold,H3-Dynamic,42,wind,2022-02-09,0.008072337324595297,0.08110206351463604
+Train high noncold,H3-Dynamic,42,wind,2022-02-18,0.002886765534224146,0.025397747566312145
+Train high noncold,H3-Dynamic,42,wind,2022-02-20,0.0031238614929314035,0.024784577603131863
+Train high noncold,H3-Dynamic,42,wind,2022-02-22,0.00325810596515551,0.03534934545995253
+Train high noncold,H3-Dynamic,42,wind,2022-02-23,0.004627976792082067,0.0528711216795104
+Train high noncold,H3-Dynamic,42,wind,2022-02-24,0.00626945223224058,0.06846156815735915
+Train high noncold,H3-Dynamic,42,wind,2022-02-25,0.008844911141315194,0.07566390559288153
+Train high noncold,H3-Dynamic,3407,load,2022-01-04,0.00021746940230441493,0.06823291637538317
+Train high noncold,H3-Dynamic,3407,load,2022-01-05,0.00018786592066880018,0.05749947463422369
+Train high noncold,H3-Dynamic,3407,load,2022-01-06,0.00021247974629174044,0.06976484757638785
+Train high noncold,H3-Dynamic,3407,load,2022-01-11,0.00018446686037559446,0.05794140735664947
+Train high noncold,H3-Dynamic,3407,load,2022-01-19,0.00011736543670618537,0.04100076375873127
+Train high noncold,H3-Dynamic,3407,load,2022-01-20,0.0002496166501216814,0.07620212859506154
+Train high noncold,H3-Dynamic,3407,load,2022-01-22,0.00010509514702152628,0.03628359103337594
+Train high noncold,H3-Dynamic,3407,load,2022-01-23,0.0001763513006010577,0.057532715251574544
+Train high noncold,H3-Dynamic,3407,load,2022-01-26,0.00010795612879237361,0.03732503381022276
+Train high noncold,H3-Dynamic,3407,load,2022-01-28,0.00011595720523665136,0.035652681769569795
+Train high noncold,H3-Dynamic,3407,load,2022-01-29,0.0002340563057058603,0.07667055949682441
+Train high noncold,H3-Dynamic,3407,load,2022-01-30,0.00023859316887990482,0.07272009527366595
+Train high noncold,H3-Dynamic,3407,load,2022-02-07,0.00012193925709117162,0.040543113550101935
+Train high noncold,H3-Dynamic,3407,load,2022-02-08,0.000158885628395809,0.05064562075231655
+Train high noncold,H3-Dynamic,3407,load,2022-02-09,0.0002150924070841242,0.07057677993569036
+Train high noncold,H3-Dynamic,3407,load,2022-02-18,0.00011473991911749925,0.03613936854217396
+Train high noncold,H3-Dynamic,3407,load,2022-02-20,7.609216659979973e-05,0.02257457267540501
+Train high noncold,H3-Dynamic,3407,load,2022-02-22,9.067295093867908e-05,0.03239868902866068
+Train high noncold,H3-Dynamic,3407,load,2022-02-23,0.00015825556279572316,0.051221874020099145
+Train high noncold,H3-Dynamic,3407,load,2022-02-24,0.00021721564341385156,0.07066231784271802
+Train high noncold,H3-Dynamic,3407,load,2022-02-25,0.0002797401057675006,0.08759717221234796
+Train high noncold,H3-Dynamic,3407,pv,2022-01-04,0.013118435078016414,0.0017716264096659822
+Train high noncold,H3-Dynamic,3407,pv,2022-01-05,0.006146450186763326,0.0013747511196030846
+Train high noncold,H3-Dynamic,3407,pv,2022-01-06,0.009763861152367135,0.001504321555511907
+Train high noncold,H3-Dynamic,3407,pv,2022-01-11,0.009625005212888995,0.001220034937655002
+Train high noncold,H3-Dynamic,3407,pv,2022-01-19,0.005199837622447758,0.0007397198322576366
+Train high noncold,H3-Dynamic,3407,pv,2022-01-20,0.01067067334322675,0.0017949366796777388
+Train high noncold,H3-Dynamic,3407,pv,2022-01-22,0.0022331166957831983,0.0005869707752184526
+Train high noncold,H3-Dynamic,3407,pv,2022-01-23,0.0066027788044377,0.0013378330337360806
+Train high noncold,H3-Dynamic,3407,pv,2022-01-26,0.004781608291498247,0.0006626634925007331
+Train high noncold,H3-Dynamic,3407,pv,2022-01-28,0.003022001652814271,0.0007131666741460789
+Train high noncold,H3-Dynamic,3407,pv,2022-01-29,0.015255208527169746,0.0016646583132664194
+Train high noncold,H3-Dynamic,3407,pv,2022-01-30,0.00876981528116216,0.0018877589836742246
+Train high noncold,H3-Dynamic,3407,pv,2022-02-07,0.004247258272089393,0.0007689625958466161
+Train high noncold,H3-Dynamic,3407,pv,2022-02-08,0.00595518657552254,0.0009613805060294958
+Train high noncold,H3-Dynamic,3407,pv,2022-02-09,0.012980650961665337,0.0012937657871008345
+Train high noncold,H3-Dynamic,3407,pv,2022-02-18,0.0017305917541958092,0.000612003569746455
+Train high noncold,H3-Dynamic,3407,pv,2022-02-20,0.0011189927256443912,0.00030911257208757556
+Train high noncold,H3-Dynamic,3407,pv,2022-02-22,0.0026069189278307534,0.0005644227155199604
+Train high noncold,H3-Dynamic,3407,pv,2022-02-23,0.005116871803302876,0.0010183605542457856
+Train high noncold,H3-Dynamic,3407,pv,2022-02-24,0.008989742829597542,0.0013777341686973317
+Train high noncold,H3-Dynamic,3407,pv,2022-02-25,0.011788246946522335,0.0016936891097907583
+Train high noncold,H3-Dynamic,3407,wind,2022-01-04,0.0019458666554655203,0.003318925794253873
+Train high noncold,H3-Dynamic,3407,wind,2022-01-05,0.0022124162069992767,0.0023825910110367174
+Train high noncold,H3-Dynamic,3407,wind,2022-01-06,0.0022263175700465753,0.0032798477533167764
+Train high noncold,H3-Dynamic,3407,wind,2022-01-11,0.0018031521828387994,0.0031273492783073413
+Train high noncold,H3-Dynamic,3407,wind,2022-01-19,0.0015059426139131006,0.00240119620634182
+Train high noncold,H3-Dynamic,3407,wind,2022-01-20,0.002143773603604405,0.0034647768387051615
+Train high noncold,H3-Dynamic,3407,wind,2022-01-22,0.001114818472353676,0.0018905506733616407
+Train high noncold,H3-Dynamic,3407,wind,2022-01-23,0.0020394875540319314,0.002501163362022596
+Train high noncold,H3-Dynamic,3407,wind,2022-01-26,0.001676800592543601,0.0021022786408098075
+Train high noncold,H3-Dynamic,3407,wind,2022-01-28,0.0014443742349039463,0.0018880553008143014
+Train high noncold,H3-Dynamic,3407,wind,2022-01-29,0.0019149184504609548,0.003638222515284244
+Train high noncold,H3-Dynamic,3407,wind,2022-01-30,0.0024011701381610514,0.002848805769230307
+Train high noncold,H3-Dynamic,3407,wind,2022-02-07,0.00165491494666944,0.001992498629877989
+Train high noncold,H3-Dynamic,3407,wind,2022-02-08,0.0022871628619994516,0.0025820830580540488
+Train high noncold,H3-Dynamic,3407,wind,2022-02-09,0.002553090836996442,0.0037120555954869316
+Train high noncold,H3-Dynamic,3407,wind,2022-02-18,0.0009532712584691777,0.001955525643296743
+Train high noncold,H3-Dynamic,3407,wind,2022-02-20,0.001086762477718286,0.0017179952797336574
+Train high noncold,H3-Dynamic,3407,wind,2022-02-22,0.0009460247125252586,0.0018027778734100912
+Train high noncold,H3-Dynamic,3407,wind,2022-02-23,0.0019083257343053548,0.0027245957475933694
+Train high noncold,H3-Dynamic,3407,wind,2022-02-24,0.002483869173101032,0.0033367520068362483
+Train high noncold,H3-Dynamic,3407,wind,2022-02-25,0.0033514052106711646,0.004278908348527147
+Train high noncold,H3-Static,42,load,2022-01-04,0.0,0.0
+Train high noncold,H3-Static,42,load,2022-01-05,0.0,0.0
+Train high noncold,H3-Static,42,load,2022-01-06,0.0,0.0
+Train high noncold,H3-Static,42,load,2022-01-11,0.0,0.0
+Train high noncold,H3-Static,42,load,2022-01-19,0.0,0.0
+Train high noncold,H3-Static,42,load,2022-01-20,0.0,0.0
+Train high noncold,H3-Static,42,load,2022-01-22,0.0,0.0
+Train high noncold,H3-Static,42,load,2022-01-23,0.0,0.0
+Train high noncold,H3-Static,42,load,2022-01-26,0.0,0.0
+Train high noncold,H3-Static,42,load,2022-01-28,0.0,0.0
+Train high noncold,H3-Static,42,load,2022-01-29,0.0,0.0
+Train high noncold,H3-Static,42,load,2022-01-30,0.0,0.0
+Train high noncold,H3-Static,42,load,2022-02-07,0.0,0.0
+Train high noncold,H3-Static,42,load,2022-02-08,0.0,0.0
+Train high noncold,H3-Static,42,load,2022-02-09,0.0,0.0
+Train high noncold,H3-Static,42,load,2022-02-18,0.0,0.0
+Train high noncold,H3-Static,42,load,2022-02-20,0.0,0.0
+Train high noncold,H3-Static,42,load,2022-02-22,0.0,0.0
+Train high noncold,H3-Static,42,load,2022-02-23,0.0,0.0
+Train high noncold,H3-Static,42,load,2022-02-24,0.0,0.0
+Train high noncold,H3-Static,42,load,2022-02-25,0.0,0.0
+Train high noncold,H3-Static,42,pv,2022-01-04,0.0,0.0
+Train high noncold,H3-Static,42,pv,2022-01-05,0.0,0.0
+Train high noncold,H3-Static,42,pv,2022-01-06,0.0,0.0
+Train high noncold,H3-Static,42,pv,2022-01-11,0.0,0.0
+Train high noncold,H3-Static,42,pv,2022-01-19,0.0,0.0
+Train high noncold,H3-Static,42,pv,2022-01-20,0.0,0.0
+Train high noncold,H3-Static,42,pv,2022-01-22,0.0,0.0
+Train high noncold,H3-Static,42,pv,2022-01-23,0.0,0.0
+Train high noncold,H3-Static,42,pv,2022-01-26,0.0,0.0
+Train high noncold,H3-Static,42,pv,2022-01-28,0.0,0.0
+Train high noncold,H3-Static,42,pv,2022-01-29,0.0,0.0
+Train high noncold,H3-Static,42,pv,2022-01-30,0.0,0.0
+Train high noncold,H3-Static,42,pv,2022-02-07,0.0,0.0
+Train high noncold,H3-Static,42,pv,2022-02-08,0.0,0.0
+Train high noncold,H3-Static,42,pv,2022-02-09,0.0,0.0
+Train high noncold,H3-Static,42,pv,2022-02-18,0.0,0.0
+Train high noncold,H3-Static,42,pv,2022-02-20,0.0,0.0
+Train high noncold,H3-Static,42,pv,2022-02-22,0.0,0.0
+Train high noncold,H3-Static,42,pv,2022-02-23,0.0,0.0
+Train high noncold,H3-Static,42,pv,2022-02-24,0.0,0.0
+Train high noncold,H3-Static,42,pv,2022-02-25,0.0,0.0
+Train high noncold,H3-Static,42,wind,2022-01-04,0.0,0.0
+Train high noncold,H3-Static,42,wind,2022-01-05,0.0,0.0
+Train high noncold,H3-Static,42,wind,2022-01-06,0.0,0.0
+Train high noncold,H3-Static,42,wind,2022-01-11,0.0,0.0
+Train high noncold,H3-Static,42,wind,2022-01-19,0.0,0.0
+Train high noncold,H3-Static,42,wind,2022-01-20,0.0,0.0
+Train high noncold,H3-Static,42,wind,2022-01-22,0.0,0.0
+Train high noncold,H3-Static,42,wind,2022-01-23,0.0,0.0
+Train high noncold,H3-Static,42,wind,2022-01-26,0.0,0.0
+Train high noncold,H3-Static,42,wind,2022-01-28,0.0,0.0
+Train high noncold,H3-Static,42,wind,2022-01-29,0.0,0.0
+Train high noncold,H3-Static,42,wind,2022-01-30,0.0,0.0
+Train high noncold,H3-Static,42,wind,2022-02-07,0.0,0.0
+Train high noncold,H3-Static,42,wind,2022-02-08,0.0,0.0
+Train high noncold,H3-Static,42,wind,2022-02-09,0.0,0.0
+Train high noncold,H3-Static,42,wind,2022-02-18,0.0,0.0
+Train high noncold,H3-Static,42,wind,2022-02-20,0.0,0.0
+Train high noncold,H3-Static,42,wind,2022-02-22,0.0,0.0
+Train high noncold,H3-Static,42,wind,2022-02-23,0.0,0.0
+Train high noncold,H3-Static,42,wind,2022-02-24,0.0,0.0
+Train high noncold,H3-Static,42,wind,2022-02-25,0.0,0.0
+Train high noncold,H3-Static,3407,load,2022-01-04,0.0,0.0
+Train high noncold,H3-Static,3407,load,2022-01-05,0.0,0.0
+Train high noncold,H3-Static,3407,load,2022-01-06,0.0,0.0
+Train high noncold,H3-Static,3407,load,2022-01-11,0.0,0.0
+Train high noncold,H3-Static,3407,load,2022-01-19,0.0,0.0
+Train high noncold,H3-Static,3407,load,2022-01-20,0.0,0.0
+Train high noncold,H3-Static,3407,load,2022-01-22,0.0,0.0
+Train high noncold,H3-Static,3407,load,2022-01-23,0.0,0.0
+Train high noncold,H3-Static,3407,load,2022-01-26,0.0,0.0
+Train high noncold,H3-Static,3407,load,2022-01-28,0.0,0.0
+Train high noncold,H3-Static,3407,load,2022-01-29,0.0,0.0
+Train high noncold,H3-Static,3407,load,2022-01-30,0.0,0.0
+Train high noncold,H3-Static,3407,load,2022-02-07,0.0,0.0
+Train high noncold,H3-Static,3407,load,2022-02-08,0.0,0.0
+Train high noncold,H3-Static,3407,load,2022-02-09,0.0,0.0
+Train high noncold,H3-Static,3407,load,2022-02-18,0.0,0.0
+Train high noncold,H3-Static,3407,load,2022-02-20,0.0,0.0
+Train high noncold,H3-Static,3407,load,2022-02-22,0.0,0.0
+Train high noncold,H3-Static,3407,load,2022-02-23,0.0,0.0
+Train high noncold,H3-Static,3407,load,2022-02-24,0.0,0.0
+Train high noncold,H3-Static,3407,load,2022-02-25,0.0,0.0
+Train high noncold,H3-Static,3407,pv,2022-01-04,0.0,0.0
+Train high noncold,H3-Static,3407,pv,2022-01-05,0.0,0.0
+Train high noncold,H3-Static,3407,pv,2022-01-06,0.0,0.0
+Train high noncold,H3-Static,3407,pv,2022-01-11,0.0,0.0
+Train high noncold,H3-Static,3407,pv,2022-01-19,0.0,0.0
+Train high noncold,H3-Static,3407,pv,2022-01-20,0.0,0.0
+Train high noncold,H3-Static,3407,pv,2022-01-22,0.0,0.0
+Train high noncold,H3-Static,3407,pv,2022-01-23,0.0,0.0
+Train high noncold,H3-Static,3407,pv,2022-01-26,0.0,0.0
+Train high noncold,H3-Static,3407,pv,2022-01-28,0.0,0.0
+Train high noncold,H3-Static,3407,pv,2022-01-29,0.0,0.0
+Train high noncold,H3-Static,3407,pv,2022-01-30,0.0,0.0
+Train high noncold,H3-Static,3407,pv,2022-02-07,0.0,0.0
+Train high noncold,H3-Static,3407,pv,2022-02-08,0.0,0.0
+Train high noncold,H3-Static,3407,pv,2022-02-09,0.0,0.0
+Train high noncold,H3-Static,3407,pv,2022-02-18,0.0,0.0
+Train high noncold,H3-Static,3407,pv,2022-02-20,0.0,0.0
+Train high noncold,H3-Static,3407,pv,2022-02-22,0.0,0.0
+Train high noncold,H3-Static,3407,pv,2022-02-23,0.0,0.0
+Train high noncold,H3-Static,3407,pv,2022-02-24,0.0,0.0
+Train high noncold,H3-Static,3407,pv,2022-02-25,0.0,0.0
+Train high noncold,H3-Static,3407,wind,2022-01-04,0.0,0.0
+Train high noncold,H3-Static,3407,wind,2022-01-05,0.0,0.0
+Train high noncold,H3-Static,3407,wind,2022-01-06,0.0,0.0
+Train high noncold,H3-Static,3407,wind,2022-01-11,0.0,0.0
+Train high noncold,H3-Static,3407,wind,2022-01-19,0.0,0.0
+Train high noncold,H3-Static,3407,wind,2022-01-20,0.0,0.0
+Train high noncold,H3-Static,3407,wind,2022-01-22,0.0,0.0
+Train high noncold,H3-Static,3407,wind,2022-01-23,0.0,0.0
+Train high noncold,H3-Static,3407,wind,2022-01-26,0.0,0.0
+Train high noncold,H3-Static,3407,wind,2022-01-28,0.0,0.0
+Train high noncold,H3-Static,3407,wind,2022-01-29,0.0,0.0
+Train high noncold,H3-Static,3407,wind,2022-01-30,0.0,0.0
+Train high noncold,H3-Static,3407,wind,2022-02-07,0.0,0.0
+Train high noncold,H3-Static,3407,wind,2022-02-08,0.0,0.0
+Train high noncold,H3-Static,3407,wind,2022-02-09,0.0,0.0
+Train high noncold,H3-Static,3407,wind,2022-02-18,0.0,0.0
+Train high noncold,H3-Static,3407,wind,2022-02-20,0.0,0.0
+Train high noncold,H3-Static,3407,wind,2022-02-22,0.0,0.0
+Train high noncold,H3-Static,3407,wind,2022-02-23,0.0,0.0
+Train high noncold,H3-Static,3407,wind,2022-02-24,0.0,0.0
+Train high noncold,H3-Static,3407,wind,2022-02-25,0.0,0.0
+Train high noncold,H4,42,load,2022-01-04,0.0,0.0
+Train high noncold,H4,42,load,2022-01-05,0.0,0.0
+Train high noncold,H4,42,load,2022-01-06,0.0,0.0
+Train high noncold,H4,42,load,2022-01-11,0.0,0.0
+Train high noncold,H4,42,load,2022-01-19,0.0,0.0
+Train high noncold,H4,42,load,2022-01-20,0.0,0.0
+Train high noncold,H4,42,load,2022-01-22,0.0,0.0
+Train high noncold,H4,42,load,2022-01-23,0.0,0.0
+Train high noncold,H4,42,load,2022-01-26,0.0,0.0
+Train high noncold,H4,42,load,2022-01-28,0.0,0.0
+Train high noncold,H4,42,load,2022-01-29,0.0,0.0
+Train high noncold,H4,42,load,2022-01-30,0.0,0.0
+Train high noncold,H4,42,load,2022-02-07,0.0,0.0
+Train high noncold,H4,42,load,2022-02-08,0.0,0.0
+Train high noncold,H4,42,load,2022-02-09,0.0,0.0
+Train high noncold,H4,42,load,2022-02-18,0.0,0.0
+Train high noncold,H4,42,load,2022-02-20,0.0,0.0
+Train high noncold,H4,42,load,2022-02-22,0.0,0.0
+Train high noncold,H4,42,load,2022-02-23,0.0,0.0
+Train high noncold,H4,42,load,2022-02-24,0.0,0.0
+Train high noncold,H4,42,load,2022-02-25,0.0,0.0
+Train high noncold,H4,42,pv,2022-01-04,0.0,0.0
+Train high noncold,H4,42,pv,2022-01-05,0.0,0.0
+Train high noncold,H4,42,pv,2022-01-06,0.0,0.0
+Train high noncold,H4,42,pv,2022-01-11,0.0,0.0
+Train high noncold,H4,42,pv,2022-01-19,0.0,0.0
+Train high noncold,H4,42,pv,2022-01-20,0.0,0.0
+Train high noncold,H4,42,pv,2022-01-22,0.0,0.0
+Train high noncold,H4,42,pv,2022-01-23,0.0,0.0
+Train high noncold,H4,42,pv,2022-01-26,0.0,0.0
+Train high noncold,H4,42,pv,2022-01-28,0.0,0.0
+Train high noncold,H4,42,pv,2022-01-29,0.0,0.0
+Train high noncold,H4,42,pv,2022-01-30,0.0,0.0
+Train high noncold,H4,42,pv,2022-02-07,0.0,0.0
+Train high noncold,H4,42,pv,2022-02-08,0.0,0.0
+Train high noncold,H4,42,pv,2022-02-09,0.0,0.0
+Train high noncold,H4,42,pv,2022-02-18,0.0,0.0
+Train high noncold,H4,42,pv,2022-02-20,0.0,0.0
+Train high noncold,H4,42,pv,2022-02-22,0.0,0.0
+Train high noncold,H4,42,pv,2022-02-23,0.0,0.0
+Train high noncold,H4,42,pv,2022-02-24,0.0,0.0
+Train high noncold,H4,42,pv,2022-02-25,0.0,0.0
+Train high noncold,H4,42,wind,2022-01-04,0.0,0.0
+Train high noncold,H4,42,wind,2022-01-05,0.0,0.0
+Train high noncold,H4,42,wind,2022-01-06,0.0,0.0
+Train high noncold,H4,42,wind,2022-01-11,0.0,0.0
+Train high noncold,H4,42,wind,2022-01-19,0.0,0.0
+Train high noncold,H4,42,wind,2022-01-20,0.0,0.0
+Train high noncold,H4,42,wind,2022-01-22,0.0,0.0
+Train high noncold,H4,42,wind,2022-01-23,0.0,0.0
+Train high noncold,H4,42,wind,2022-01-26,0.0,0.0
+Train high noncold,H4,42,wind,2022-01-28,0.0,0.0
+Train high noncold,H4,42,wind,2022-01-29,0.0,0.0
+Train high noncold,H4,42,wind,2022-01-30,0.0,0.0
+Train high noncold,H4,42,wind,2022-02-07,0.0,0.0
+Train high noncold,H4,42,wind,2022-02-08,0.0,0.0
+Train high noncold,H4,42,wind,2022-02-09,0.0,0.0
+Train high noncold,H4,42,wind,2022-02-18,0.0,0.0
+Train high noncold,H4,42,wind,2022-02-20,0.0,0.0
+Train high noncold,H4,42,wind,2022-02-22,0.0,0.0
+Train high noncold,H4,42,wind,2022-02-23,0.0,0.0
+Train high noncold,H4,42,wind,2022-02-24,0.0,0.0
+Train high noncold,H4,42,wind,2022-02-25,0.0,0.0
+Train high noncold,H4,3407,load,2022-01-04,0.0,0.0
+Train high noncold,H4,3407,load,2022-01-05,0.0,0.0
+Train high noncold,H4,3407,load,2022-01-06,0.0,0.0
+Train high noncold,H4,3407,load,2022-01-11,0.0,0.0
+Train high noncold,H4,3407,load,2022-01-19,0.0,0.0
+Train high noncold,H4,3407,load,2022-01-20,0.0,0.0
+Train high noncold,H4,3407,load,2022-01-22,0.0,0.0
+Train high noncold,H4,3407,load,2022-01-23,0.0,0.0
+Train high noncold,H4,3407,load,2022-01-26,0.0,0.0
+Train high noncold,H4,3407,load,2022-01-28,0.0,0.0
+Train high noncold,H4,3407,load,2022-01-29,0.0,0.0
+Train high noncold,H4,3407,load,2022-01-30,0.0,0.0
+Train high noncold,H4,3407,load,2022-02-07,0.0,0.0
+Train high noncold,H4,3407,load,2022-02-08,0.0,0.0
+Train high noncold,H4,3407,load,2022-02-09,0.0,0.0
+Train high noncold,H4,3407,load,2022-02-18,0.0,0.0
+Train high noncold,H4,3407,load,2022-02-20,0.0,0.0
+Train high noncold,H4,3407,load,2022-02-22,0.0,0.0
+Train high noncold,H4,3407,load,2022-02-23,0.0,0.0
+Train high noncold,H4,3407,load,2022-02-24,0.0,0.0
+Train high noncold,H4,3407,load,2022-02-25,0.0,0.0
+Train high noncold,H4,3407,pv,2022-01-04,0.0,0.0
+Train high noncold,H4,3407,pv,2022-01-05,0.0,0.0
+Train high noncold,H4,3407,pv,2022-01-06,0.0,0.0
+Train high noncold,H4,3407,pv,2022-01-11,0.0,0.0
+Train high noncold,H4,3407,pv,2022-01-19,0.0,0.0
+Train high noncold,H4,3407,pv,2022-01-20,0.0,0.0
+Train high noncold,H4,3407,pv,2022-01-22,0.0,0.0
+Train high noncold,H4,3407,pv,2022-01-23,0.0,0.0
+Train high noncold,H4,3407,pv,2022-01-26,0.0,0.0
+Train high noncold,H4,3407,pv,2022-01-28,0.0,0.0
+Train high noncold,H4,3407,pv,2022-01-29,0.0,0.0
+Train high noncold,H4,3407,pv,2022-01-30,0.0,0.0
+Train high noncold,H4,3407,pv,2022-02-07,0.0,0.0
+Train high noncold,H4,3407,pv,2022-02-08,0.0,0.0
+Train high noncold,H4,3407,pv,2022-02-09,0.0,0.0
+Train high noncold,H4,3407,pv,2022-02-18,0.0,0.0
+Train high noncold,H4,3407,pv,2022-02-20,0.0,0.0
+Train high noncold,H4,3407,pv,2022-02-22,0.0,0.0
+Train high noncold,H4,3407,pv,2022-02-23,0.0,0.0
+Train high noncold,H4,3407,pv,2022-02-24,0.0,0.0
+Train high noncold,H4,3407,pv,2022-02-25,0.0,0.0
+Train high noncold,H4,3407,wind,2022-01-04,0.0,0.0
+Train high noncold,H4,3407,wind,2022-01-05,0.0,0.0
+Train high noncold,H4,3407,wind,2022-01-06,0.0,0.0
+Train high noncold,H4,3407,wind,2022-01-11,0.0,0.0
+Train high noncold,H4,3407,wind,2022-01-19,0.0,0.0
+Train high noncold,H4,3407,wind,2022-01-20,0.0,0.0
+Train high noncold,H4,3407,wind,2022-01-22,0.0,0.0
+Train high noncold,H4,3407,wind,2022-01-23,0.0,0.0
+Train high noncold,H4,3407,wind,2022-01-26,0.0,0.0
+Train high noncold,H4,3407,wind,2022-01-28,0.0,0.0
+Train high noncold,H4,3407,wind,2022-01-29,0.0,0.0
+Train high noncold,H4,3407,wind,2022-01-30,0.0,0.0
+Train high noncold,H4,3407,wind,2022-02-07,0.0,0.0
+Train high noncold,H4,3407,wind,2022-02-08,0.0,0.0
+Train high noncold,H4,3407,wind,2022-02-09,0.0,0.0
+Train high noncold,H4,3407,wind,2022-02-18,0.0,0.0
+Train high noncold,H4,3407,wind,2022-02-20,0.0,0.0
+Train high noncold,H4,3407,wind,2022-02-22,0.0,0.0
+Train high noncold,H4,3407,wind,2022-02-23,0.0,0.0
+Train high noncold,H4,3407,wind,2022-02-24,0.0,0.0
+Train high noncold,H4,3407,wind,2022-02-25,0.0,0.0

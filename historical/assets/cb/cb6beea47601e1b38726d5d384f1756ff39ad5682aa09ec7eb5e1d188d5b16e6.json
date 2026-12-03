@@ -1,0 +1,288 @@
+{
+  "status": "PASS",
+  "cases": [
+    {
+      "field": "cmdline",
+      "error": "AccessDenied",
+      "status": "PASS"
+    },
+    {
+      "field": "cmdline",
+      "error": "NoSuchProcess",
+      "status": "PASS"
+    },
+    {
+      "field": "cmdline",
+      "error": "ZombieProcess",
+      "status": "PASS"
+    },
+    {
+      "field": "cwd",
+      "error": "AccessDenied",
+      "status": "PASS"
+    },
+    {
+      "field": "cwd",
+      "error": "NoSuchProcess",
+      "status": "PASS"
+    },
+    {
+      "field": "cwd",
+      "error": "ZombieProcess",
+      "status": "PASS"
+    }
+  ],
+  "identified_conflict": true,
+  "real_preflight_denial": {
+    "status": "PASS",
+    "root": "D:\\codex code\\ECF_GITHUB_REPOSITORY\\repository\\runs\\CHIFENG_H96_POPT_PRODUCTION_READY",
+    "python": "D:\\ProgramData\\anaconda\\envs\\pytorch\\python.exe",
+    "plan_sha256": "b6f6738329a9e358186674bafb75a2a9e38fc2cb6b855420aee92cd1194df6bd",
+    "a3_register": [
+      {
+        "seed": 42,
+        "path": "D:\\codex code\\ECF_GITHUB_REPOSITORY\\repository\\runs\\CHIFENG_H96_COLD_AWARE_TRAINING_R2_FORMAL\\A3-S42\\checkpoint.pt",
+        "sha256": "ce5a89713f60ad20b036e3978e9a664e855c9a07868f40d0d5d124fe79e7f187",
+        "model_tensor_sha256": "6a2d69bf7b90295a40e75bcbb65e09d34c4188461729e5b3572f8c8948c36388",
+        "optimizer_sha256": "6155a1e7be46265f42a5aad4d4824163a10a15b52b88e384f5da6ea0760ce751",
+        "rng_sha256": "613a906a6100b744bff71701174af5f37c24ca71e73df49f929f03ec5e6c7af8",
+        "appended_sampler_sha256": "ac04345d564d6f37c2ecdbd7b120137a9545b7ea444101e79bbf523cf92aa671",
+        "original_sampler_sha256": "f2c04094d020fd73458e38c1503174f6ab6f2a6a343f75582cfbd0eddf161ed2",
+        "weights_sha256": "742132b48a88744e865c149932cb92f43ac2021f0af115bffeae126ca2273027"
+      },
+      {
+        "seed": 3407,
+        "path": "D:\\codex code\\ECF_GITHUB_REPOSITORY\\repository\\runs\\CHIFENG_H96_COLD_AWARE_TRAINING_R2_FORMAL\\A3-S3407\\checkpoint.pt",
+        "sha256": "e6f80601b27ee0e285cf5de1f77d675265b9aecff0f7b4b0ea53c81b10fa7ef8",
+        "model_tensor_sha256": "dcaf6c2f51f45683979135e48074a09ee29fd0d252b7a496eaf263d8ea0654d9",
+        "optimizer_sha256": "e2353383b2ab3af978d95a47acd53a2c667c3bbe9b2f5b8590c970c373298cc5",
+        "rng_sha256": "b7c13653068925349af85305ab787b7889643ff7c5964b0f507fe158663da46e",
+        "appended_sampler_sha256": "2b8e8c7993a509b440a5a14c1d940035a1f9b74fd33a89ef6221c38451c20d88",
+        "original_sampler_sha256": "7d598a5ba482226b8c216d5011ad7ac529e9856b4c89c21632b417f5f50fe4ed",
+        "weights_sha256": "742132b48a88744e865c149932cb92f43ac2021f0af115bffeae126ca2273027"
+      }
+    ],
+    "A3_replay": [
+      {
+        "domain": "Cold-Val",
+        "method": "A0",
+        "seed": 42,
+        "max_raw_delta": 9.094947017729282e-13
+      },
+      {
+        "domain": "Cold-Val",
+        "method": "A0",
+        "seed": 3407,
+        "max_raw_delta": 9.094947017729282e-13
+      },
+      {
+        "domain": "Cold-Val",
+        "method": "A3",
+        "seed": 42,
+        "max_raw_delta": 4.547473508864641e-13
+      },
+      {
+        "domain": "Cold-Val",
+        "method": "A3",
+        "seed": 3407,
+        "max_raw_delta": 4.547473508864641e-13
+      },
+      {
+        "domain": "Ordinary Val",
+        "method": "A0",
+        "seed": 42,
+        "max_raw_delta": 9.094947017729282e-13
+      },
+      {
+        "domain": "Ordinary Val",
+        "method": "A0",
+        "seed": 3407,
+        "max_raw_delta": 9.094947017729282e-13
+      },
+      {
+        "domain": "Ordinary Val",
+        "method": "A3",
+        "seed": 42,
+        "max_raw_delta": 4.547473508864641e-13
+      },
+      {
+        "domain": "Ordinary Val",
+        "method": "A3",
+        "seed": 3407,
+        "max_raw_delta": 4.547473508864641e-13
+      },
+      {
+        "domain": "Train Cold",
+        "method": "A0",
+        "seed": 42,
+        "max_raw_delta": 4.547473508864641e-13
+      },
+      {
+        "domain": "Train Cold",
+        "method": "A0",
+        "seed": 3407,
+        "max_raw_delta": 4.547473508864641e-13
+      },
+      {
+        "domain": "Train Cold",
+        "method": "A3",
+        "seed": 42,
+        "max_raw_delta": 4.547473508864641e-13
+      },
+      {
+        "domain": "Train Cold",
+        "method": "A3",
+        "seed": 3407,
+        "max_raw_delta": 4.547473508864641e-13
+      },
+      {
+        "domain": "Train high noncold",
+        "method": "A0",
+        "seed": 42,
+        "max_raw_delta": 4.547473508864641e-13
+      },
+      {
+        "domain": "Train high noncold",
+        "method": "A0",
+        "seed": 3407,
+        "max_raw_delta": 4.547473508864641e-13
+      },
+      {
+        "domain": "Train high noncold",
+        "method": "A3",
+        "seed": 42,
+        "max_raw_delta": 4.547473508864641e-13
+      },
+      {
+        "domain": "Train high noncold",
+        "method": "A3",
+        "seed": 3407,
+        "max_raw_delta": 4.547473508864641e-13
+      }
+    ],
+    "P_reference_replay": [
+      {
+        "domain": "Cold-Val",
+        "arm": "P0",
+        "seed": 42,
+        "status": "PASS"
+      },
+      {
+        "domain": "Cold-Val",
+        "arm": "P0",
+        "seed": 3407,
+        "status": "PASS"
+      },
+      {
+        "domain": "Cold-Val",
+        "arm": "P3",
+        "seed": 42,
+        "status": "PASS"
+      },
+      {
+        "domain": "Cold-Val",
+        "arm": "P3",
+        "seed": 3407,
+        "status": "PASS"
+      },
+      {
+        "domain": "Cold-Val",
+        "arm": "P4",
+        "seed": 42,
+        "status": "PASS"
+      },
+      {
+        "domain": "Cold-Val",
+        "arm": "P4",
+        "seed": 3407,
+        "status": "PASS"
+      },
+      {
+        "domain": "Ordinary Val",
+        "arm": "P0",
+        "seed": 42,
+        "status": "PASS"
+      },
+      {
+        "domain": "Ordinary Val",
+        "arm": "P0",
+        "seed": 3407,
+        "status": "PASS"
+      },
+      {
+        "domain": "Ordinary Val",
+        "arm": "P3",
+        "seed": 42,
+        "status": "PASS"
+      },
+      {
+        "domain": "Ordinary Val",
+        "arm": "P3",
+        "seed": 3407,
+        "status": "PASS"
+      },
+      {
+        "domain": "Ordinary Val",
+        "arm": "P4",
+        "seed": 42,
+        "status": "PASS"
+      },
+      {
+        "domain": "Ordinary Val",
+        "arm": "P4",
+        "seed": 3407,
+        "status": "PASS"
+      }
+    ],
+    "teacher_cache_sha256": {
+      "42": "6ac2f8068bf45f8d7d04789bb42fb49f790a189f9a5ddde34be87de39048963b",
+      "3407": "efa54aae95f175504b36c516fde0f33ef6ab524d6f02921b0b4ebc59d0e8b7fd"
+    },
+    "process_scan": {
+      "conflicts": [],
+      "unverified": [
+        {
+          "pid": 900000,
+          "field": "cmdline",
+          "reason": "AccessDenied"
+        },
+        {
+          "pid": 900001,
+          "field": "cmdline",
+          "reason": "NoSuchProcess"
+        },
+        {
+          "pid": 900002,
+          "field": "cmdline",
+          "reason": "ZombieProcess"
+        },
+        {
+          "pid": 900003,
+          "field": "cwd",
+          "reason": "AccessDenied"
+        },
+        {
+          "pid": 900004,
+          "field": "cwd",
+          "reason": "NoSuchProcess"
+        },
+        {
+          "pid": 900005,
+          "field": "cwd",
+          "reason": "ZombieProcess"
+        }
+      ]
+    },
+    "legal_train_days": 262,
+    "output": "ABSENT",
+    "approval": "PENDING",
+    "action": "READ_ONLY_PREFLIGHT",
+    "final_test": "SEALED"
+  },
+  "actual_run_boundary": "PASS, intercepted before execute",
+  "wrong_approval_rejected": true,
+  "two_process_Windows_lock": "PASS",
+  "execute_locked_output_rejected": true,
+  "formal_fits": 0,
+  "final_test": "SEALED"
+}

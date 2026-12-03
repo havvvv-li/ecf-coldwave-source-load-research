@@ -1,0 +1,13 @@
+task,arm,seed,steps,batch,main,supplement,route,source
+H96-F0-S42,F0,42,2000,40,34,6,full,natural_real
+H96-F0-S3407,F0,3407,2000,40,34,6,full,natural_real
+H96-F1-S42,F1,42,2000,40,34,6,full,cold_repeat
+H96-F1-S3407,F1,3407,2000,40,34,6,full,cold_repeat
+H96-F2-S42,F2,42,2000,40,34,6,full,WCSL
+H96-F2-S3407,F2,3407,2000,40,34,6,full,WCSL
+H96-W0-S42,W0,42,2000,40,34,6,weather,natural_real
+H96-W0-S3407,W0,3407,2000,40,34,6,weather,natural_real
+H96-W1-S42,W1,42,2000,40,34,6,weather,cold_repeat
+H96-W1-S3407,W1,3407,2000,40,34,6,weather,cold_repeat
+H96-W2-S42,W2,42,2000,40,34,6,weather,WCSL
+H96-W2-S3407,W2,3407,2000,40,34,6,weather,WCSL

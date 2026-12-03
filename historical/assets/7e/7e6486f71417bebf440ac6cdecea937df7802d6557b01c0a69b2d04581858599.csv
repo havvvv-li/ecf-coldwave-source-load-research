@@ -1,0 +1,121 @@
+domain,method,seed,target,shared_saturated,private_saturated
+Cold-Val,H1,42,load,0.0,0.0
+Cold-Val,H1,42,pv,0.0,0.0
+Cold-Val,H1,42,wind,0.0,0.0
+Cold-Val,H1,3407,load,0.0,0.0
+Cold-Val,H1,3407,pv,0.0,0.0
+Cold-Val,H1,3407,wind,0.0,0.0
+Cold-Val,H2,42,load,0.0,0.0
+Cold-Val,H2,42,pv,0.0,0.0
+Cold-Val,H2,42,wind,0.0,0.0
+Cold-Val,H2,3407,load,0.0,0.0
+Cold-Val,H2,3407,pv,0.0,0.0
+Cold-Val,H2,3407,wind,0.0,0.0
+Cold-Val,H3-Dynamic,42,load,0.0,0.0
+Cold-Val,H3-Dynamic,42,pv,1.0,1.0
+Cold-Val,H3-Dynamic,42,wind,0.5555555555555556,0.0
+Cold-Val,H3-Dynamic,3407,load,1.0,0.0
+Cold-Val,H3-Dynamic,3407,pv,0.8611111111111112,0.0
+Cold-Val,H3-Dynamic,3407,wind,0.0,0.0
+Cold-Val,H3-Static,42,load,0.0,0.0
+Cold-Val,H3-Static,42,pv,1.0,1.0
+Cold-Val,H3-Static,42,wind,0.0,0.0
+Cold-Val,H3-Static,3407,load,1.0,0.0
+Cold-Val,H3-Static,3407,pv,1.0,0.0
+Cold-Val,H3-Static,3407,wind,0.0,0.0
+Cold-Val,H4,42,load,0.0,0.0
+Cold-Val,H4,42,pv,0.0,0.0
+Cold-Val,H4,42,wind,0.0,0.0
+Cold-Val,H4,3407,load,0.0,0.0
+Cold-Val,H4,3407,pv,0.0,0.0
+Cold-Val,H4,3407,wind,0.0,0.0
+Ordinary Val,H1,42,load,0.0,0.0
+Ordinary Val,H1,42,pv,0.0,0.0
+Ordinary Val,H1,42,wind,0.0,0.0
+Ordinary Val,H1,3407,load,0.0,0.0
+Ordinary Val,H1,3407,pv,0.0,0.0
+Ordinary Val,H1,3407,wind,0.0,0.0
+Ordinary Val,H2,42,load,0.0,0.0
+Ordinary Val,H2,42,pv,0.0,0.0
+Ordinary Val,H2,42,wind,0.0,0.0
+Ordinary Val,H2,3407,load,0.0,0.0
+Ordinary Val,H2,3407,pv,0.0,0.0
+Ordinary Val,H2,3407,wind,0.0,0.0
+Ordinary Val,H3-Dynamic,42,load,0.0,0.0
+Ordinary Val,H3-Dynamic,42,pv,0.4632352941176471,1.0
+Ordinary Val,H3-Dynamic,42,wind,0.00857843137254902,0.0
+Ordinary Val,H3-Dynamic,3407,load,1.0,0.0012254901960784314
+Ordinary Val,H3-Dynamic,3407,pv,0.7518382352941176,0.0
+Ordinary Val,H3-Dynamic,3407,wind,0.0,0.0
+Ordinary Val,H3-Static,42,load,0.0,0.0
+Ordinary Val,H3-Static,42,pv,1.0,1.0
+Ordinary Val,H3-Static,42,wind,0.0,0.0
+Ordinary Val,H3-Static,3407,load,1.0,0.0
+Ordinary Val,H3-Static,3407,pv,1.0,0.0
+Ordinary Val,H3-Static,3407,wind,0.0,0.0
+Ordinary Val,H4,42,load,0.0,0.0
+Ordinary Val,H4,42,pv,0.0,0.0
+Ordinary Val,H4,42,wind,0.0,0.0
+Ordinary Val,H4,3407,load,0.0,0.0
+Ordinary Val,H4,3407,pv,0.0,0.0
+Ordinary Val,H4,3407,wind,0.0,0.0
+Train Cold,H1,42,load,0.0,0.0
+Train Cold,H1,42,pv,0.0,0.0
+Train Cold,H1,42,wind,0.0,0.0
+Train Cold,H1,3407,load,0.0,0.0
+Train Cold,H1,3407,pv,0.0,0.0
+Train Cold,H1,3407,wind,0.0,0.0
+Train Cold,H2,42,load,0.0,0.0
+Train Cold,H2,42,pv,0.0,0.0
+Train Cold,H2,42,wind,0.0,0.0
+Train Cold,H2,3407,load,0.0,0.0
+Train Cold,H2,3407,pv,0.0,0.0
+Train Cold,H2,3407,wind,0.0,0.0
+Train Cold,H3-Dynamic,42,load,0.0,0.0
+Train Cold,H3-Dynamic,42,pv,1.0,1.0
+Train Cold,H3-Dynamic,42,wind,0.9351851851851852,0.0
+Train Cold,H3-Dynamic,3407,load,1.0,0.0
+Train Cold,H3-Dynamic,3407,pv,1.0,0.0
+Train Cold,H3-Dynamic,3407,wind,0.0,0.0
+Train Cold,H3-Static,42,load,0.0,0.0
+Train Cold,H3-Static,42,pv,1.0,1.0
+Train Cold,H3-Static,42,wind,0.0,0.0
+Train Cold,H3-Static,3407,load,1.0,0.0
+Train Cold,H3-Static,3407,pv,1.0,0.0
+Train Cold,H3-Static,3407,wind,0.0,0.0
+Train Cold,H4,42,load,0.0,0.0
+Train Cold,H4,42,pv,0.0,0.0
+Train Cold,H4,42,wind,0.0,0.0
+Train Cold,H4,3407,load,0.0,0.0
+Train Cold,H4,3407,pv,0.0,0.0
+Train Cold,H4,3407,wind,0.0,0.0
+Train high noncold,H1,42,load,0.0,0.0
+Train high noncold,H1,42,pv,0.0,0.0
+Train high noncold,H1,42,wind,0.0,0.0
+Train high noncold,H1,3407,load,0.0,0.0
+Train high noncold,H1,3407,pv,0.0,0.0
+Train high noncold,H1,3407,wind,0.0,0.0
+Train high noncold,H2,42,load,0.0,0.0
+Train high noncold,H2,42,pv,0.0,0.0
+Train high noncold,H2,42,wind,0.0,0.0
+Train high noncold,H2,3407,load,0.0,0.0
+Train high noncold,H2,3407,pv,0.0,0.0
+Train high noncold,H2,3407,wind,0.0,0.0
+Train high noncold,H3-Dynamic,42,load,0.0,0.0
+Train high noncold,H3-Dynamic,42,pv,1.0,1.0
+Train high noncold,H3-Dynamic,42,wind,0.9801587301587301,0.0
+Train high noncold,H3-Dynamic,3407,load,1.0,0.0
+Train high noncold,H3-Dynamic,3407,pv,0.9861111111111112,0.0
+Train high noncold,H3-Dynamic,3407,wind,0.0,0.0
+Train high noncold,H3-Static,42,load,0.0,0.0
+Train high noncold,H3-Static,42,pv,1.0,1.0
+Train high noncold,H3-Static,42,wind,0.0,0.0
+Train high noncold,H3-Static,3407,load,1.0,0.0
+Train high noncold,H3-Static,3407,pv,1.0,0.0
+Train high noncold,H3-Static,3407,wind,0.0,0.0
+Train high noncold,H4,42,load,0.0,0.0
+Train high noncold,H4,42,pv,0.0,0.0
+Train high noncold,H4,42,wind,0.0,0.0
+Train high noncold,H4,3407,load,0.0,0.0
+Train high noncold,H4,3407,pv,0.0,0.0
+Train high noncold,H4,3407,wind,0.0,0.0

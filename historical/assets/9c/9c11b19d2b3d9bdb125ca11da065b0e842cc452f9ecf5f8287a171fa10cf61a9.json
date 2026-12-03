@@ -1,0 +1,56 @@
+{
+  "binding": {
+    "teacher": "c3f01c88343cbc147a9debde629fb25caf87570cd7549de27a9b105cb84934e6",
+    "plan": "279c17192eb4e6354c82b594cec3be3d67f9782df8c92dbcc3aaaebeec42922a",
+    "arm": "H1",
+    "seed": 42,
+    "sampler": "119dd747222528acaff6ab4b63e4af17b05c99af274d607b1e4ed4ad18fe2a9e",
+    "frozen": "ab171196fdafc3a37b290a4fc557f4344dba474170a43ce28297073f7f0454c2",
+    "config": {
+      "steps": 2000,
+      "batch": 40,
+      "device": "cpu",
+      "threads": 2,
+      "lr": 0.001,
+      "checkpoint_every": 50,
+      "milestones": [
+        0,
+        250,
+        500,
+        1000,
+        1500,
+        2000
+      ],
+      "primary_step": 2000,
+      "sampler": "A3[4000:6000]",
+      "weighted_loss": "A3 weighted normalized L1",
+      "lambda_sep": 0.01,
+      "lambda_anchor": 0.1
+    }
+  },
+  "step": 2000,
+  "cumulative_step": 6000,
+  "frozen": "ab171196fdafc3a37b290a4fc557f4344dba474170a43ce28297073f7f0454c2",
+  "checkpoint_sha256": "18a3811f51915b2803fa3d9021b6a56d8c5582387ef4e42178128618860c9e80",
+  "snapshots": {
+    "0": "5d80772f9c5976da3d2604ccd5a1b0209634126c826425f26dd0bdc1bce5f3b7",
+    "250": "285650d42d9785ab82ad98ffa6e4b8e461470bdab0621a1f55e0ee016cd3d106",
+    "500": "c6036f84b278e53295dc6ae09a2a032173a65f3917e40160d2364280049164b6",
+    "1000": "ac0fb082377ed3c0644bec71035b5ebcacb03a04e8d9757abd22e6464f144ea2",
+    "1500": "4df2441ac84f156a58b2b166a24a394322dbbfeecdfdf57a86fe22d0e0b763a1",
+    "2000": "336d80ea381c766139fe2b00108510c63ab3331900b001e71fdc32d3d5a0bcb8"
+  },
+  "hashes": {
+    "model": "6953575dd5daa6b5d71442eacfc5be946ab659eb513d83206b50c90b7fa53449",
+    "optimizer": "b581d0367019801f8489ca5f67a389d4d98b448afd3020afc1475bacfb1891df",
+    "rng": "66b49836556721fd33f4be0d08192d7d4f5acf40571b089816bde83d3d1b6156",
+    "trace": "429e9b4a4693f13dac415e1ecd1f36a6092d9aab45b034a2213940f9b9bb0caa",
+    "snapshots": "0c592e2d6754d2f4e684add8d91a0329ec31ead3c92380e44e8f451734e22ef2"
+  },
+  "seconds": 53.70724890008569,
+  "timing": {
+    "separation_forward_seconds": 0.0,
+    "separation_backward_seconds": 0.0,
+    "separation_updates": 0
+  }
+}

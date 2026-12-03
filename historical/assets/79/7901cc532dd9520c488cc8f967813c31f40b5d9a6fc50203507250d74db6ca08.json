@@ -1,0 +1,15 @@
+{
+  "binding": {
+    "run_sha256": "0386c590a543f35020b025b7d4f76cfdf2e074731dc72ae5a23997eecc6d2e74",
+    "arm": "W8",
+    "seed": 3407,
+    "best_sha256": "dd09ea9266796b13ea24bf5971267d19799e99cb276c9facf5da68b2c696084c",
+    "group": "train_cold"
+  },
+  "count": 36,
+  "files": {
+    "train_cold.npz": "0735d9692bbc65b0799fcd432ed64eb75f27600875933708049f994245e960ad",
+    "train_cold_quality.json": "e94e4401aca6b15b05c37789d24e7ab0b233505d14730aa9342031ec9c9ba45a",
+    "train_cold_streams.json": "55fb0421a4f0da24b1817163a627aec13e7c948b6ca83f548ba150f1b58ec356"
+  }
+}

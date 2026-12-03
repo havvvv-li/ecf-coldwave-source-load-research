@@ -1,0 +1,30 @@
+{
+  "binding": {
+    "plan": "4b119d8b3a0d4492ad9bba64cb1e3a28b13f83b540aeece5a9c4ecc610ed149a",
+    "arm": "W1",
+    "seed": 3407,
+    "steps": 2000,
+    "sampler": "5810b5074fb8c350909a094b9c0a57a3298b7db5a22c1e10ee11b26e2f06b356"
+  },
+  "step": 2000,
+  "checkpoint_sha256": "34d53b1103371b79a3ea43b68bb4784e166bc992f88b47c2a98fc48d315b3322",
+  "initialization": "fcd009c0f2bf3b28936a1c76b1bf89de758524a78a351af947d0653e6e2bbb11",
+  "train_seconds": 78.43209999997634,
+  "real_exposures": 68000,
+  "enhanced_exposures": 12000,
+  "effective_cold_draw_exposure": null,
+  "parameters": 7142,
+  "main_schedule": "0edbceb479e26db734babff3fa2580c61efd2c43291a455b23d26934966b286f",
+  "cold_date_exposure": [
+    1333,
+    1333,
+    1334,
+    1334,
+    1333,
+    1333,
+    1333,
+    1334,
+    1333
+  ],
+  "shared_input_schedule": "97dd3c99407d3be777d86aa724224fa94fe6fc2992647235edd90b51b0357ed3"
+}

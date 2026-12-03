@@ -1,0 +1,9 @@
+{
+  "max_file_bytes": 75261012,
+  "max_file": "historical/review_bundle/ECF_HISTORICAL_REVIEW_BUNDLE_V1/POINTWISE_PREDICTIONS.csv",
+  "credential_pattern_hits": 0,
+  "git_lfs_used": false,
+  "storage": "ordinary Git, original large CSV/JSON lossless gzip, SHA256-deduplicated payloads",
+  "source_records": 531,
+  "unique_source_payloads": 445
+}

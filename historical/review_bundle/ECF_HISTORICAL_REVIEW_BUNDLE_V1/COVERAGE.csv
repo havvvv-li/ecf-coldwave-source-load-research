@@ -1,0 +1,5 @@
+experiment,methods,seeds,domains,pointwise_rows,final_checkpoint_records,config_sources,status
+A3,A0|A3,42|3407,Cold-Val|Ordinary Val,81792,4,FROZEN_SOURCE_VERIFICATION.csv,COMPLETE
+O4,A3|O4,42|3407,Cold-Val|Ordinary Val,81792,2,FROZEN_SOURCE_VERIFICATION.csv,COMPLETE
+H2_H3,O4|H1|H2|H3-Static|H3-Dynamic|H4,42|3407,Cold-Val|Ordinary Val,245376,10,FROZEN_SOURCE_VERIFICATION.csv,COMPLETE
+AUG,F0|F1|F2|W0|W1|W2,42|3407,Cold-Val|Ordinary Val,245376,12,FROZEN_SOURCE_VERIFICATION.csv,COMPLETE

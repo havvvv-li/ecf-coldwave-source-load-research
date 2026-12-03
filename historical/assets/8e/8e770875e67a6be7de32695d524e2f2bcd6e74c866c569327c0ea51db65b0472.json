@@ -1,0 +1,56 @@
+{
+  "binding": {
+    "teacher": "50adb2be1b048d353d88b78d201b1fdc89c005160a244f9d4475e94c022ec822",
+    "plan": "279c17192eb4e6354c82b594cec3be3d67f9782df8c92dbcc3aaaebeec42922a",
+    "arm": "H2",
+    "seed": 3407,
+    "sampler": "c04085747156272c1a8d6cf02b5d6358d672a5690299113b28ee6e99eeb8024f",
+    "frozen": "dcaf2a3de8b0da9efa2e86825e567964a62ec4cf2e4251fbd1acf838dd1484ba",
+    "config": {
+      "steps": 2000,
+      "batch": 40,
+      "device": "cpu",
+      "threads": 2,
+      "lr": 0.001,
+      "checkpoint_every": 50,
+      "milestones": [
+        0,
+        250,
+        500,
+        1000,
+        1500,
+        2000
+      ],
+      "primary_step": 2000,
+      "sampler": "A3[4000:6000]",
+      "weighted_loss": "A3 weighted normalized L1",
+      "lambda_sep": 0.01,
+      "lambda_anchor": 0.1
+    }
+  },
+  "step": 2000,
+  "cumulative_step": 6000,
+  "frozen": "dcaf2a3de8b0da9efa2e86825e567964a62ec4cf2e4251fbd1acf838dd1484ba",
+  "checkpoint_sha256": "32ead0ed5ee503a4d3f2e08f2513f79d424e2d1c1f7491bbb46cba66378e04ab",
+  "snapshots": {
+    "0": "f6a509716c7a5924df3909539d09d3cea62d0ddc515e19297ead3d97a3729034",
+    "250": "367cd1844bc6a667e60b01b98a2c1edc1fd7e3c23cc23a0e24f3d9488d64de1a",
+    "500": "723bccbf3981849417f6b24be0c02feb0609da756149f51f453e9dbd1f6e1d44",
+    "1000": "f55b45fd19a2cc43039e731dc9f9a08c94f1069629ce294043ef0337f56bfede",
+    "1500": "3ee0d6b03cd99cb1a4c783111939c53222d5b0bcc93528626ffb3fe6c61870ab",
+    "2000": "6949d35ca31f535d146e1127aa9ccce747a5405ce2137352eeb362cb6a22c020"
+  },
+  "hashes": {
+    "model": "5f3de7e01d5f75896cff8a039089fa87bce4f097abf3601e5f2795b4ec688042",
+    "optimizer": "1c7c60a8f384dcab07a3432087f9e8312ffc3dc0594f5fcc049ca357d2fe4a0c",
+    "rng": "8180c85e99bb61e7516bd38ac64faffcf6357ccc86892c3fd87b2e61c7e56fcc",
+    "trace": "40b4bbd7fc6ff6c29a2e156a70380dc329aa3c6690c1a6de44dbb586630c0806",
+    "snapshots": "7a438167054669302af5f1c471f197792d8f74c52a663483f9d462bb00cbae4b"
+  },
+  "seconds": 118.04816170001868,
+  "timing": {
+    "separation_forward_seconds": 10.054747698828578,
+    "separation_backward_seconds": 24.506174600101076,
+    "separation_updates": 2000
+  }
+}

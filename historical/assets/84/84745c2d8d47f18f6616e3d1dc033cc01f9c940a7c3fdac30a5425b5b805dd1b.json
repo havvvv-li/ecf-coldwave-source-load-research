@@ -1,0 +1,14 @@
+{
+  "status": "PASS",
+  "fixture": "D:\\codex code\\ECF_GITHUB_REPOSITORY\\repository\\runs\\CHIFENG_H96_POPT_PRODUCTION_READY\\_POPT_SYNTHETIC_E2E_38g67vvj\\scheduler_run",
+  "optimizer_steps": 0,
+  "completed_execute_reentries": 2,
+  "immutable_files_checked": 408,
+  "archive_sha256": "8d98bf4a21853e56f98afde3c77d160098ad7136f81f4e825d31b79b19a472e8",
+  "test_only_in_memory_version_overlay": [
+    "source",
+    "evaluator_sha256"
+  ],
+  "historical_complete_and_zip_modified": false,
+  "limitation": "Historical source drift remains rejected by unmodified production API; overlay isolates reentry regression without changing historical artifacts."
+}

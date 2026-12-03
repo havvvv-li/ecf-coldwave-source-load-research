@@ -1,0 +1,10 @@
+{
+  "status": "BENCHMARK_COMPLETE_CPU_FREE",
+  "utc": "2026-11-19T02:40:41.521868+00:00",
+  "exit_code": 0,
+  "trainer_action": "May rerun E2E serial now; benchmark process exited.",
+  "report": "POPT_COST_BENCHMARK_REPORT.md",
+  "projected_14_fit_seconds": 1574.005802865373,
+  "peak_rss_bytes": 1060372480,
+  "formal_fits_started": false
+}
