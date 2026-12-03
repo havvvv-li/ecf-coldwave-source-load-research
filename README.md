@@ -9,3 +9,5 @@
 [历史科研资产与审阅索引](historical/README.md) · [独立科研审阅 V1.0](historical/ECF_INDEPENDENT_SCIENTIFIC_REVIEW_V1.0.md) · [审阅决策与下一阶段任务 V1.0](historical/ECF_REVIEW_NEXT_STEPS_V1.0.md)
 
 该专题审阅已发布的历史 A3/O4/H2/H3、WCSL 和下游增强资产，不替代活动工程协议或根目录决策登记；不构成 Fit、Forward、Generation 或 Final Test 访问授权。
+
+**状态文件提示：** 根目录 `LATEST_RESEARCH_STATE.md` 与 `CODEX_WORK_STATUS.md` 仍记录 2026-11-08 的工程状态快照。本次历史资产审阅没有覆盖或更新它们。开展任何当前活动工程前，必须重新核对对应活动协议、分支 HEAD 和实际工作状态，不得将这两个旧快照当作 2026-12-03 的最新执行状态。
