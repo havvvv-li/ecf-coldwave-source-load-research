@@ -4,7 +4,8 @@
 
 ## 当前审阅版本
 
-- [P0 只读综合诊断](P0_READ_ONLY_DIAGNOSTICS_20261203/P0_COMPREHENSIVE_REPORT.md)：Persistence 已补齐，动态/路径归因与 A3 权重覆盖已完成，等待独立科研审阅。
+- [P0 只读综合诊断](P0_READ_ONLY_DIAGNOSTICS_20261203/P0_COMPREHENSIVE_REPORT.md)：Persistence、动态/路径归因与 A3 权重覆盖已完成。
+- [P0 独立科研审阅](ECF_P0_INDEPENDENT_SCIENTIFIC_REVIEW_20261203.md)：接受 P0 只读证据，明确 A3 的目标差异、H3 门控边界及 A3→B5 下一步兼容性审计。
 
 - [独立科研审阅 V1.0](ECF_INDEPENDENT_SCIENTIFIC_REVIEW_V1.0.md)：A3、O4、H2/H3、WCSL 和增强实验的结果、实现、限制与研究判断。
 - [审阅决策与下一阶段任务 V1.0](ECF_REVIEW_NEXT_STEPS_V1.0.md)：冻结判断、P0 只读诊断工作包及后续实验决策门。

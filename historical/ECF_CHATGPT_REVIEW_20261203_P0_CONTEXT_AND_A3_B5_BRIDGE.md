@@ -5,7 +5,7 @@
 - 当前分支：`research/chifeng-esdf-active`
 - 本轮读取输入 HEAD：`d5c64f15f93c0afc771d6357054266e5e82d7b73`
 - 本轮性质：历史协议、源码、模型关系和后续任务的只读审阅；未执行 Fit、Forward、Generation 或 Final Test。
-- 状态：`P0_EXECUTION_PENDING / FORMAL_TRAINING_NOT_AUTHORIZED`
+- 状态：`P0_A_B_C_COMPLETE / INDEPENDENT_REVIEW_COMPLETE / A3_B5_COMPATIBILITY_AUDIT_NEXT / FORMAL_TRAINING_NOT_AUTHORIZED`
 
 ## 1. 当前状态与依据
 
@@ -13,7 +13,7 @@
 
 活动分支 HEAD 与研究者提供的预期 SHA 完全一致。根目录 `LATEST_RESEARCH_STATE.md`、`CODEX_WORK_STATUS.md` 属于旧状态快照，不作为当前进度依据。
 
-完整递归树检查未发现 P0、Persistence 或动态误差归因的正式输出目录/文件。因此，当前已完成的是历史资产发布、独立审阅和 P0 任务定义；P0-A/B/C 尚未执行归档。
+P0-A/B/C 已于 2026-12-03 完成并归档，输出 Commit 为 adf5456518e590b3fbbc644fa18f3efe03a65017。ChatGPT 已完成独立科研审阅，接受 P0 只读证据；最新审阅记录见 ECF_P0_INDEPENDENT_SCIENTIFIC_REVIEW_20261203.md。当前下一步为 A3→B5 只读兼容性审计，不自动授权训练。
 
 P0 的冻结边界：
 - 只读已有资产和已有诊断；
@@ -193,3 +193,10 @@ A3 是训练监督策略，B5 是预测器结构。合理组合不是把两个�
 本节取代此前过度精简或包含额外无关工作的 Codex 指令版本；不改变 P0 科研目标及冻结授权边界。
 
 本记录不改变冻结协议、不启动任何实验，也不授予正式训练权限。
+
+
+## 7. P0 完成后的最新审阅状态（2026-12-03）
+
+P0-A/B/C 已完成，独立审阅接受本轮证据。关键结果为：A3 的 Wind 功率 MAE 收益最稳定，但 PV 存在 Seed 反转；Wind/PV 的 15 分钟差分 MAE 未稳定优于 Persistence；H3 仍是逐小时 P4 条件化门控，不是快慢递推状态；Cold-Val 路径干预显示 Private 路径贡献更稳定，Shared 路径存在目标差异；A3 实际训练曝光与冻结权重份额基本一致，但存在季节集中和 232 个 Train 日误差缺口。
+
+下一步严格按第 5 节执行 A3→B5 只读兼容性审计。旧 A3 的 262 日权重、秩映射和 lambda 不得复制到 V3.1 B5 的 342 个合法 Train 目标。训练仍须另行授权。
