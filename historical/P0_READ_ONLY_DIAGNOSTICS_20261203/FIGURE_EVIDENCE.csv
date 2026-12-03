@@ -1,0 +1,5 @@
+figure,inputs,description
+F01_LEVEL_VS_RAMP,B_DYNAMIC/PAIRED_DOMAIN_COMPARISONS.csv,Separate overall and short-term gains; both seeds and domains
+F02_PATH_INTERVENTIONS,B_DYNAMIC/PATH_ATTRIBUTION.csv,Fixed checkpoint interventions; no retraining and no new forward
+F04_WEIGHT_COVERAGE,C_A3_COVERAGE/MONTHLY_WEIGHT_COVERAGE.csv|C_A3_COVERAGE/WEIGHT_RANKED_DATES.csv,Frozen date and monthly coverage; no refitting
+F03_EXISTING_GATE_STATE,B_DYNAMIC/EXISTING_GATE_STATE_HOURLY.csv,Existing hourly outputs and fixed T/C/R context; near-boundary zones use original threshold

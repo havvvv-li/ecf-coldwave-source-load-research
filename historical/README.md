@@ -4,6 +4,8 @@
 
 ## 当前审阅版本
 
+- [P0 只读综合诊断](P0_READ_ONLY_DIAGNOSTICS_20261203/P0_COMPREHENSIVE_REPORT.md)：Persistence 已补齐，动态/路径归因与 A3 权重覆盖已完成，等待独立科研审阅。
+
 - [独立科研审阅 V1.0](ECF_INDEPENDENT_SCIENTIFIC_REVIEW_V1.0.md)：A3、O4、H2/H3、WCSL 和增强实验的结果、实现、限制与研究判断。
 - [审阅决策与下一阶段任务 V1.0](ECF_REVIEW_NEXT_STEPS_V1.0.md)：冻结判断、P0 只读诊断工作包及后续实验决策门。
 - [历史结果复核](ECF_HISTORICAL_RESULT_REVIEW.md)：原历史结果摘要，已补充发布后的口径。
@@ -29,4 +31,4 @@
 - 历史任务书仅说明原任务的边界，不构成本轮或后续任务的自动执行授权。
 - Final Test 持续封存；历史审阅和 P0 建议均不允许访问。
 - 当前结论：A3 为最有说服力的历史方法结果；O4/H2/H3 属于有限的机制探索；WCSL 尚未证明稳定的下游增强收益。
-- 下一步优先为 P0 只读 Persistence 可用性审计和动态误差归因；正式训练未获授权。
+- P0-A/B/C 已完成，提交独立科研审阅；未自动进入后续机制训练或兼容性审计。

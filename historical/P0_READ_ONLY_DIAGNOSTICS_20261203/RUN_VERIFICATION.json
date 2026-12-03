@@ -1,0 +1,19 @@
+{
+  "status": "ANALYSIS_PASS",
+  "input_head": "f823b86ccdefb6282d56c734c88c7518864cbc02",
+  "prediction_rows": 286272,
+  "persistence_rows": 20448,
+  "persistence_valid_dates": {
+    "Ordinary Val": 68,
+    "Cold-Val": 3
+  },
+  "target_domain_rows": 90,
+  "daily_rows": 3195,
+  "lead_segment_rows": 360,
+  "paired_train_dates": 30,
+  "source_inputs": 28,
+  "fit_calls": 0,
+  "forward_calls": 0,
+  "generation_calls": 0,
+  "final_test_accesses": 0
+}

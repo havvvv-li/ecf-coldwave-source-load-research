@@ -1,0 +1,17 @@
+{
+  "status": "P0_A_B_C_PASS",
+  "input_head": "f823b86ccdefb6282d56c734c88c7518864cbc02",
+  "source_files_verified": 28,
+  "persistence_pointwise_values_verified": 20448,
+  "persistence_target_dates": 71,
+  "independent_target_metric_rows": 90,
+  "full_baseline_existing_intervention_rows_checked": 2628,
+  "weights_frozen_exact": true,
+  "paired_train_dates": 30,
+  "missing_train_error_dates": 232,
+  "figures_verified": 4,
+  "fit_calls": 0,
+  "forward_calls": 0,
+  "generation_calls": 0,
+  "final_test_accesses": 0
+}

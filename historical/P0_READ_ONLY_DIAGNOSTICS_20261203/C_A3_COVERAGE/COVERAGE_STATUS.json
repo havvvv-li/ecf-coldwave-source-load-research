@@ -1,0 +1,11 @@
+{
+  "legal_train_dates": 262,
+  "paired_train_dates": 30,
+  "missing_train_error_dates": 232,
+  "coverage": "9 Cold plus 21 high-severity non-Cold; selected subset",
+  "ESS": 160.49004594180713,
+  "relative_ESS": 0.6125574272588058,
+  "top1_weight_share": 0.017324575072087477,
+  "top10_weight_share": 0.1413044778101882,
+  "top20_weight_share": 0.2362699692712114
+}
